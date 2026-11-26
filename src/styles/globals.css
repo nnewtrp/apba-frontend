@@ -5,5 +5,46 @@
   body {
     background: var(--background);
     color: var(--foreground);
+    @apply font-body text-body-md;
   }
+
+  h1 { @apply font-heading text-heading-1; }
+  h2 { @apply font-heading text-heading-2; }
+  h3 { @apply font-heading text-heading-3; }
+  h4 { @apply font-heading text-heading-4; }
+  h5,
+  h6 { @apply font-heading text-heading-5; }
+
+  nav,
+  button,
+  input,
+  select,
+  textarea {
+    @apply font-ui leading-ui tracking-navigation;
+  }
+}
+
+@utility content-container {
+  box-sizing: content-box;
+  max-inline-size: var(--content-max-width);
+  margin-inline: auto;
+  padding-inline: var(--content-gutter);
+}
+
+@utility font-promo {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: var(--font-weight-extrabold);
+}
+
+@utility game-score {
+  @apply font-score leading-score tabular-nums;
+}
+
+@utility game-clock {
+  @apply font-mono leading-ui tabular-nums;
+}
+
+@utility numeric-data {
+  @apply font-data tabular-nums;
 }

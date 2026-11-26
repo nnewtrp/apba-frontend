@@ -1,6 +1,39 @@
 import type { Metadata } from "next";
+import localFont from "next/font/local";
 import en from "../../messages/en.json";
 import "@/styles/globals.css";
+
+const barlowCondensed = localFont({
+  src: [
+    { path: "../../public/fonts/barlow-condensed-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../../public/fonts/barlow-condensed-latin-500-normal.woff2", weight: "500", style: "normal" },
+    { path: "../../public/fonts/barlow-condensed-latin-600-normal.woff2", weight: "600", style: "normal" },
+    { path: "../../public/fonts/barlow-condensed-latin-700-normal.woff2", weight: "700", style: "normal" },
+    { path: "../../public/fonts/barlow-condensed-latin-800-normal.woff2", weight: "800", style: "normal" },
+    { path: "../../public/fonts/barlow-condensed-latin-900-normal.woff2", weight: "900", style: "normal" },
+    { path: "../../public/fonts/barlow-condensed-latin-800-italic.woff2", weight: "800", style: "italic" },
+  ],
+  variable: "--barlow-condensed",
+  adjustFontFallback: false,
+  fallback: ["Arial Narrow", "sans-serif"],
+  preload: false,
+});
+
+const inter = localFont({
+  src: "../../public/fonts/inter-latin-wght-normal.woff2",
+  weight: "400 900",
+  variable: "--inter",
+  fallback: ["system-ui", "sans-serif"],
+});
+
+const robotoMono = localFont({
+  src: "../../public/fonts/roboto-mono-latin-wght-normal.woff2",
+  weight: "400 700",
+  variable: "--roboto-mono",
+  adjustFontFallback: false,
+  fallback: ["ui-monospace", "monospace"],
+  preload: false,
+});
 
 export const metadata: Metadata = {
   title: en.home.title,
@@ -8,7 +41,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" data-theme="apba">
+    <html
+      lang="en"
+      data-theme="apba"
+      className={`${barlowCondensed.variable} ${inter.variable} ${robotoMono.variable}`}
+    >
       <body>{children}</body>
     </html>
   );
