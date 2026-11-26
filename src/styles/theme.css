@@ -1,0 +1,177 @@
+/* Official palette */
+:root {
+  /* APBA brand */
+  --apba-navy: #001D41;
+  --apba-gold: #D4AF37;
+  --apba-amber: #F5A623;
+  --apba-deep-gold: #B77912;
+
+  /* APL brand */
+  --apl-blue: #0077C8;
+  --apl-bright-blue: #159DE0;
+  --apl-light-blue: #E8F4FF;
+  --apl-deep-blue: #004B87;
+
+  /* ACL brand */
+  --acl-green: #008A65;
+  --acl-bright-green: #00B389;
+  --acl-light-green: #E5F7F0;
+  --acl-deep-green: #005C43;
+
+  /* Shared neutrals */
+  --neutral-white: #FFFFFF;
+  --neutral-ice-white: #F5F7FA;
+  --neutral-light-grey: #E2E8F0;
+  --neutral-slate: #64748B;
+  --neutral-grey: #475569;
+  --neutral-charcoal: #0F172A;
+  --neutral-dark-surface: #111F35;
+  --neutral-midnight-navy: #07182F;
+
+  /* Functional colors */
+  --status-live: #DC2626;
+  --status-success: #16A34A;
+  --status-error: #B91C1C;
+  --status-warning: #D97706;
+  --status-info: #2563EB;
+
+  /* Shared UI, status, and website chrome */
+  --accent-soft-foreground: var(--neutral-charcoal);
+  --destructive: var(--status-error);
+  --destructive-foreground: var(--neutral-white);
+  --navigation: var(--apba-navy);
+  --navigation-foreground: var(--neutral-white);
+  --navigation-accent: var(--apba-gold);
+  --footer: var(--neutral-midnight-navy);
+  --footer-foreground: var(--neutral-white);
+}
+
+/* Appearance scopes own the neutral UI tokens. */
+:root,
+[data-appearance="light"] {
+  --background: var(--neutral-ice-white);
+  --foreground: var(--neutral-charcoal);
+  --surface: var(--neutral-white);
+  --surface-muted: var(--neutral-ice-white);
+  --card: var(--neutral-white);
+  --card-foreground: var(--neutral-charcoal);
+  --secondary: var(--neutral-light-grey);
+  --secondary-foreground: var(--neutral-charcoal);
+  --muted: var(--neutral-light-grey);
+  --muted-foreground: var(--neutral-grey);
+  --border: var(--neutral-light-grey);
+  --input: var(--neutral-light-grey);
+  color-scheme: light;
+}
+
+[data-appearance="dark"] {
+  --background: var(--neutral-midnight-navy);
+  --foreground: var(--neutral-white);
+  --surface: var(--neutral-dark-surface);
+  --surface-muted: var(--neutral-midnight-navy);
+  --card: var(--neutral-dark-surface);
+  --card-foreground: var(--neutral-white);
+  --secondary: var(--neutral-grey);
+  --secondary-foreground: var(--neutral-white);
+  --muted: var(--neutral-dark-surface);
+  --muted-foreground: var(--neutral-light-grey);
+  --border: var(--neutral-grey);
+  --input: var(--neutral-grey);
+  color-scheme: dark;
+}
+
+/* Theme scopes own the brand accents, including an explicit APBA reset. */
+:root,
+[data-theme="apba"] {
+  --primary: var(--apba-navy);
+  --primary-foreground: var(--neutral-white);
+  --accent: var(--apba-gold);
+  --accent-foreground: var(--apba-navy);
+  --accent-hover: var(--apba-amber);
+  --ring: var(--apba-deep-gold);
+  --accent-soft: color-mix(in srgb, var(--accent) 15%, var(--neutral-white));
+}
+
+[data-theme="apl"] {
+  --primary: var(--apl-deep-blue);
+  --primary-foreground: var(--neutral-white);
+  --accent: var(--apl-blue);
+  --accent-foreground: var(--neutral-white);
+  --accent-hover: var(--apl-deep-blue);
+  --accent-soft: var(--apl-light-blue);
+  --ring: var(--apl-blue);
+}
+
+[data-theme="acl"] {
+  --primary: var(--acl-deep-green);
+  --primary-foreground: var(--neutral-white);
+  --accent: var(--acl-green);
+  --accent-foreground: var(--neutral-white);
+  --accent-hover: var(--acl-deep-green);
+  --accent-soft: var(--acl-light-green);
+  --ring: var(--acl-deep-green);
+}
+
+@theme inline {
+  /* Official colors */
+  --color-apba-navy: var(--apba-navy);
+  --color-apba-gold: var(--apba-gold);
+  --color-apba-amber: var(--apba-amber);
+  --color-apba-deep-gold: var(--apba-deep-gold);
+  --color-apl-blue: var(--apl-blue);
+  --color-apl-bright-blue: var(--apl-bright-blue);
+  --color-apl-light-blue: var(--apl-light-blue);
+  --color-apl-deep-blue: var(--apl-deep-blue);
+  --color-acl-green: var(--acl-green);
+  --color-acl-bright-green: var(--acl-bright-green);
+  --color-acl-light-green: var(--acl-light-green);
+  --color-acl-deep-green: var(--acl-deep-green);
+  --color-neutral-white: var(--neutral-white);
+  --color-neutral-ice-white: var(--neutral-ice-white);
+  --color-neutral-light-grey: var(--neutral-light-grey);
+  --color-neutral-slate: var(--neutral-slate);
+  --color-neutral-grey: var(--neutral-grey);
+  --color-neutral-charcoal: var(--neutral-charcoal);
+  --color-neutral-dark-surface: var(--neutral-dark-surface);
+  --color-neutral-midnight-navy: var(--neutral-midnight-navy);
+  --color-status-live: var(--status-live);
+  --color-status-success: var(--status-success);
+  --color-status-error: var(--status-error);
+  --color-status-warning: var(--status-warning);
+  --color-status-info: var(--status-info);
+
+  /* Semantic colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-accent-soft-foreground: var(--accent-soft-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-navigation: var(--navigation);
+  --color-navigation-foreground: var(--navigation-foreground);
+  --color-navigation-accent: var(--navigation-accent);
+  --color-footer: var(--footer);
+  --color-footer-foreground: var(--footer-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-hover: var(--accent-hover);
+  --color-ring: var(--ring);
+  --color-accent-soft: var(--accent-soft);
+
+  /* Optional scoped team accents */
+  --color-team-primary: var(--team-primary, var(--primary));
+  --color-team-primary-foreground: var(--team-primary-foreground, var(--primary-foreground));
+  --color-team-accent: var(--team-accent, var(--accent));
+  --color-team-accent-foreground: var(--team-accent-foreground, var(--accent-foreground));
+}

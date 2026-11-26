@@ -31,3 +31,6 @@ catalog.
 
 Husky runs `npm run lint` and `npm run typecheck` before each commit.
 Run `npm run build` to verify the production build.
+
+See [the theme guide](THEME.md) for the color tokens, conference scopes, and
+development preview.
