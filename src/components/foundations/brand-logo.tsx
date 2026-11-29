@@ -23,6 +23,8 @@ type SharedProps = {
   size?: keyof typeof heights;
   alt?: string;
   className?: string;
+  sizes?: string;
+  draggable?: boolean;
 };
 
 type BrandLogoProps = SharedProps & (
@@ -31,7 +33,7 @@ type BrandLogoProps = SharedProps & (
 );
 
 export function BrandLogo(props: BrandLogoProps) {
-  const { brand = "apba", variant = "full", tone = "color", size = "md", alt, className = "" } = props;
+  const { brand = "apba", variant = "full", tone = "color", size = "md", alt, className = "", sizes, draggable } = props;
   const { name } = brands[brand];
   const [width, height] = variant === "symbol" || variant === "wordmark"
     ? brands.apba.assets[variant]
@@ -44,6 +46,8 @@ export function BrandLogo(props: BrandLogoProps) {
       alt={alt ?? name}
       width={Math.round(width * displayHeight / height)}
       height={displayHeight}
+      sizes={sizes}
+      draggable={draggable}
       className={`h-auto max-w-full ${className}`}
     />
   );

@@ -1,10 +1,20 @@
-import { Container } from "@/components/foundations/container";
-import en from "../../messages/en.json";
+import { HeroBanner } from "@/components/hero-banner/hero-banner";
 
 export default function Home() {
   return (
-    <Container as="main" className="py-12">
-      <h1 className="font-semibold text-primary">{en.home.title}</h1>
-    </Container>
+    <main>
+      <HeroBanner
+        headingAs="h1"
+        eyebrow="ASEAN Professional Basketball Association"
+        headline={"Basketball\nWithout Borders"}
+        tagline="20 teams. 2 conferences. One league."
+        highlightedText="One league"
+        ctaLabel="Explore teams"
+        ctaHref="/teams"
+        backgroundImage="/images/hero/hero-background.png"
+        foregroundImage="/images/hero/hero-players.png"
+        removeLightBackdrop
+      />
+    </main>
   );
 }
