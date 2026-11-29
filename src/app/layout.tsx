@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import { Suspense } from "react";
+import { Navigation } from "@/components/navigation/navigation";
 import en from "../../messages/en.json";
 import "@/styles/globals.css";
 
@@ -46,7 +48,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       data-theme="apba"
       className={`${barlowCondensed.variable} ${inter.variable} ${robotoMono.variable}`}
     >
-      <body>{children}</body>
+      <body>
+        <Suspense>
+          <Navigation />
+        </Suspense>
+        {children}
+      </body>
     </html>
   );
 }
