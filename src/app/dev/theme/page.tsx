@@ -1,5 +1,8 @@
 import { readFileSync } from "node:fs";
 import { notFound } from "next/navigation";
+import { BrandLogo } from "@/components/foundations/brand-logo";
+import { Button } from "@/components/foundations/button";
+import { Container } from "@/components/foundations/container";
 import { ConferenceTheme } from "@/components/conference-theme";
 import {
   gameCategoryThemes,
@@ -23,7 +26,6 @@ const categoryNames = {
 
 const categories = ["interleague", "apl", "acl"] as const;
 const focus = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground";
-const button = `rounded-default border border-muted-foreground px-3 py-2 text-body-sm leading-ui font-semibold ${focus}`;
 const badge = "inline-block rounded-pill bg-accent-soft px-3 py-1 text-body-sm font-semibold text-accent-soft-foreground";
 
 function Palette() {
@@ -60,11 +62,12 @@ function ThemeCard({ theme }: { theme: Theme }) {
     <ConferenceTheme theme={theme} className="overflow-hidden rounded-card border border-border bg-card text-card-foreground">
       <div aria-hidden="true" className="h-1 bg-accent" />
       <section aria-labelledby={id} className="space-y-4 p-4">
+        <BrandLogo brand={theme} variant="compact" size="sm" alt="" />
         <h3 id={id} className="font-semibold">{themeNames[theme]}</h3>
         <span className={badge}>{theme === "apba" ? "Association" : `${theme.toUpperCase()} conference`}</span>
         <div className="flex flex-wrap gap-2">
-          <button type="button" className={`${button} bg-primary text-primary-foreground`}>Primary</button>
-          <button type="button" className={`${button} bg-secondary text-secondary-foreground`}>Secondary</button>
+          <Button size="sm">Primary</Button>
+          <Button variant="secondary" size="sm">Secondary</Button>
         </div>
         <div>
           <label htmlFor={`${id}-input`} className="block text-body-sm font-medium">Team search</label>
@@ -116,7 +119,7 @@ export default function ThemePreview() {
   }
 
   return (
-    <main className="content-container space-y-10 py-12">
+    <Container as="main" className="space-y-10 py-12">
       <h1 className="font-semibold">APBA theme preview</h1>
       <Palette />
       <section aria-labelledby="themes-heading" className="space-y-4">
@@ -169,6 +172,6 @@ export default function ThemePreview() {
           </div>
         </ConferenceTheme>
       </section>
-    </main>
+    </Container>
   );
 }

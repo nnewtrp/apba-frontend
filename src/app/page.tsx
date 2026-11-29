@@ -1,9 +1,10 @@
+import { Container } from "@/components/foundations/container";
 import en from "../../messages/en.json";
 
 export default function Home() {
   return (
-    <main className="content-container py-12">
+    <Container as="main" className="py-12">
       <h1 className="font-semibold text-primary">{en.home.title}</h1>
-    </main>
+    </Container>
   );
 }

@@ -24,6 +24,83 @@
   }
 }
 
+@layer components {
+  .button {
+    --button-height: var(--spacing-12);
+    --button-padding: var(--spacing-4);
+    --button-icon-size: var(--spacing-5);
+
+    @apply inline-flex items-center justify-center gap-2 rounded-default border border-transparent font-ui font-semibold leading-ui;
+    min-block-size: var(--button-height);
+    padding: var(--spacing-2) var(--button-padding);
+    background-color: var(--button-background);
+    color: var(--button-foreground);
+    font-size: var(--type-body-md);
+  }
+
+  .button[data-size="sm"] {
+    --button-height: var(--spacing-10);
+    --button-padding: var(--spacing-3);
+    --button-icon-size: var(--spacing-4);
+    font-size: var(--type-body-sm);
+  }
+
+  .button[data-size="lg"] {
+    --button-height: calc(var(--spacing) * 14);
+    --button-padding: var(--spacing-5);
+    --button-icon-size: var(--spacing-6);
+  }
+
+  .button[data-variant="primary"] {
+    --button-background: var(--primary);
+    --button-foreground: var(--primary-foreground);
+    --button-hover: color-mix(in srgb, var(--primary) 85%, black);
+  }
+
+  .button[data-variant="secondary"] {
+    --button-background: var(--secondary);
+    --button-foreground: var(--secondary-foreground);
+    --button-hover: color-mix(in srgb, var(--secondary) 88%, var(--secondary-foreground));
+    border-color: var(--muted-foreground);
+  }
+
+  .button[data-variant="ghost"] {
+    --button-background: transparent;
+    --button-foreground: var(--foreground);
+    --button-hover: var(--muted);
+  }
+
+  @media (hover: hover) {
+    .button:enabled:hover {
+      background-color: var(--button-hover);
+    }
+  }
+
+  .button:focus-visible {
+    @apply outline-2 outline-offset-2 outline-foreground;
+  }
+
+  .button:enabled {
+    cursor: pointer;
+  }
+
+  .button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+
+  .button-icon {
+    inline-size: var(--button-height);
+    flex-shrink: 0;
+    padding: 0;
+  }
+
+  .button-icon svg {
+    inline-size: var(--button-icon-size);
+    block-size: var(--button-icon-size);
+  }
+}
+
 @utility content-container {
   box-sizing: content-box;
   max-inline-size: var(--content-max-width);
