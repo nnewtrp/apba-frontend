@@ -1,5 +1,19 @@
 {
   "home": {
     "title": "APBA | ASEAN Professional Basketball Association"
+  },
+  "teamColorPalette": {
+    "core": "ชุดสีหลัก",
+    "extended": "ชุดสีเสริม",
+    "roles": {
+      "primary": "สีหลัก",
+      "secondary": "สีรอง",
+      "accent": "สีเน้น",
+      "alternate": "สีทางเลือก",
+      "supplemental": "สีเพิ่มเติม"
+    },
+    "copy": "คัดลอกรหัส HEX",
+    "copied": "คัดลอกแล้ว",
+    "copyError": "คัดลอกไม่สำเร็จ โปรดเลือกรหัส HEX เพื่อคัดลอกด้วยตนเอง"
   }
 }

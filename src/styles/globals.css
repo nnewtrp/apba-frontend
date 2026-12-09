@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./theme.css";
+@import "./team-theme.css";
 @import "./navigation.css";
 @import "./hero-banner.css";
 

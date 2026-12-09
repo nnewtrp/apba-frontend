@@ -320,10 +320,4 @@
   --color-accent-hover: var(--accent-hover);
   --color-ring: var(--ring);
   --color-accent-soft: var(--accent-soft);
-
-  /* Optional scoped team accents */
-  --color-team-primary: var(--team-primary, var(--primary));
-  --color-team-primary-foreground: var(--team-primary-foreground, var(--primary-foreground));
-  --color-team-accent: var(--team-accent, var(--accent));
-  --color-team-accent-foreground: var(--team-accent-foreground, var(--accent-foreground));
 }

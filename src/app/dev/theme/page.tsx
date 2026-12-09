@@ -4,6 +4,8 @@ import { BrandLogo } from "@/components/foundations/brand-logo";
 import { Button } from "@/components/foundations/button";
 import { Container } from "@/components/foundations/container";
 import { ConferenceTheme } from "@/components/conference-theme";
+import { TeamColorPalette } from "@/components/teams/team-color-palette";
+import { TeamTheme } from "@/components/teams/team-theme";
 import {
   gameCategoryThemes,
   statusIndicatorClasses,
@@ -171,6 +173,28 @@ export default function ThemePreview() {
             </ConferenceTheme>
           </div>
         </ConferenceTheme>
+      </section>
+      <section aria-labelledby="team-colors-heading" className="space-y-4">
+        <h2 id="team-colors-heading" className="font-semibold">Team colors</h2>
+        <div className="grid gap-4 lg:grid-cols-2">
+          <ConferenceTheme theme="apl" className="space-y-4 rounded-card bg-surface p-4 text-foreground">
+            <h3 className="font-semibold">Manila Lakans</h3>
+            <TeamColorPalette team="manila-lakans" />
+          </ConferenceTheme>
+          <ConferenceTheme theme="acl">
+            <div data-appearance="dark" className="space-y-4 rounded-card bg-surface p-4 text-foreground">
+              <h3 className="font-semibold">Bangkok Emeralds</h3>
+              <TeamColorPalette team="bangkok-emeralds" locale="th" />
+            </div>
+          </ConferenceTheme>
+        </div>
+        <TeamTheme team="manila-lakans" className="space-y-3 rounded-card bg-team-primary p-4 text-team-on-primary">
+          <h3 className="font-semibold">Manila Lakans</h3>
+          <TeamTheme team="bangkok-emeralds" className="rounded-default bg-team-primary p-3 text-team-on-primary">
+            Bangkok Emeralds
+          </TeamTheme>
+          <p className="bg-team-primary text-team-on-primary">Manila Lakans</p>
+        </TeamTheme>
       </section>
     </Container>
   );

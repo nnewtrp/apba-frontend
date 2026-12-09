@@ -137,20 +137,76 @@ such as Live, Completed, Postponed, Win, and Loss alongside status indicators.
 - Keep labels visible and use the status colors as supporting markers. Verify
   contrast again when changing hover states, opacity, or backgrounds.
 
-## Team colors and extensions
+## Team colors
 
-Set `--team-primary`, `--team-primary-foreground`, `--team-accent` and
-`--team-accent-foreground` on the team component's container once official
-team colors are available. Style its descendants with
-`bg-team-primary text-team-primary-foreground` or
-`bg-team-accent text-team-accent-foreground`. Without team values, these
-utilities use the current theme. Verify foreground and background pairings
-together. Keep team variables at the team component boundary.
+Team branding is scoped within the existing APBA, APL, ACL and appearance
+layers. Conference tokens still control conference UI. Light and dark
+appearance tokens still control neutral surfaces and text. A team scope
+owns only its team branding tokens.
 
-Add official primitives to the palette in `src/styles/theme.css` and register
-them in `@theme inline`. For semantic tokens, add a default and decide which
-layer owns any overrides. Keep conference and appearance tokens independent.
-Update these mappings and check nested scopes and contrast when changing tokens.
+The official v1.1 registry is in `src/constants/team-colors.ts`. Each
+`BrandColor` stores the official name and six-digit HEX value.
+`TeamColorPalette` requires all five `TeamColorRole` keys.
+`TeamId` in `src/types/team.ts` uses the stable team logo slugs.
+`TeamThemeVariables` types the five background and five foreground properties.
 
-Run `npm run dev` and visit `/dev/theme` to inspect the palette, controls,
-standings, and nested scopes. The route returns a 404 in production.
+| Palette | Role | Brand property | Paired foreground property |
+| --- | --- | --- | --- |
+| Core | Primary | `--team-primary` | `--team-on-primary` |
+| Core | Secondary | `--team-secondary` | `--team-on-secondary` |
+| Core | Accent | `--team-accent` | `--team-on-accent` |
+| Extended | Alternate | `--team-alternate` | `--team-on-alternate` |
+| Extended | Supplemental | `--team-supplemental` | `--team-on-supplemental` |
+
+All ten properties are mapped in `src/styles/team-theme.css` using
+`@theme inline`. Use static utility names such as
+`bg-team-primary text-team-on-primary`, `border-team-secondary`,
+`ring-team-accent`, or `bg-linear-to-r from-team-alternate to-team-supplemental`.
+The mappings fall back to the surrounding theme outside a team scope.
+The existing `text-team-primary-foreground` and
+`text-team-accent-foreground` utilities are compatibility aliases.
+
+`TeamTheme` renders a div with `data-team` and all ten properties in its
+server-rendered style. It accepts standard div props. Each nested team
+overrides all ten properties for its own subtree. Use `isTeamId` to narrow
+external input before rendering, for example before showing a profile or
+returning a route-level 404. A runtime lookup of an unknown ID throws.
+
+```tsx
+import { TeamColorPalette } from "@/components/teams/team-color-palette";
+import { TeamTheme } from "@/components/teams/team-theme";
+
+<div className="grid gap-4 sm:grid-cols-2">
+  <TeamTheme team="manila-lakans" className="bg-team-primary p-4 text-team-on-primary">
+    Manila Lakans
+  </TeamTheme>
+  <TeamTheme team="bangkok-emeralds" className="bg-team-primary p-4 text-team-on-primary">
+    Bangkok Emeralds
+  </TeamTheme>
+</div>
+
+<TeamTheme team="manila-lakans" className="bg-team-primary p-4 text-team-on-primary">
+  <h3>Manila Lakans</h3>
+  <TeamColorPalette team="bangkok-emeralds" locale="th" />
+</TeamTheme>
+```
+
+The palette renders its own team scope. Pass `locale="en"` or `locale="th"`
+from the profile's locale. Official names are displayed as supplied.
+Clipboard copy requires a secure browser context. The HEX value stays
+selectable if clipboard access fails.
+
+Use the matching `text-team-on-*` utility on solid team backgrounds. The
+derived token selects black or white based on the higher relative luminance
+contrast ratio. Verify contrast independently on gradients, images, or
+surfaces with opacity, and when using a brand color as text.
+
+For future updates, use the exact approved names and HEX values, keep every
+team's five roles, and check the roster against the logo catalog. Alternate
+and supplemental are general branding roles. Add labels to both message
+catalogs when changing palette UI. Recheck contrast and scope isolation after
+palette changes.
+
+Run `npm run dev` and visit `/dev/theme` to inspect the global and conference
+palettes, team swatches, clipboard controls, and sibling and nested scopes.
+The route returns a 404 in production.

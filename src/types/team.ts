@@ -1,0 +1,22 @@
+// Stable team slugs used by the team logo catalog and asset paths.
+export type TeamId =
+  | "manila-lakans"
+  | "jakarta-garuda"
+  | "bangkok-guardians"
+  | "singapore-lions"
+  | "saigon-navigators"
+  | "cebu-voyagers"
+  | "yangon-golden-eagles"
+  | "davao-phoenix"
+  | "johor-mariners"
+  | "da-nang-waves"
+  | "manila-bayhawks"
+  | "jakarta-capitals"
+  | "bangkok-emeralds"
+  | "kuala-lumpur-skyliners"
+  | "hanoi-dragons"
+  | "surabaya-sharks"
+  | "bandung-volcanoes"
+  | "phnom-penh-naga"
+  | "chiang-mai-highlanders"
+  | "penang-straitsmen";
