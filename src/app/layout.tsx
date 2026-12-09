@@ -41,6 +41,13 @@ const robotoMono = localFont({
 
 export const metadata: Metadata = {
   title: en.home.title,
+  icons: {
+    icon: {
+      url: "/leagues/apba/symbol/official/64.png",
+      sizes: "64x64",
+      type: "image/png",
+    },
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
