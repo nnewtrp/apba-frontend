@@ -1,0 +1,342 @@
+[
+  {
+    "slug": "manila-lakans",
+    "name": "Manila Lakans",
+    "city": "Manila",
+    "nickname": "Lakans",
+    "country": "Philippines",
+    "countryCode": "PH",
+    "conference": "apl",
+    "displayOrder": 1,
+    "conferenceOrder": 1,
+    "proposedCode": "MNL",
+    "homeArena": {
+      "name": "Smart Araneta Coliseum",
+      "location": "Quezon City, Metro Manila",
+      "planningCapacity": 14429
+    }
+  },
+  {
+    "slug": "jakarta-garuda",
+    "name": "Jakarta Garuda",
+    "city": "Jakarta",
+    "nickname": "Garuda",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "conference": "apl",
+    "displayOrder": 2,
+    "conferenceOrder": 2,
+    "proposedCode": "JKG",
+    "homeArena": {
+      "name": "Indonesia Arena",
+      "location": "Senayan, Jakarta",
+      "planningCapacity": 16000
+    }
+  },
+  {
+    "slug": "bangkok-guardians",
+    "name": "Bangkok Guardians",
+    "city": "Bangkok",
+    "nickname": "Guardians",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "conference": "apl",
+    "displayOrder": 3,
+    "conferenceOrder": 3,
+    "proposedCode": "BKG",
+    "homeArena": {
+      "name": "Indoor Stadium Huamark",
+      "location": "Bang Kapi, Bangkok",
+      "planningCapacity": 6000
+    }
+  },
+  {
+    "slug": "cebu-voyagers",
+    "name": "Cebu Voyagers",
+    "city": "Cebu",
+    "nickname": "Voyagers",
+    "country": "Philippines",
+    "countryCode": "PH",
+    "conference": "apl",
+    "displayOrder": 4,
+    "conferenceOrder": 4,
+    "proposedCode": "CBV",
+    "homeArena": {
+      "name": "SM Seaside Cebu Arena",
+      "location": "South Road Properties, Cebu City",
+      "planningCapacity": 16000
+    }
+  },
+  {
+    "slug": "saigon-navigators",
+    "name": "Saigon Navigators",
+    "city": "Saigon",
+    "nickname": "Navigators",
+    "country": "Vietnam",
+    "countryCode": "VN",
+    "conference": "apl",
+    "displayOrder": 5,
+    "conferenceOrder": 5,
+    "proposedCode": "SAN",
+    "homeArena": {
+      "name": "Phú Thọ Indoor Stadium",
+      "location": "Phú Thọ, Ho Chi Minh City",
+      "planningCapacity": 5000
+    }
+  },
+  {
+    "slug": "hanoi-dragons",
+    "name": "Hanoi Dragons",
+    "city": "Hanoi",
+    "nickname": "Dragons",
+    "country": "Vietnam",
+    "countryCode": "VN",
+    "conference": "apl",
+    "displayOrder": 6,
+    "conferenceOrder": 6,
+    "proposedCode": "HND",
+    "homeArena": {
+      "name": "Quần Ngựa Sports Palace",
+      "location": "Văn Cao, Hanoi",
+      "planningCapacity": 5500
+    }
+  },
+  {
+    "slug": "yangon-golden-eagles",
+    "name": "Yangon Golden Eagles",
+    "city": "Yangon",
+    "nickname": "Golden Eagles",
+    "country": "Myanmar",
+    "countryCode": "MM",
+    "conference": "apl",
+    "displayOrder": 7,
+    "conferenceOrder": 7,
+    "proposedCode": "YGE",
+    "homeArena": {
+      "name": "National Indoor Stadium (1), Thuwunna",
+      "location": "Thingangyun, Yangon",
+      "planningCapacity": 10825
+    }
+  },
+  {
+    "slug": "surabaya-sharks",
+    "name": "Surabaya Sharks",
+    "city": "Surabaya",
+    "nickname": "Sharks",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "conference": "apl",
+    "displayOrder": 8,
+    "conferenceOrder": 8,
+    "proposedCode": "SBS",
+    "homeArena": {
+      "name": "DBL Arena",
+      "location": "Gayungan, Surabaya",
+      "planningCapacity": 4400
+    }
+  },
+  {
+    "slug": "johor-mariners",
+    "name": "Johor Mariners",
+    "city": "Johor",
+    "nickname": "Mariners",
+    "country": "Malaysia",
+    "countryCode": "MY",
+    "conference": "apl",
+    "displayOrder": 9,
+    "conferenceOrder": 9,
+    "proposedCode": "JHM",
+    "homeArena": {
+      "name": "Arena Larkin Indoor Stadium",
+      "location": "Larkin, Johor Bahru",
+      "planningCapacity": 7000
+    }
+  },
+  {
+    "slug": "penang-straitsmen",
+    "name": "Penang Straitsmen",
+    "city": "Penang",
+    "nickname": "Straitsmen",
+    "country": "Malaysia",
+    "countryCode": "MY",
+    "conference": "apl",
+    "displayOrder": 10,
+    "conferenceOrder": 10,
+    "proposedCode": "PGS",
+    "homeArena": {
+      "name": "Setia SPICE Arena",
+      "location": "Bayan Baru, Bayan Lepas, Penang",
+      "planningCapacity": 10000
+    }
+  },
+  {
+    "slug": "manila-bayhawks",
+    "name": "Manila Bayhawks",
+    "city": "Manila",
+    "nickname": "Bayhawks",
+    "country": "Philippines",
+    "countryCode": "PH",
+    "conference": "acl",
+    "displayOrder": 11,
+    "conferenceOrder": 1,
+    "proposedCode": "MNB",
+    "homeArena": {
+      "name": "SM Mall of Asia Arena",
+      "location": "Pasay, Metro Manila",
+      "planningCapacity": 15000
+    }
+  },
+  {
+    "slug": "jakarta-capitals",
+    "name": "Jakarta Capitals",
+    "city": "Jakarta",
+    "nickname": "Capitals",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "conference": "acl",
+    "displayOrder": 12,
+    "conferenceOrder": 2,
+    "proposedCode": "JKC",
+    "homeArena": {
+      "name": "Istora Gelora Bung Karno",
+      "location": "Senayan, Jakarta",
+      "planningCapacity": 7180
+    }
+  },
+  {
+    "slug": "bangkok-emeralds",
+    "name": "Bangkok Emeralds",
+    "city": "Bangkok",
+    "nickname": "Emeralds",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "conference": "acl",
+    "displayOrder": 13,
+    "conferenceOrder": 3,
+    "proposedCode": "BKE",
+    "homeArena": {
+      "name": "IMPACT Arena",
+      "location": "Muang Thong Thani, Pak Kret, Nonthaburi",
+      "planningCapacity": 12000
+    }
+  },
+  {
+    "slug": "kuala-lumpur-skyliners",
+    "name": "Kuala Lumpur Skyliners",
+    "city": "Kuala Lumpur",
+    "nickname": "Skyliners",
+    "country": "Malaysia",
+    "countryCode": "MY",
+    "conference": "acl",
+    "displayOrder": 14,
+    "conferenceOrder": 4,
+    "proposedCode": "KLS",
+    "homeArena": {
+      "name": "Unifi Arena",
+      "location": "Bukit Jalil, Kuala Lumpur",
+      "planningCapacity": 13000
+    }
+  },
+  {
+    "slug": "singapore-lions",
+    "name": "Singapore Lions",
+    "city": "Singapore",
+    "nickname": "Lions",
+    "country": "Singapore",
+    "countryCode": "SG",
+    "conference": "acl",
+    "displayOrder": 15,
+    "conferenceOrder": 5,
+    "proposedCode": "SGL",
+    "homeArena": {
+      "name": "Singapore Indoor Stadium",
+      "location": "Kallang, Singapore",
+      "planningCapacity": 12000
+    }
+  },
+  {
+    "slug": "davao-phoenix",
+    "name": "Davao Phoenix",
+    "city": "Davao",
+    "nickname": "Phoenix",
+    "country": "Philippines",
+    "countryCode": "PH",
+    "conference": "acl",
+    "displayOrder": 16,
+    "conferenceOrder": 6,
+    "proposedCode": "DVP",
+    "homeArena": {
+      "name": "USeP Gymnasium and Cultural Center",
+      "location": "Obrero, Davao City",
+      "planningCapacity": 5000
+    }
+  },
+  {
+    "slug": "bandung-volcanoes",
+    "name": "Bandung Volcanoes",
+    "city": "Bandung",
+    "nickname": "Volcanoes",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "conference": "acl",
+    "displayOrder": 17,
+    "conferenceOrder": 7,
+    "proposedCode": "BDV",
+    "homeArena": {
+      "name": "GOR C-Tra Arena",
+      "location": "Cibeunying Kaler, Bandung",
+      "planningCapacity": 5000
+    }
+  },
+  {
+    "slug": "phnom-penh-naga",
+    "name": "Phnom Penh Naga",
+    "city": "Phnom Penh",
+    "nickname": "Naga",
+    "country": "Cambodia",
+    "countryCode": "KH",
+    "conference": "acl",
+    "displayOrder": 18,
+    "conferenceOrder": 8,
+    "proposedCode": "PPN",
+    "homeArena": {
+      "name": "Morodok Techo Indoor Stadium",
+      "location": "Chroy Changvar, Phnom Penh",
+      "planningCapacity": 5000
+    }
+  },
+  {
+    "slug": "chiang-mai-highlanders",
+    "name": "Chiang Mai Highlanders",
+    "city": "Chiang Mai",
+    "nickname": "Highlanders",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "conference": "acl",
+    "displayOrder": 19,
+    "conferenceOrder": 9,
+    "proposedCode": "CMH",
+    "homeArena": {
+      "name": "700th Anniversary Sports Complex – Gymnasium 2",
+      "location": "Don Kaeo, Mae Rim, Chiang Mai",
+      "planningCapacity": 5000
+    }
+  },
+  {
+    "slug": "da-nang-waves",
+    "name": "Da Nang Waves",
+    "city": "Da Nang",
+    "nickname": "Waves",
+    "country": "Vietnam",
+    "countryCode": "VN",
+    "conference": "acl",
+    "displayOrder": 20,
+    "conferenceOrder": 10,
+    "proposedCode": "DNW",
+    "homeArena": {
+      "name": "Tiên Sơn Sports Palace",
+      "location": "Hòa Cường, Da Nang",
+      "planningCapacity": 7200
+    }
+  }
+]

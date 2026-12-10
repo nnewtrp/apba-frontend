@@ -1,0 +1,1642 @@
+[
+  {
+    "teamSlug": "manila-lakans",
+    "signatureInspiration": "Philippine sun rays",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Royal Blue",
+          "hex": "#173B70"
+        },
+        "secondary2": {
+          "name": "Gold",
+          "hex": "#F2C14E"
+        },
+        "numberAndLettering": {
+          "name": "Royal Blue",
+          "hex": "#173B70"
+        },
+        "digitalContrast": "11.08:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Royal Blue",
+          "hex": "#173B70"
+        },
+        "secondary1": {
+          "name": "Gold",
+          "hex": "#F2C14E"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "11.08:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Gold",
+          "hex": "#F2C14E"
+        },
+        "secondary1": {
+          "name": "Royal Blue",
+          "hex": "#173B70"
+        },
+        "secondary2": {
+          "name": "Flag Red",
+          "hex": "#CE1126"
+        },
+        "numberAndLettering": {
+          "name": "Royal Blue",
+          "hex": "#173B70"
+        },
+        "digitalContrast": "6.60:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Flag Red",
+          "hex": "#CE1126"
+        },
+        "secondary1": {
+          "name": "Gold",
+          "hex": "#F2C14E"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "5.63:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "jakarta-garuda",
+    "signatureInspiration": "Garuda feathers and batik geometry",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Crimson",
+          "hex": "#C62828"
+        },
+        "secondary2": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "numberAndLettering": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "digitalContrast": "17.93:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Crimson",
+          "hex": "#C62828"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Garuda Gold",
+          "hex": "#C9A227"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "5.62:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "secondary1": {
+          "name": "Crimson",
+          "hex": "#C62828"
+        },
+        "secondary2": {
+          "name": "Garuda Gold",
+          "hex": "#C9A227"
+        },
+        "numberAndLettering": {
+          "name": "Garuda Gold",
+          "hex": "#C9A227"
+        },
+        "digitalContrast": "7.41:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Batik Brown",
+          "hex": "#795039"
+        },
+        "secondary1": {
+          "name": "Garuda Gold",
+          "hex": "#C9A227"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "6.95:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "bangkok-guardians",
+    "signatureInspiration": "Thai temple ornamentation",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "secondary1": {
+          "name": "Burgundy",
+          "hex": "#702B3A"
+        },
+        "secondary2": {
+          "name": "Gold",
+          "hex": "#D4AF37"
+        },
+        "numberAndLettering": {
+          "name": "Burgundy",
+          "hex": "#702B3A"
+        },
+        "digitalContrast": "8.30:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Burgundy",
+          "hex": "#702B3A"
+        },
+        "secondary1": {
+          "name": "Gold",
+          "hex": "#D4AF37"
+        },
+        "secondary2": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "numberAndLettering": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "digitalContrast": "8.30:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Royal Navy",
+          "hex": "#182B49"
+        },
+        "secondary1": {
+          "name": "Gold",
+          "hex": "#D4AF37"
+        },
+        "secondary2": {
+          "name": "Burgundy",
+          "hex": "#702B3A"
+        },
+        "numberAndLettering": {
+          "name": "Gold",
+          "hex": "#D4AF37"
+        },
+        "digitalContrast": "6.74:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Temple Green",
+          "hex": "#146B50"
+        },
+        "secondary1": {
+          "name": "Gold",
+          "hex": "#D4AF37"
+        },
+        "secondary2": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "numberAndLettering": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "digitalContrast": "5.36:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "cebu-voyagers",
+    "signatureInspiration": "Navigation stars and ocean currents",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Island Navy",
+          "hex": "#142D4E"
+        },
+        "secondary2": {
+          "name": "Ocean Blue",
+          "hex": "#0077B6"
+        },
+        "numberAndLettering": {
+          "name": "Island Navy",
+          "hex": "#142D4E"
+        },
+        "digitalContrast": "13.86:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Ocean Blue",
+          "hex": "#0077B6"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Coral",
+          "hex": "#F08080"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "4.87:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Island Navy",
+          "hex": "#142D4E"
+        },
+        "secondary1": {
+          "name": "Coral",
+          "hex": "#F08080"
+        },
+        "secondary2": {
+          "name": "Tropical Gold",
+          "hex": "#F4C542"
+        },
+        "numberAndLettering": {
+          "name": "Tropical Gold",
+          "hex": "#F4C542"
+        },
+        "digitalContrast": "8.52:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Coral",
+          "hex": "#F08080"
+        },
+        "secondary1": {
+          "name": "Island Navy",
+          "hex": "#142D4E"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "Island Navy",
+          "hex": "#142D4E"
+        },
+        "digitalContrast": "5.35:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "saigon-navigators",
+    "signatureInspiration": "Compass and river currents",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Deep Teal",
+          "hex": "#087E8B"
+        },
+        "secondary2": {
+          "name": "River Navy",
+          "hex": "#123047"
+        },
+        "numberAndLettering": {
+          "name": "River Navy",
+          "hex": "#123047"
+        },
+        "digitalContrast": "13.64:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Deep Teal",
+          "hex": "#087E8B"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Copper",
+          "hex": "#B87333"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "4.81:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "River Navy",
+          "hex": "#123047"
+        },
+        "secondary1": {
+          "name": "Heritage Yellow",
+          "hex": "#E4B844"
+        },
+        "secondary2": {
+          "name": "Deep Teal",
+          "hex": "#087E8B"
+        },
+        "numberAndLettering": {
+          "name": "Heritage Yellow",
+          "hex": "#E4B844"
+        },
+        "digitalContrast": "7.30:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Copper",
+          "hex": "#B87333"
+        },
+        "secondary1": {
+          "name": "River Navy",
+          "hex": "#123047"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "3.79:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "hanoi-dragons",
+    "signatureInspiration": "Dragon scales and lake currents",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Imperial Red",
+          "hex": "#B71C1C"
+        },
+        "secondary2": {
+          "name": "Gold",
+          "hex": "#D4AF37"
+        },
+        "numberAndLettering": {
+          "name": "Imperial Red",
+          "hex": "#B71C1C"
+        },
+        "digitalContrast": "6.57:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Imperial Red",
+          "hex": "#B71C1C"
+        },
+        "secondary1": {
+          "name": "Gold",
+          "hex": "#D4AF37"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "6.57:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Gold",
+          "hex": "#D4AF37"
+        },
+        "secondary1": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "secondary2": {
+          "name": "Imperial Red",
+          "hex": "#B71C1C"
+        },
+        "numberAndLettering": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "digitalContrast": "8.53:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Lake Jade",
+          "hex": "#277A60"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Gold",
+          "hex": "#D4AF37"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "5.20:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "yangon-golden-eagles",
+    "signatureInspiration": "Pagoda silhouettes and eagle feathers",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Dark Brown",
+          "hex": "#4B3621"
+        },
+        "secondary2": {
+          "name": "Golden Yellow",
+          "hex": "#D4A017"
+        },
+        "numberAndLettering": {
+          "name": "Dark Brown",
+          "hex": "#4B3621"
+        },
+        "digitalContrast": "11.36:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Golden Yellow",
+          "hex": "#D4A017"
+        },
+        "secondary1": {
+          "name": "Dark Brown",
+          "hex": "#4B3621"
+        },
+        "secondary2": {
+          "name": "Pagoda Maroon",
+          "hex": "#842D40"
+        },
+        "numberAndLettering": {
+          "name": "Dark Brown",
+          "hex": "#4B3621"
+        },
+        "digitalContrast": "4.78:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Dark Brown",
+          "hex": "#4B3621"
+        },
+        "secondary1": {
+          "name": "Golden Yellow",
+          "hex": "#D4A017"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "11.36:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Pagoda Maroon",
+          "hex": "#842D40"
+        },
+        "secondary1": {
+          "name": "Golden Yellow",
+          "hex": "#D4A017"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "8.64:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "surabaya-sharks",
+    "signatureInspiration": "Shark fins and crocodile scales",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Deep Navy",
+          "hex": "#172554"
+        },
+        "secondary2": {
+          "name": "Deep Ocean Blue",
+          "hex": "#006994"
+        },
+        "numberAndLettering": {
+          "name": "Deep Navy",
+          "hex": "#172554"
+        },
+        "digitalContrast": "14.69:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Deep Ocean Blue",
+          "hex": "#006994"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Silver",
+          "hex": "#B0BEC5"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "6.09:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Deep Navy",
+          "hex": "#172554"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Silver",
+          "hex": "#B0BEC5"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "14.69:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Crocodile Green",
+          "hex": "#26734D"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Deep Navy",
+          "hex": "#172554"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "5.77:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "johor-mariners",
+    "signatureInspiration": "Maritime rope and Johor flag geometry",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Malachite Green",
+          "hex": "#006B45"
+        },
+        "secondary2": {
+          "name": "Marine Blue",
+          "hex": "#173B70"
+        },
+        "numberAndLettering": {
+          "name": "Marine Blue",
+          "hex": "#173B70"
+        },
+        "digitalContrast": "11.08:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Malachite Green",
+          "hex": "#006B45"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Ice Grey",
+          "hex": "#DCE6E1"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "6.59:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Marine Blue",
+          "hex": "#173B70"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Malachite Green",
+          "hex": "#006B45"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "11.08:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Johor Red",
+          "hex": "#C8102E"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Marine Blue",
+          "hex": "#173B70"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "5.88:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "penang-straitsmen",
+    "signatureInspiration": "Peranakan tile geometry",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Heritage Brown",
+          "hex": "#795548"
+        },
+        "secondary2": {
+          "name": "Navy",
+          "hex": "#172554"
+        },
+        "numberAndLettering": {
+          "name": "Navy",
+          "hex": "#172554"
+        },
+        "digitalContrast": "14.69:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Heritage Brown",
+          "hex": "#795548"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Peranakan Teal",
+          "hex": "#008C8C"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "6.55:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Navy",
+          "hex": "#172554"
+        },
+        "secondary1": {
+          "name": "Sand Gold",
+          "hex": "#D6A84B"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "14.69:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Peranakan Teal",
+          "hex": "#008C8C"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Sand Gold",
+          "hex": "#D6A84B"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "4.09:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "manila-bayhawks",
+    "signatureInspiration": "Hawk feathers and bay sunset lines",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "secondary1": {
+          "name": "Bay Green",
+          "hex": "#176B55"
+        },
+        "secondary2": {
+          "name": "Copper",
+          "hex": "#B87333"
+        },
+        "numberAndLettering": {
+          "name": "Bay Green",
+          "hex": "#176B55"
+        },
+        "digitalContrast": "5.32:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Bay Green",
+          "hex": "#176B55"
+        },
+        "secondary1": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "secondary2": {
+          "name": "Copper",
+          "hex": "#B87333"
+        },
+        "numberAndLettering": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "digitalContrast": "5.32:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Bay Navy",
+          "hex": "#15384D"
+        },
+        "secondary1": {
+          "name": "Sunset Gold",
+          "hex": "#E5B54B"
+        },
+        "secondary2": {
+          "name": "Bay Green",
+          "hex": "#176B55"
+        },
+        "numberAndLettering": {
+          "name": "Sunset Gold",
+          "hex": "#E5B54B"
+        },
+        "digitalContrast": "6.48:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Copper",
+          "hex": "#B87333"
+        },
+        "secondary1": {
+          "name": "Bay Navy",
+          "hex": "#15384D"
+        },
+        "secondary2": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "numberAndLettering": {
+          "name": "Bay Navy",
+          "hex": "#15384D"
+        },
+        "digitalContrast": "3.25:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "jakarta-capitals",
+    "signatureInspiration": "Monas architectural geometry",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Electric Blue",
+          "hex": "#2878D0"
+        },
+        "secondary2": {
+          "name": "Charcoal",
+          "hex": "#292929"
+        },
+        "numberAndLettering": {
+          "name": "Charcoal",
+          "hex": "#292929"
+        },
+        "digitalContrast": "14.55:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Electric Blue",
+          "hex": "#2878D0"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Monas Gold",
+          "hex": "#D4AF37"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "4.48:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Charcoal",
+          "hex": "#292929"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Electric Blue",
+          "hex": "#2878D0"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "14.55:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Monas Gold",
+          "hex": "#D4AF37"
+        },
+        "secondary1": {
+          "name": "Charcoal",
+          "hex": "#292929"
+        },
+        "secondary2": {
+          "name": "Betawi Green",
+          "hex": "#20834D"
+        },
+        "numberAndLettering": {
+          "name": "Charcoal",
+          "hex": "#292929"
+        },
+        "digitalContrast": "6.92:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "bangkok-emeralds",
+    "signatureInspiration": "Emerald facets and temple ornament",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Emerald",
+          "hex": "#00866A"
+        },
+        "secondary2": {
+          "name": "Black",
+          "hex": "#202020"
+        },
+        "numberAndLettering": {
+          "name": "Black",
+          "hex": "#202020"
+        },
+        "digitalContrast": "16.29:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Emerald",
+          "hex": "#00866A"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Temple Gold",
+          "hex": "#D4AF37"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "4.55:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Black",
+          "hex": "#202020"
+        },
+        "secondary1": {
+          "name": "Emerald",
+          "hex": "#00866A"
+        },
+        "secondary2": {
+          "name": "Silver",
+          "hex": "#C0C0C0"
+        },
+        "numberAndLettering": {
+          "name": "Silver",
+          "hex": "#C0C0C0"
+        },
+        "digitalContrast": "8.96:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Temple Gold",
+          "hex": "#D4AF37"
+        },
+        "secondary1": {
+          "name": "Black",
+          "hex": "#202020"
+        },
+        "secondary2": {
+          "name": "Emerald",
+          "hex": "#00866A"
+        },
+        "numberAndLettering": {
+          "name": "Black",
+          "hex": "#202020"
+        },
+        "digitalContrast": "7.75:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "kuala-lumpur-skyliners",
+    "signatureInspiration": "Twin tower architectural lines",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Violet",
+          "hex": "#5B2C83"
+        },
+        "secondary2": {
+          "name": "Midnight Black",
+          "hex": "#171717"
+        },
+        "numberAndLettering": {
+          "name": "Midnight Black",
+          "hex": "#171717"
+        },
+        "digitalContrast": "17.93:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Violet",
+          "hex": "#5B2C83"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Silver",
+          "hex": "#C0C0C0"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "9.85:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Midnight Black",
+          "hex": "#171717"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Violet",
+          "hex": "#5B2C83"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "17.93:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Hibiscus Red",
+          "hex": "#C8102E"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Violet",
+          "hex": "#5B2C83"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "5.88:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "singapore-lions",
+    "signatureInspiration": "Lion mane and garden geometry",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Red",
+          "hex": "#A6192E"
+        },
+        "secondary2": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "numberAndLettering": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "digitalContrast": "17.93:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Red",
+          "hex": "#A6192E"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Champagne Gold",
+          "hex": "#D9C49A"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "7.50:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Champagne Gold",
+          "hex": "#D9C49A"
+        },
+        "secondary1": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "secondary2": {
+          "name": "Red",
+          "hex": "#A6192E"
+        },
+        "numberAndLettering": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "digitalContrast": "10.51:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Garden Green",
+          "hex": "#007A53"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Champagne Gold",
+          "hex": "#D9C49A"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "5.37:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "davao-phoenix",
+    "signatureInspiration": "Flames and orchid petals",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Magenta",
+          "hex": "#C2185B"
+        },
+        "secondary2": {
+          "name": "Orchid Violet",
+          "hex": "#763F98"
+        },
+        "numberAndLettering": {
+          "name": "Orchid Violet",
+          "hex": "#763F98"
+        },
+        "digitalContrast": "7.16:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Magenta",
+          "hex": "#C2185B"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Amber",
+          "hex": "#FFB300"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "5.87:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Amber",
+          "hex": "#FFB300"
+        },
+        "secondary1": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "secondary2": {
+          "name": "Magenta",
+          "hex": "#C2185B"
+        },
+        "numberAndLettering": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "digitalContrast": "9.99:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Orchid Violet",
+          "hex": "#763F98"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Amber",
+          "hex": "#FFB300"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "7.16:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "bandung-volcanoes",
+    "signatureInspiration": "Volcanic ridges and lava cracks",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Charcoal",
+          "hex": "#292929"
+        },
+        "secondary2": {
+          "name": "Volcanic Orange",
+          "hex": "#E65100"
+        },
+        "numberAndLettering": {
+          "name": "Charcoal",
+          "hex": "#292929"
+        },
+        "digitalContrast": "14.55:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Volcanic Orange",
+          "hex": "#E65100"
+        },
+        "secondary1": {
+          "name": "Charcoal",
+          "hex": "#292929"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "Charcoal",
+          "hex": "#292929"
+        },
+        "digitalContrast": "3.84:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Charcoal",
+          "hex": "#292929"
+        },
+        "secondary1": {
+          "name": "Volcanic Orange",
+          "hex": "#E65100"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "14.55:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Red",
+          "hex": "#C62828"
+        },
+        "secondary1": {
+          "name": "Charcoal",
+          "hex": "#292929"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "5.62:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "phnom-penh-naga",
+    "signatureInspiration": "Khmer naga scales and ornament",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Royal Purple",
+          "hex": "#6A1B9A"
+        },
+        "secondary2": {
+          "name": "Khmer Gold",
+          "hex": "#D4AF37"
+        },
+        "numberAndLettering": {
+          "name": "Royal Purple",
+          "hex": "#6A1B9A"
+        },
+        "digitalContrast": "9.39:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Royal Purple",
+          "hex": "#6A1B9A"
+        },
+        "secondary1": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary2": {
+          "name": "Silver",
+          "hex": "#BFC3C7"
+        },
+        "numberAndLettering": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "digitalContrast": "9.39:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "secondary1": {
+          "name": "Khmer Gold",
+          "hex": "#D4AF37"
+        },
+        "secondary2": {
+          "name": "Royal Purple",
+          "hex": "#6A1B9A"
+        },
+        "numberAndLettering": {
+          "name": "Khmer Gold",
+          "hex": "#D4AF37"
+        },
+        "digitalContrast": "8.53:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Khmer Gold",
+          "hex": "#D4AF37"
+        },
+        "secondary1": {
+          "name": "Royal Purple",
+          "hex": "#6A1B9A"
+        },
+        "secondary2": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "numberAndLettering": {
+          "name": "Black",
+          "hex": "#171717"
+        },
+        "digitalContrast": "8.53:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "chiang-mai-highlanders",
+    "signatureInspiration": "Mountain contours and Lanna patterns",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "secondary1": {
+          "name": "Mountain Purple",
+          "hex": "#512DA8"
+        },
+        "secondary2": {
+          "name": "Forest Green",
+          "hex": "#2E7D32"
+        },
+        "numberAndLettering": {
+          "name": "Mountain Purple",
+          "hex": "#512DA8"
+        },
+        "digitalContrast": "7.59:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Mountain Purple",
+          "hex": "#512DA8"
+        },
+        "secondary1": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "secondary2": {
+          "name": "Lanna Gold",
+          "hex": "#D4AF37"
+        },
+        "numberAndLettering": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "digitalContrast": "7.59:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Forest Green",
+          "hex": "#2E7D32"
+        },
+        "secondary1": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "secondary2": {
+          "name": "Lanna Gold",
+          "hex": "#D4AF37"
+        },
+        "numberAndLettering": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "digitalContrast": "4.25:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Terracotta",
+          "hex": "#B65A3C"
+        },
+        "secondary1": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "secondary2": {
+          "name": "Forest Green",
+          "hex": "#2E7D32"
+        },
+        "numberAndLettering": {
+          "name": "Cream",
+          "hex": "#F3E9D2"
+        },
+        "digitalContrast": "3.85:1"
+      }
+    }
+  },
+  {
+    "teamSlug": "da-nang-waves",
+    "signatureInspiration": "Ocean waves and Dragon Bridge curves",
+    "editions": {
+      "association": {
+        "primary": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "secondary1": {
+          "name": "Navy",
+          "hex": "#172554"
+        },
+        "secondary2": {
+          "name": "Sky Blue",
+          "hex": "#64B5F6"
+        },
+        "numberAndLettering": {
+          "name": "Navy",
+          "hex": "#172554"
+        },
+        "digitalContrast": "14.69:1"
+      },
+      "icon": {
+        "primary": {
+          "name": "Sky Blue",
+          "hex": "#64B5F6"
+        },
+        "secondary1": {
+          "name": "Navy",
+          "hex": "#172554"
+        },
+        "secondary2": {
+          "name": "Sunset Orange",
+          "hex": "#F28C28"
+        },
+        "numberAndLettering": {
+          "name": "Navy",
+          "hex": "#172554"
+        },
+        "digitalContrast": "6.64:1"
+      },
+      "statement": {
+        "primary": {
+          "name": "Navy",
+          "hex": "#172554"
+        },
+        "secondary1": {
+          "name": "Sky Blue",
+          "hex": "#64B5F6"
+        },
+        "secondary2": {
+          "name": "Sunset Orange",
+          "hex": "#F28C28"
+        },
+        "numberAndLettering": {
+          "name": "Sky Blue",
+          "hex": "#64B5F6"
+        },
+        "digitalContrast": "6.64:1"
+      },
+      "city": {
+        "primary": {
+          "name": "Sunset Orange",
+          "hex": "#F28C28"
+        },
+        "secondary1": {
+          "name": "Navy",
+          "hex": "#172554"
+        },
+        "secondary2": {
+          "name": "White",
+          "hex": "#FFFFFF"
+        },
+        "numberAndLettering": {
+          "name": "Navy",
+          "hex": "#172554"
+        },
+        "digitalContrast": "5.99:1"
+      }
+    }
+  }
+]

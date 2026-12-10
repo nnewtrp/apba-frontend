@@ -1,0 +1,14 @@
+[
+  {
+    "id": "apl",
+    "abbreviation": "APL",
+    "name": "ASEAN Premier League",
+    "displayOrder": 1
+  },
+  {
+    "id": "acl",
+    "abbreviation": "ACL",
+    "name": "ASEAN Continental League",
+    "displayOrder": 2
+  }
+]

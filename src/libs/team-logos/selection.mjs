@@ -18,3 +18,11 @@ export function selectTeamAssetV19(team,type,surface,cssWidth,dpr=1,format='webp
  if(!asset)throw new Error('Missing approved selection');
  return {asset,fallback:png&&png.src!==asset.src?png:undefined,tile:p.tile,variant:p.variant,targetWidth,densitySufficient:asset.format==='svg'||asset.width>=targetWidth};
 }
+
+export function getOriginalMinimalTeamAsset(team) {
+ const asset = groups.get(`${team}/minimal/original/v1.9/webp`)?.find(({ width }) => width === 256);
+ if (!asset) throw new Error(`Missing original minimal logo for ${team}`);
+
+ const { src, width, height } = asset;
+ return { src, width, height };
+}
