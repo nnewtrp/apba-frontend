@@ -36,13 +36,14 @@ export interface TeamRecord {
   readonly name: string;
   readonly city: string;
   readonly nickname: string;
+  readonly conference: Conference;
+}
+
+export interface TeamDetails extends Team {
   readonly country: string;
   readonly countryCode: string;
-  readonly conference: Conference;
-  readonly displayOrder: number;
-  readonly conferenceOrder: number;
   /** Provisional code pending league approval. */
-  readonly proposedCode: string;
+  readonly teamAbbreviation: string;
   readonly homeArena: TeamArena;
 }
 
