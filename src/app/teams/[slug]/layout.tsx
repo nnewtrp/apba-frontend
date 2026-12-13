@@ -24,7 +24,17 @@ export async function generateMetadata({ params }: LayoutProps<"/teams/[slug]">)
   const { slug } = await params;
   const team = await getProfile(slug);
 
-  return { title: `${team.name} | APBA Official Website` };
+  const { src, width, height } = team.logos.minimal;
+
+  return {
+    title: {
+      default: `${team.name} - Overview`,
+      template: `${team.name} - %s`,
+    },
+    icons: {
+      icon: { url: src, type: "image/webp", sizes: `${width}x${height}` },
+    },
+  };
 }
 
 export default async function TeamProfileLayout({ params, children }: LayoutProps<"/teams/[slug]">) {
