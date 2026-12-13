@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Container } from "@/components/foundations/container";
-import { getTeamBySlug, getTeams } from "@/services/team-service";
+import { getTeamProfileBySlug, getTeams } from "@/services/team-service";
 
 export async function generateStaticParams() {
   const teams = await getTeams();
@@ -11,7 +11,7 @@ export async function generateStaticParams() {
 
 export default async function TeamProfilePage({ params }: PageProps<"/teams/[slug]">) {
   const { slug } = await params;
-  const team = await getTeamBySlug(slug);
+  const team = await getTeamProfileBySlug(slug);
 
   if (!team) notFound();
 

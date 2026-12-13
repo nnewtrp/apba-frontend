@@ -39,12 +39,13 @@ export interface TeamRecord {
   readonly conference: Conference;
 }
 
-export interface TeamDetails extends Team {
+export interface TeamDetail {
+  readonly slug: TeamId;
   readonly country: string;
   readonly countryCode: string;
   /** Provisional code pending league approval. */
-  readonly teamAbbreviation: string;
-  readonly homeArena: TeamArena;
+  readonly abbreviation: string;
+  readonly arena: TeamArena;
 }
 
 export interface TeamLogo {
@@ -58,3 +59,5 @@ export interface Team extends TeamRecord {
   readonly colors: TeamColorPalette;
   readonly logos: { readonly minimal: TeamLogo };
 }
+
+export interface TeamProfile extends Team, TeamDetail {}

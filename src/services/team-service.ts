@@ -1,5 +1,5 @@
 import { getOriginalMinimalTeamAsset } from "@/libs/team-logos/selection.mjs";
-import type { Team, TeamDetails } from "@/types/team";
+import type { Team, TeamProfile } from "@/types/team";
 import { getTeamColorPalette, isTeamId } from "@/utils/team-colors";
 import teamDetails from "../../mocks/team-details.json";
 import teamRecords from "../../mocks/teams.json";
@@ -29,7 +29,7 @@ export async function getTeams(): Promise<readonly Team[]> {
   return [...teamRecords].map(resolveTeam);
 }
 
-export async function getTeamBySlug(slug: string): Promise<TeamDetails | undefined> {
+export async function getTeamProfileBySlug(slug: string): Promise<TeamProfile | undefined> {
   const record = teamRecords.find((team) => team.slug === slug);
   if (!record) return undefined;
 

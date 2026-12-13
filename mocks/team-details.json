@@ -1,222 +1,222 @@
 [
   {
     "slug": "bandung-volcanoes",
+    "abbreviation": "BDV",
     "country": "Indonesia",
     "countryCode": "ID",
-    "homeArena": {
+    "arena": {
       "name": "GOR C-Tra Arena",
       "location": "Cibeunying Kaler, Bandung",
       "planningCapacity": 5000
-    },
-    "teamAbbreviation": "BDV"
+    }
   },
   {
     "slug": "bangkok-emeralds",
+    "abbreviation": "BKE",
     "country": "Thailand",
     "countryCode": "TH",
-    "homeArena": {
+    "arena": {
       "name": "IMPACT Arena",
       "location": "Muang Thong Thani, Pak Kret, Nonthaburi",
       "planningCapacity": 12000
-    },
-    "teamAbbreviation": "BKE"
+    }
   },
   {
     "slug": "bangkok-guardians",
+    "abbreviation": "BKG",
     "country": "Thailand",
     "countryCode": "TH",
-    "homeArena": {
+    "arena": {
       "name": "Indoor Stadium Huamark",
       "location": "Bang Kapi, Bangkok",
       "planningCapacity": 6000
-    },
-    "teamAbbreviation": "BKG"
+    }
   },
   {
     "slug": "cebu-voyagers",
+    "abbreviation": "CBV",
     "country": "Philippines",
     "countryCode": "PH",
-    "homeArena": {
+    "arena": {
       "name": "SM Seaside Cebu Arena",
       "location": "South Road Properties, Cebu City",
       "planningCapacity": 16000
-    },
-    "teamAbbreviation": "CBV"
+    }
   },
   {
     "slug": "chiang-mai-highlanders",
+    "abbreviation": "CMH",
     "country": "Thailand",
     "countryCode": "TH",
-    "homeArena": {
+    "arena": {
       "name": "700th Anniversary Sports Complex – Gymnasium 2",
       "location": "Don Kaeo, Mae Rim, Chiang Mai",
       "planningCapacity": 5000
-    },
-    "teamAbbreviation": "CMH"
+    }
   },
   {
     "slug": "da-nang-waves",
+    "abbreviation": "DNW",
     "country": "Vietnam",
     "countryCode": "VN",
-    "homeArena": {
+    "arena": {
       "name": "Tiên Sơn Sports Palace",
       "location": "Hòa Cường, Da Nang",
       "planningCapacity": 7200
-    },
-    "teamAbbreviation": "DNW"
+    }
   },
   {
     "slug": "davao-phoenix",
+    "abbreviation": "DVP",
     "country": "Philippines",
     "countryCode": "PH",
-    "homeArena": {
+    "arena": {
       "name": "USeP Gymnasium and Cultural Center",
       "location": "Obrero, Davao City",
       "planningCapacity": 5000
-    },
-    "teamAbbreviation": "DVP"
+    }
   },
   {
     "slug": "hanoi-dragons",
+    "abbreviation": "HND",
     "country": "Vietnam",
     "countryCode": "VN",
-    "homeArena": {
+    "arena": {
       "name": "Quần Ngựa Sports Palace",
       "location": "Văn Cao, Hanoi",
       "planningCapacity": 5500
-    },
-    "teamAbbreviation": "HND"
+    }
   },
   {
     "slug": "jakarta-capitals",
+    "abbreviation": "JKC",
     "country": "Indonesia",
     "countryCode": "ID",
-    "homeArena": {
+    "arena": {
       "name": "Istora Gelora Bung Karno",
       "location": "Senayan, Jakarta",
       "planningCapacity": 7180
-    },
-    "teamAbbreviation": "JKC"
+    }
   },
   {
     "slug": "jakarta-garuda",
+    "abbreviation": "JKG",
     "country": "Indonesia",
     "countryCode": "ID",
-    "homeArena": {
+    "arena": {
       "name": "Indonesia Arena",
       "location": "Senayan, Jakarta",
       "planningCapacity": 16000
-    },
-    "teamAbbreviation": "JKG"
+    }
   },
   {
     "slug": "johor-mariners",
+    "abbreviation": "JHM",
     "country": "Malaysia",
     "countryCode": "MY",
-    "homeArena": {
+    "arena": {
       "name": "Arena Larkin Indoor Stadium",
       "location": "Larkin, Johor Bahru",
       "planningCapacity": 7000
-    },
-    "teamAbbreviation": "JHM"
+    }
   },
   {
     "slug": "kuala-lumpur-skyliners",
+    "abbreviation": "KLS",
     "country": "Malaysia",
     "countryCode": "MY",
-    "homeArena": {
+    "arena": {
       "name": "Unifi Arena",
       "location": "Bukit Jalil, Kuala Lumpur",
       "planningCapacity": 13000
-    },
-    "teamAbbreviation": "KLS"
+    }
   },
   {
     "slug": "manila-bayhawks",
+    "abbreviation": "MNB",
     "country": "Philippines",
     "countryCode": "PH",
-    "homeArena": {
+    "arena": {
       "name": "SM Mall of Asia Arena",
       "location": "Pasay, Metro Manila",
       "planningCapacity": 15000
-    },
-    "teamAbbreviation": "MNB"
+    }
   },
   {
     "slug": "manila-lakans",
+    "abbreviation": "MNL",
     "country": "Philippines",
     "countryCode": "PH",
-    "homeArena": {
+    "arena": {
       "name": "Smart Araneta Coliseum",
       "location": "Quezon City, Metro Manila",
       "planningCapacity": 14429
-    },
-    "teamAbbreviation": "MNL"
+    }
   },
   {
     "slug": "penang-straitsmen",
+    "abbreviation": "PGS",
     "country": "Malaysia",
     "countryCode": "MY",
-    "homeArena": {
+    "arena": {
       "name": "Setia SPICE Arena",
       "location": "Bayan Baru, Bayan Lepas, Penang",
       "planningCapacity": 10000
-    },
-    "teamAbbreviation": "PGS"
+    }
   },
   {
     "slug": "phnom-penh-naga",
+    "abbreviation": "PPN",
     "country": "Cambodia",
     "countryCode": "KH",
-    "homeArena": {
+    "arena": {
       "name": "Morodok Techo Indoor Stadium",
       "location": "Chroy Changvar, Phnom Penh",
       "planningCapacity": 5000
-    },
-    "teamAbbreviation": "PPN"
+    }
   },
   {
     "slug": "saigon-navigators",
+    "abbreviation": "SAN",
     "country": "Vietnam",
     "countryCode": "VN",
-    "homeArena": {
+    "arena": {
       "name": "Phú Thọ Indoor Stadium",
       "location": "Phú Thọ, Ho Chi Minh City",
       "planningCapacity": 5000
-    },
-    "teamAbbreviation": "SAN"
+    }
   },
   {
     "slug": "singapore-lions",
+    "abbreviation": "SGL",
     "country": "Singapore",
     "countryCode": "SG",
-    "homeArena": {
+    "arena": {
       "name": "Singapore Indoor Stadium",
       "location": "Kallang, Singapore",
       "planningCapacity": 12000
-    },
-    "teamAbbreviation": "SGL"
+    }
   },
   {
     "slug": "surabaya-sharks",
+    "abbreviation": "SBS",
     "country": "Indonesia",
     "countryCode": "ID",
-    "homeArena": {
+    "arena": {
       "name": "DBL Arena",
       "location": "Gayungan, Surabaya",
       "planningCapacity": 4400
-    },
-    "teamAbbreviation": "SBS"
+    }
   },
   {
     "slug": "yangon-golden-eagles",
+    "abbreviation": "YGE",
     "country": "Myanmar",
     "countryCode": "MM",
-    "homeArena": {
+    "arena": {
       "name": "National Indoor Stadium (1), Thuwunna",
       "location": "Thingangyun, Yangon",
       "planningCapacity": 10825
-    },
-    "teamAbbreviation": "YGE"
+    }
   }
 ]
