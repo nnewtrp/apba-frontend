@@ -9,10 +9,10 @@ export function TeamHero({ team }: { team: TeamProfile }) {
   const { asset: alternate } = selectTeamAssetV19(team.slug, "alternate", "team", 400, 2);
 
   return (
-    <header className="relative isolate overflow-hidden border-b-[3px] border-team-secondary bg-team-primary text-team-on-primary tablet-portrait:border-b-4">
+    <header className="relative isolate overflow-hidden bg-team-primary text-team-on-primary after:absolute after:inset-x-0 after:bottom-0 after:h-[3px] after:bg-team-secondary tablet-portrait:after:h-1">
       <TeamHeroWatermark src={alternate.src} />
       <Container>
-        <div className="relative grid min-h-[190px] grid-cols-[auto_minmax(0,1fr)] items-center gap-4 py-5 tablet-portrait:min-h-[250px] tablet-portrait:gap-6 tablet-portrait:pe-62 tablet-landscape:pe-72 desktop:min-h-[300px] desktop:gap-8 desktop:pe-100">
+        <div className="relative grid min-h-39 grid-cols-[auto_minmax(0,1fr)] items-center gap-4 py-4 tablet-portrait:min-h-46 tablet-portrait:gap-6 tablet-portrait:pe-62 tablet-landscape:pe-72 desktop:min-h-52 desktop:gap-8 desktop:pe-100">
           <Image
             src={crest.src}
             width={crest.width}
