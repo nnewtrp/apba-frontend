@@ -1,0 +1,43 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { cache } from "react";
+import { Container } from "@/components/foundations/container";
+import { TeamHero } from "@/components/teams/profile/team-hero";
+import { TeamProfileTabs } from "@/components/teams/profile/team-profile-tabs";
+import { TeamTheme } from "@/components/teams/team-theme";
+import { getTeamProfileBySlug, getTeams } from "@/services/team-service";
+import { getTeamTextColorOnWhite } from "@/utils/team-colors";
+
+const getProfile = cache(async (slug: string) => {
+  const team = await getTeamProfileBySlug(slug);
+  if (!team) notFound();
+
+  return team;
+});
+
+export async function generateStaticParams() {
+  const teams = await getTeams();
+  return teams.map(({ slug }) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: LayoutProps<"/teams/[slug]">): Promise<Metadata> {
+  const { slug } = await params;
+  const team = await getProfile(slug);
+
+  return { title: `${team.name} | APBA Official Website` };
+}
+
+export default async function TeamProfileLayout({ params, children }: LayoutProps<"/teams/[slug]">) {
+  const { slug } = await params;
+  const team = await getProfile(slug);
+
+  return (
+    <TeamTheme team={team.id}>
+      <main>
+        <TeamHero team={team} />
+        <TeamProfileTabs slug={team.slug} activeColor={getTeamTextColorOnWhite(team.colors.primary.hex)} />
+        <Container className="py-6 tablet-portrait:py-8">{children}</Container>
+      </main>
+    </TeamTheme>
+  );
+}
