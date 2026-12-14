@@ -3,6 +3,7 @@
 @import "./team-theme.css";
 @import "./navigation.css";
 @import "./hero-banner.css";
+@import "./page-status.css";
 
 @layer base {
   html:has([data-navigation-drawer][open]) {
@@ -10,10 +11,15 @@
   }
 
   body {
+    display: flex;
+    flex-direction: column;
+    min-block-size: 100dvh;
     background: var(--background);
     color: var(--foreground);
     @apply font-body text-body-md;
   }
+
+  body > main { flex: 1; }
 
   h1 { @apply font-heading text-heading-1; }
   h2 { @apply font-heading text-heading-2; }
@@ -78,7 +84,7 @@
   }
 
   @media (hover: hover) {
-    .button:enabled:hover {
+    .button:not(:disabled):hover {
       background-color: var(--button-hover);
     }
   }

@@ -62,6 +62,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Navigation />
         </Suspense>
         {children}
+        <footer className="mt-auto bg-footer py-4 text-footer-foreground">
+          <p className="content-container text-caption">ASEAN Professional Basketball Association</p>
+        </footer>
       </body>
     </html>
   );

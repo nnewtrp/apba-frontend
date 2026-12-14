@@ -8,12 +8,7 @@ import { TeamTheme } from "@/components/teams/team-theme";
 import { getTeamProfileBySlug, getTeams } from "@/services/team-service";
 import { getTeamTextColorOnWhite } from "@/utils/team-colors";
 
-const getProfile = cache(async (slug: string) => {
-  const team = await getTeamProfileBySlug(slug);
-  if (!team) notFound();
-
-  return team;
-});
+const getProfile = cache(getTeamProfileBySlug);
 
 export async function generateStaticParams() {
   const teams = await getTeams();
@@ -23,6 +18,8 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: LayoutProps<"/teams/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const team = await getProfile(slug);
+
+  if (!team) return { title: { absolute: "Page Not Found | APBA" } };
 
   const { src, width, height } = team.logos.minimal;
 
@@ -40,6 +37,8 @@ export async function generateMetadata({ params }: LayoutProps<"/teams/[slug]">)
 export default async function TeamProfileLayout({ params, children }: LayoutProps<"/teams/[slug]">) {
   const { slug } = await params;
   const team = await getProfile(slug);
+
+  if (!team) notFound();
 
   return (
     <TeamTheme team={team.id}>

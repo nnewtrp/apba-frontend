@@ -31,7 +31,8 @@ function NavigationLinks({
           <li key={href}>
             <Link
               href={href}
-              aria-current={exact ? "page" : active ? "location" : undefined}
+              aria-current={exact ? "page" : undefined}
+              data-section-active={!exact && active ? "" : undefined}
               onNavigate={onNavigate}
             >
               {label}

@@ -1,3 +1,9 @@
+export type NavigationItem = {
+  label: string;
+  href?: string;
+  children?: readonly NavigationItem[];
+};
+
 export const navigationLinks = [
   { label: "Home", href: "/" },
   { label: "News", href: "/news" },
@@ -9,4 +15,4 @@ export const navigationLinks = [
   { label: "Watch", href: "/watch" },
   { label: "Tickets", href: "/tickets" },
   { label: "Shop", href: "/shop" },
-] as const;
+] as const satisfies readonly NavigationItem[];
