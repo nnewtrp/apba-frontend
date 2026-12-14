@@ -63,7 +63,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </Suspense>
         {children}
         <footer className="mt-auto bg-footer py-4 text-footer-foreground">
-          <p className="content-container text-caption">ASEAN Professional Basketball Association</p>
+          <div className="content-container flex flex-wrap justify-between gap-x-4 gap-y-1 text-caption">
+            <p>ASEAN Professional Basketball Association</p>
+            <p className="ms-auto text-right">All content on this site is AI-generated.</p>
+          </div>
         </footer>
       </body>
     </html>

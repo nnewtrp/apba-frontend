@@ -25,7 +25,7 @@ export function TeamOverview({ team, performance, nextGame, recentResults, roste
           <TeamLatestNews slug={slug} articles={latestNews} />
         </div>
         <div className={`grid min-w-0 gap-4 tablet-portrait:gap-5 tablet-landscape:col-start-2 tablet-landscape:row-start-1 tablet-landscape:gap-6 ${noCompetition ? "max-tablet-landscape:row-start-1" : ""}`}>
-          <TeamHomeArena arena={arena} />
+          <TeamHomeArena slug={slug} arena={arena} />
           <TeamColorsPreview slug={slug} colors={colors} />
         </div>
       </div>
