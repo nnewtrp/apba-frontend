@@ -46,6 +46,8 @@ export interface TeamDetail {
   /** Provisional code pending league approval. */
   readonly abbreviation: string;
   readonly arena: TeamArena;
+  readonly foundedYear: number | null;
+  readonly description: string | null;
 }
 
 export interface TeamLogo {

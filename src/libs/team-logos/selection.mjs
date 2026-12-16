@@ -19,8 +19,13 @@ export function selectTeamAssetV19(team,type,surface,cssWidth,dpr=1,format='webp
  return {asset,fallback:png&&png.src!==asset.src?png:undefined,tile:p.tile,variant:p.variant,targetWidth,densitySufficient:asset.format==='svg'||asset.width>=targetWidth};
 }
 
+export function getOriginalTeamAsset(team, type, targetWidth) {
+ const assets = groups.get(`${team}/${type}/original/v1.9/webp`);
+ return assets?.find(({ width }) => width >= targetWidth) ?? assets?.at(-1);
+}
+
 export function getOriginalMinimalTeamAsset(team) {
- const asset = groups.get(`${team}/minimal/original/v1.9/webp`)?.find(({ width }) => width === 256);
+ const asset = getOriginalTeamAsset(team, "minimal", 256);
  if (!asset) throw new Error(`Missing original minimal logo for ${team}`);
 
  const { src, width, height } = asset;

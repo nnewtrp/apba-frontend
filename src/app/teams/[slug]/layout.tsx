@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { cache } from "react";
+import { cache, Suspense } from "react";
 import { Container } from "@/components/foundations/container";
 import { TeamHero } from "@/components/teams/profile/team-hero";
 import { TeamProfileTabs } from "@/components/teams/profile/team-profile-tabs";
@@ -34,7 +34,19 @@ export async function generateMetadata({ params }: LayoutProps<"/teams/[slug]">)
   };
 }
 
-export default async function TeamProfileLayout({ params, children }: LayoutProps<"/teams/[slug]">) {
+export default function TeamProfileLayout(props: LayoutProps<"/teams/[slug]">) {
+  return (
+    <Suspense fallback={
+      <Container as="main" className="py-6 tablet-portrait:py-8">
+        <p role="status" className="text-muted-foreground">Loading team profile…</p>
+      </Container>
+    }>
+      <TeamProfileContent {...props} />
+    </Suspense>
+  );
+}
+
+async function TeamProfileContent({ params, children }: LayoutProps<"/teams/[slug]">) {
   const { slug } = await params;
   const team = await getProfile(slug);
 

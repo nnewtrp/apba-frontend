@@ -1,0 +1,86 @@
+.uniform {
+  position: relative;
+  height: 100%;
+  aspect-ratio: 5 / 9;
+  container-type: inline-size;
+}
+
+.jersey,
+.shorts {
+  position: absolute;
+  background-color: var(--body-color);
+}
+
+.jersey {
+  inset: 0 6% 39%;
+  overflow: hidden;
+  clip-path: polygon(0 30%, 8% 4%, 30% 0, 70% 0, 92% 4%, 100% 30%, 100% 100%, 0 100%);
+  /* Cut inside the piping so no body color bleeds into the armholes. */
+  mask:
+    radial-gradient(ellipse 17% 30% at -5% 6%, transparent 98%, black 100%),
+    radial-gradient(ellipse 17% 30% at 105% 6%, transparent 98%, black 100%);
+  mask-composite: intersect;
+  box-shadow: inset 4cqw 0 var(--trim), inset -4cqw 0 var(--trim);
+}
+
+.collar {
+  position: absolute;
+  background: var(--neutral-light-grey);
+  border-radius: 50%;
+  inset: -18% 29% auto;
+  height: 36%;
+  border: 3cqw solid var(--trim);
+}
+
+.jersey::before,
+.jersey::after {
+  position: absolute;
+  content: "";
+  top: -26%;
+  width: 40%;
+  height: 64%;
+  border-radius: 50%;
+  background: var(--piping);
+}
+
+.jersey::before { left: -25%; }
+.jersey::after { right: -25%; }
+
+.nickname,
+.number {
+  position: absolute;
+  text-align: center;
+  color: var(--lettering);
+}
+
+.nickname {
+  inset: 23% 9% 48%;
+  display: grid;
+  place-items: center;
+  font: 700 14cqw/1 var(--font-display);
+}
+
+.number {
+  inset: 52% 0 auto;
+  font: 800 37cqw/1 var(--font-display);
+}
+
+.shorts {
+  inset: 64% 0 0;
+  clip-path: polygon(8% 0, 92% 0, 100% 100%, 53% 100%, 50% 66%, 47% 100%, 0 100%);
+  box-shadow: inset 0 5cqw var(--trim), inset 0 -4cqw var(--trim), inset 0 -6cqw var(--piping);
+}
+
+.shorts::before,
+.shorts::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 5%;
+  background: var(--trim);
+  border-inline: 1cqw solid var(--piping);
+}
+
+.shorts::before { left: 4%; transform: skewX(-7deg); }
+.shorts::after { right: 4%; transform: skewX(7deg); }
