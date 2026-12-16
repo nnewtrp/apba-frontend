@@ -22,18 +22,15 @@ export function getTeamUniforms(slug: TeamId): TeamUniform[] {
 
 type Mark = "traditional" | "minimal" | "alternate" | "nickname";
 
-export function getIdentityMark(slug: TeamId, type: Mark, width: number) {
+export function getShowcaseLogo(slug: TeamId, type: Mark) {
+  const width = type === "nickname" ? 384 : 200;
+  // Traditional crests are catalogued only as transparent artwork.
+  const original = getOriginalTeamAsset(slug, type, width * 2);
+  if (original) return original.src;
+
   try {
     return selectTeamAssetV19(slug, type, "white", width, 2).asset.src;
   } catch {
     return undefined;
   }
-}
-
-export function getShowcaseLogo(slug: TeamId, type: Exclude<Mark, "nickname">) {
-  if (type !== "traditional") {
-    const original = getOriginalTeamAsset(slug, type, 400);
-    if (original) return original.src;
-  }
-  return getIdentityMark(slug, type, 200);
 }

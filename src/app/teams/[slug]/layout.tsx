@@ -5,6 +5,7 @@ import { Container } from "@/components/foundations/container";
 import { TeamHero } from "@/components/teams/profile/team-hero";
 import { TeamProfileTabs } from "@/components/teams/profile/team-profile-tabs";
 import { TeamTheme } from "@/components/teams/team-theme";
+import { selectTeamAssetV19 } from "@/libs/team-logos/selection.mjs";
 import { getTeamProfileBySlug, getTeams } from "@/services/team-service";
 import { getTeamTextColorOnWhite } from "@/utils/team-colors";
 
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: LayoutProps<"/teams/[slug]">)
 
   if (!team) return { title: { absolute: "Page Not Found | APBA" } };
 
-  const { src, width, height } = team.logos.minimal;
+  const { src, width, height } = selectTeamAssetV19(team.slug, "minimal", "white", 256).asset;
 
   return {
     title: {

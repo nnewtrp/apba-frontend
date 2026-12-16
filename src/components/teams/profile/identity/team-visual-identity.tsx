@@ -1,5 +1,5 @@
 import { TeamBrandCard } from "@/components/teams/team-brand-card";
-import { getIdentityMark, getShowcaseLogo } from "@/services/team-identity-service";
+import { getShowcaseLogo } from "@/services/team-identity-service";
 import type { Team } from "@/types/team";
 
 const logos = [
@@ -21,7 +21,7 @@ export function TeamVisualIdentity({ slug, name }: Pick<Team, "slug" | "name">) 
         wordmark
         name={name}
         label="Nickname Wordmark"
-        src={getIdentityMark(slug, "nickname", 384)}
+        src={getShowcaseLogo(slug, "nickname")}
       />
     </section>
   );
