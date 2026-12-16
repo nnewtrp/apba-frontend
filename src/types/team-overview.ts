@@ -1,4 +1,5 @@
 import type { GameCategory, GameResult, GameStatus } from "@/constants/theme";
+import type { RosterPlayer } from "@/types/roster";
 import type { Team, TeamId, TeamProfile } from "@/types/team";
 
 export interface TeamPerformance {
@@ -39,17 +40,6 @@ interface OverviewImage {
   height: number;
 }
 
-export interface OverviewRosterMember {
-  id: string;
-  teamSlug: TeamId;
-  seasonId: string;
-  name: string;
-  number: string;
-  position: string;
-  featured?: boolean;
-  photo?: OverviewImage;
-}
-
 export interface OverviewNewsArticle {
   href: `/${string}`;
   headline: string;
@@ -63,7 +53,6 @@ export interface TeamOverviewSources {
   seasonId?: string;
   standings?: readonly TeamPerformance[];
   games?: readonly OverviewGame[];
-  roster?: readonly OverviewRosterMember[];
   publishedNews?: readonly OverviewNewsArticle[];
 }
 
@@ -72,6 +61,6 @@ export interface TeamOverviewData {
   performance: TeamPerformance | null;
   nextGame: OverviewGame | null;
   recentResults: readonly TeamRecentResult[];
-  rosterPreview: readonly OverviewRosterMember[];
+  rosterPreview: readonly RosterPlayer[];
   latestNews: readonly OverviewNewsArticle[];
 }

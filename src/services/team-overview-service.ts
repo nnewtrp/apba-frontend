@@ -1,3 +1,4 @@
+import { getTeamPinnedPlayers } from "@/services/roster-service";
 import { getTeamProfileBySlug } from "@/services/team-service";
 import type { TeamId } from "@/types/team";
 import type { OverviewGame, TeamOverviewData, TeamOverviewSources, TeamRecentResult } from "@/types/team-overview";
@@ -49,12 +50,6 @@ export function getRecentTeamResults(slug: TeamId, sources: TeamOverviewSources,
     .slice(0, limit);
 }
 
-export function getTeamRosterPreview(slug: TeamId, { seasonId, roster = [] }: TeamOverviewSources, limit = 5) {
-  return roster.filter((member) => member.teamSlug === slug && member.seasonId === seasonId)
-    .sort((first, second) => Number(Boolean(second.featured)) - Number(Boolean(first.featured)))
-    .slice(0, limit);
-}
-
 export function getLatestTeamNews(
   slug: TeamId,
   { publishedNews = [] }: TeamOverviewSources,
@@ -79,7 +74,7 @@ export async function getTeamOverviewBySlug(slug: string, sources: TeamOverviewS
     performance: getTeamPerformance(team.slug, sources),
     nextGame: getNextTeamGame(team.slug, sources),
     recentResults: getRecentTeamResults(team.slug, sources),
-    rosterPreview: getTeamRosterPreview(team.slug, sources),
+    rosterPreview: getTeamPinnedPlayers(team.slug),
     latestNews: getLatestTeamNews(team.slug, sources),
   };
 }
