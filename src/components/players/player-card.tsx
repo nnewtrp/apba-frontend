@@ -1,6 +1,7 @@
 import { CountryFlag } from "@/components/foundations/country-flag";
 import { basketballPositions } from "@/constants/basketball-positions";
 import type { RosterPlayer } from "@/types/roster";
+import { CaptainBadge } from "./captain-badge";
 import { PlayerPortrait } from "./player-portrait";
 
 type PlayerCardProps = {
@@ -26,11 +27,7 @@ export function PlayerCard({ player, variant, numberColor, watermark, age }: Pla
           <p className={`font-promo leading-none tabular-nums ${full ? "text-4xl" : "text-3xl"}`} style={{ color: numberColor }}>
             <span className="sr-only">Jersey number </span>{player.jerseyNumber}
           </p>
-          {player.captain && (
-            <span className="rounded-default border border-neutral-light-grey px-1.5 py-0.5 text-caption font-semibold text-neutral-grey">
-              Captain
-            </span>
-          )}
+          {player.captain && <CaptainBadge />}
         </div>
         <h3 className={`wrap-anywhere font-bold ${full ? "text-heading-4" : "text-heading-5"}`}>{player.fullName}</h3>
         {full ? (
