@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useState } from "react";
 import { getCountryFlagUrl } from "@/utils/country-flag";
 
@@ -18,14 +17,14 @@ export function CountryFlag({ countryCode, countryName, compact }: CountryFlagPr
   return (
     <span className="inline-flex min-w-0 items-center gap-1.5">
       {showFlag && (
-        <span className="grid h-[15px] w-5 shrink-0 place-items-center">
-          <Image
+        <span className="flex h-[15px] w-5 shrink-0 items-center justify-center">
+          {/* FlagCDN serves 40px images with varying aspect ratios. Let the outline follow the intrinsic image. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
             src={src}
             alt=""
-            width={20}
-            height={15}
-            unoptimized
-            className="h-auto max-h-full w-auto max-w-full outline-1 outline-neutral-light-grey"
+            loading="lazy"
+            className="max-h-full max-w-full outline-1 outline-neutral-light-grey"
             onError={() => setFailedSrc(src)}
           />
         </span>
