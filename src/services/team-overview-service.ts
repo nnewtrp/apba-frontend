@@ -1,3 +1,4 @@
+import { APBA_MOCK_CLOCK } from "@/constants/mock-clock";
 import { getTeamPinnedPlayers } from "@/services/roster-service";
 import { getTeamProfileBySlug } from "@/services/team-service";
 import type { TeamId } from "@/types/team";
@@ -17,7 +18,7 @@ export function getNextTeamGame(slug: TeamId, sources: TeamOverviewSources, now?
   const scheduled = getTeamGames(slug, sources).filter((game) => game.status === "scheduled");
   if (scheduled.length === 0) return null;
 
-  const cutoff = now ?? Date.now();
+  const cutoff = now ?? Date.parse(APBA_MOCK_CLOCK.currentDateTime);
   return scheduled
     .filter((game) => Date.parse(game.startsAt) >= cutoff)
     .sort((first, second) => Date.parse(first.startsAt) - Date.parse(second.startsAt))[0] ?? null;
@@ -59,7 +60,7 @@ export function getLatestTeamNews(
   const stories = publishedNews.filter((story) => story.teamSlugs.includes(slug));
   if (stories.length === 0) return [];
 
-  const cutoff = now ?? Date.now();
+  const cutoff = now ?? Date.parse(APBA_MOCK_CLOCK.currentDateTime);
   return stories.filter((story) => Date.parse(story.publishedAt) <= cutoff)
     .sort((first, second) => Date.parse(second.publishedAt) - Date.parse(first.publishedAt))
     .slice(0, limit);

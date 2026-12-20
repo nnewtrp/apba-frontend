@@ -46,7 +46,7 @@ it("matches all team identities, conference assignments and home venues to the m
 
 describe.each(seasons)("$seasonId regular season", (season) => {
   const current = season.seasonId === config.currentSeasonId;
-  const schedule = games.filter((game) => game.seasonId === season.seasonId)
+  const seasonGames = games.filter((game) => game.seasonId === season.seasonId)
     .sort((a, b) => Date.parse(a.tipoffAtUtc) - Date.parse(b.tipoffAtUtc));
   const rows = standings.filter((row) => row.seasonId === season.seasonId);
 
@@ -56,10 +56,10 @@ describe.each(seasons)("$seasonId regular season", (season) => {
       roundsScheduled: 38, roundsCompleted: current ? 24 : 38, gamesPerTeam: 38,
       gamesScheduled: 380, gamesCompleted: current ? 240 : 380, gamesRemaining: current ? 140 : 0,
     });
-    expect(schedule).toHaveLength(380);
-    expect(schedule.filter((game) => game.status === "final")).toHaveLength(season.gamesCompleted);
-    expect(schedule.filter((game) => game.status === "scheduled")).toHaveLength(season.gamesRemaining);
-    for (const game of schedule) {
+    expect(seasonGames).toHaveLength(380);
+    expect(seasonGames.filter((game) => game.status === "final")).toHaveLength(season.gamesCompleted);
+    expect(seasonGames.filter((game) => game.status === "scheduled")).toHaveLength(season.gamesRemaining);
+    for (const game of seasonGames) {
       const home = master.get(game.homeTeamId);
       const away = master.get(game.awayTeamId);
       const venue = venues.get(game.homeTeamId);
@@ -91,7 +91,7 @@ describe.each(seasons)("$seasonId regular season", (season) => {
   it.each(rows)("$teamId plays every opponent home and away and counts only finals", (row: TeamStanding) => {
     const { teamId } = row;
     expect(row.conference).toBe(master.get(teamId)?.conference.toUpperCase());
-    const teamGames = schedule.filter((game) => game.homeTeamId === teamId || game.awayTeamId === teamId);
+    const teamGames = seasonGames.filter((game) => game.homeTeamId === teamId || game.awayTeamId === teamId);
     const opponents = [...master.keys()].filter((slug) => slug !== teamId).sort();
     expect(teamGames).toHaveLength(38);
     expect(teamGames.map((game) => game.round).sort((a, b) => a - b)).toEqual(Array.from({ length: 38 }, (_, i) => i + 1));

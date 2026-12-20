@@ -6,7 +6,7 @@ import { GET as season } from "@/app/api/seasons/[seasonId]/route";
 import { GET as standings } from "@/app/api/standings/route";
 import { isGame, isSeason, isTeamStanding } from "@/schemas/regular-season";
 import {
-  getCompletedGames, getGameById, getGames, getLatestTeamGame, getNextTeamGame, getTeamSchedule, getUpcomingGames,
+  getCompletedGames, getGameById, getGames, getLatestTeamGame, getNextTeamGame, getTeamGames, getUpcomingGames,
 } from "@/services/game-service";
 import { getCurrentSeason, getSeasonById, getSeasonOptions, getSeasons } from "@/services/season-service";
 import { getConferenceStandings, getStandings, getTeamStanding, getTopTeams } from "@/services/standings-service";
@@ -51,10 +51,10 @@ it("keeps conference ranks separate and honors the supplied order for ties", asy
 });
 
 it("links chronological home and away fixtures to last and next game IDs without consulting today's date", async () => {
-  const schedule = await getTeamSchedule(teamId);
-  expect(schedule).toHaveLength(38);
-  expect(schedule.filter((g) => g.homeTeamId === teamId)).toHaveLength(19);
-  expect(schedule.filter((g) => g.awayTeamId === teamId)).toHaveLength(19);
+  const teamGames = await getTeamGames(teamId);
+  expect(teamGames).toHaveLength(38);
+  expect(teamGames.filter((g) => g.homeTeamId === teamId)).toHaveLength(19);
+  expect(teamGames.filter((g) => g.awayTeamId === teamId)).toHaveLength(19);
   expect(await getCompletedGames()).toHaveLength(240);
   expect(await getUpcomingGames()).toHaveLength(140);
   const row = await getTeamStanding(teamId);

@@ -9,7 +9,9 @@ import snapshot from "../../mocks/data/games.json";
 export const gameMetadata = readMetadata(snapshot);
 const games = readRows("games", snapshot.games, isGame);
 const gamesById = new Map(games.map((game) => [game.gameId, game]));
-const chronological = [...games].sort((a, b) => Date.parse(a.tipoffAtUtc) - Date.parse(b.tipoffAtUtc));
+const chronological = [...games].sort((a, b) =>
+  Date.parse(a.tipoffAtUtc) - Date.parse(b.tipoffAtUtc) || a.gameId.localeCompare(b.gameId),
+);
 
 export async function getGameById(gameId: string) {
   const game = gamesById.get(gameId);
@@ -42,7 +44,7 @@ export async function getUpcomingGames(filters: Omit<GameFilters, "status"> = {}
   return (await getGames(filters)).filter((game) => game.status === "scheduled");
 }
 
-export async function getTeamSchedule(teamId: TeamId, seasonId?: SeasonId) {
+export async function getTeamGames(teamId: TeamId, seasonId?: SeasonId) {
   return getGames({ teamId, seasonId });
 }
 

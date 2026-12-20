@@ -97,7 +97,7 @@ import { ConferenceTheme } from "@/components/conference-theme";
 
 <ConferenceTheme theme="acl">
   <button className="bg-primary text-primary-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground">
-    ACL schedule
+    ACL games
   </button>
 </ConferenceTheme>
 ```
@@ -107,10 +107,10 @@ or `table` when a wrapper would interfere with the markup. An explicit
 `data-theme="apba"` resets the brand tokens within a conference scope.
 Navigation, footer, and functional colors are shared across all scopes.
 
-Use APBA on the home page, association-wide news, standings and schedules,
+Use APBA on the home page, association-wide news, standings and games,
 team and player directories, statistics, playoffs, All-Star events, awards,
 About pages, and general controls. Apply APL or ACL scopes to the respective
-conference standings, labels, game categories, schedule filters, statistics,
+conference standings, labels, game categories, game filters, statistics,
 and indicators.
 
 Use `gameCategoryThemes` to map Interleague to APBA and conference games to APL
