@@ -4,6 +4,7 @@ import { parseConference, parseTeamId, SeasonQueryError } from "@/schemas/season
 import { resolveSeason } from "@/services/season-service";
 import type { ConferenceCode, ConferenceStandings, SeasonId } from "@/types/regular-season";
 import type { TeamId } from "@/types/team";
+import { rankLeague } from "@/utils/league-ranking";
 import snapshot from "../../mocks/data/standings.json";
 
 export const standingsMetadata = { ...readMetadata(snapshot), rankingPolicy: snapshot.rankingPolicy };
@@ -20,6 +21,12 @@ export async function getStandings(seasonId?: SeasonId): Promise<ConferenceStand
 
 export async function getConferenceStandings(conference: ConferenceCode, seasonId?: SeasonId) {
   return (await getStandings(seasonId))[parseConference(conference)];
+}
+
+export async function getLeagueStandings(seasonId?: SeasonId) {
+  const { getCompletedGames } = await import("@/services/game-service");
+  const [tables, games] = await Promise.all([getStandings(seasonId), getCompletedGames({ seasonId })]);
+  return rankLeague([...tables.APL, ...tables.ACL], games);
 }
 
 export async function getTeamStanding(teamId: TeamId, seasonId?: SeasonId) {

@@ -112,3 +112,12 @@ export interface TeamStanding extends GameRecord {
 }
 
 export type ConferenceStandings = Record<ConferenceCode, readonly TeamStanding[]>;
+
+export type StandingsView = "ALL" | ConferenceCode | "APBA";
+export type PlayoffPosition = "semifinal" | "wildcard" | "outside";
+
+export interface LeagueStanding extends TeamStanding {
+  /** The original rank and gamesBehind remain conference-specific. */
+  leagueRank: number;
+  leagueGamesBehind: number;
+}

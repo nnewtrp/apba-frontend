@@ -1,4 +1,9 @@
-import type { GameRecord, TeamStanding } from "@/types/regular-season";
+import type { GameRecord, PlayoffPosition, TeamStanding } from "@/types/regular-season";
+
+export function getPlayoffPosition(conferenceRank: number): PlayoffPosition {
+  if (conferenceRank === 1 || conferenceRank === 2) return "semifinal";
+  return conferenceRank >= 3 && conferenceRank <= 6 ? "wildcard" : "outside";
+}
 
 export function formatWinPercentage(value: number | null) {
   return value === null ? "—" : value.toFixed(3).replace(/^0\./, ".");

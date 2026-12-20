@@ -2,6 +2,62 @@
   "home": {
     "title": "APBA | ASEAN Professional Basketball Association"
   },
+  "standings": {
+    "title": "Standings",
+    "phase": "Regular Season",
+    "season": "Season",
+    "status": {
+      "in-progress": "In progress",
+      "completed": "Completed"
+    },
+    "view": "Standings view",
+    "views": {
+      "ALL": "ALL",
+      "APL": "APL",
+      "ACL": "ACL",
+      "APBA": "APBA"
+    },
+    "tables": {
+      "APL": "APL Conference",
+      "ACL": "ACL Conference",
+      "APBA": "APBA Overall"
+    },
+    "rank": "Rank",
+    "team": "Team",
+    "conferenceRank": "Conference rank",
+    "columns": {
+      "GP": "Games played",
+      "W": "Wins",
+      "L": "Losses",
+      "PCT": "Win percentage",
+      "GB": "Games behind",
+      "HOME": "Home record",
+      "AWAY": "Away record",
+      "CONF": "Conference record",
+      "INT": "Interconference record",
+      "L10": "Last ten games",
+      "STRK": "Current streak"
+    },
+    "qualification": "Playoff qualification",
+    "positions": {
+      "in-progress": {
+        "semifinal": "Semifinal position",
+        "wildcard": "Wildcard position",
+        "outside": "Outside playoff positions"
+      },
+      "completed": {
+        "semifinal": "Qualified for conference semifinals",
+        "wildcard": "Qualified for conference wildcards",
+        "outside": "Did not qualify for the playoffs"
+      }
+    },
+    "glossary": "Glossary",
+    "updated": "Last updated",
+    "loading": "Loading standings…",
+    "empty": "No standings available for this season.",
+    "error": "Unable to load standings.",
+    "retry": "Try again"
+  },
   "teamColorPalette": {
     "core": "Core Palette",
     "extended": "Extended Palette",
