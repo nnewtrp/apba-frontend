@@ -4,6 +4,7 @@
   },
   "games": {
     "title": "Games",
+    "heroTitle": "All Games",
     "phase": "Regular Season",
     "season": "Season",
     "team": "Team",
