@@ -6,14 +6,15 @@ export const overviewLink = "rounded-sm font-semibold underline underline-offset
 
 type OverviewSectionProps = {
   id: string;
+  lang?: string;
   title: string;
   action?: { href: string; label: string };
   children: ReactNode;
 };
 
-export function OverviewSection({ id, title, action, children }: OverviewSectionProps) {
+export function OverviewSection({ id, lang, title, action, children }: OverviewSectionProps) {
   return (
-    <section aria-labelledby={id} className={`${overviewCard} p-4 tablet-portrait:p-5`}>
+    <section aria-labelledby={id} lang={lang} className={`${overviewCard} p-4 tablet-portrait:p-5`}>
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
         <h2 id={id} className="font-bold uppercase">{title}</h2>
         {action && (

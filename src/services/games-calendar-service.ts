@@ -2,7 +2,7 @@ import "server-only";
 import { APBA_MOCK_CLOCK } from "@/constants/mock-clock";
 import { getGames } from "@/services/game-service";
 import type { Game } from "@/types/regular-season";
-import type { GamesSelection } from "@/utils/games";
+import { createGameCalendar, type GamesSelection } from "@/utils/games";
 
 export async function getGamesForDate(
   { seasonId, teamId, competition, date }: GamesSelection,
@@ -12,9 +12,7 @@ export async function getGamesForDate(
     seasonId, teamId, category: competition === "ALL" ? undefined : competition,
   });
   // The shared games API's date filter is venue-local. Group the UTC instants in the viewer's zone here.
-  const calendar = new Intl.DateTimeFormat("sv-SE", {
-    timeZone, year: "numeric", month: "2-digit", day: "2-digit",
-  });
+  const calendar = createGameCalendar(timeZone);
   const available = new Set<string>();
   const games: Game[] = [];
   for (const game of fixtures) {

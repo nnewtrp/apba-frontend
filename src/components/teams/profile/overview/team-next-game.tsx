@@ -1,48 +1,71 @@
+import { MapPin } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
+import { gamesLabels } from "@/components/games/labels";
 import { gameCategoryThemes } from "@/constants/theme";
-import type { TeamId } from "@/types/team";
+import type { Team } from "@/types/team";
 import type { OverviewGame } from "@/types/team-overview";
+import { formatTipoff } from "@/utils/games";
 import { getTeamTextColorOnWhite } from "@/utils/team-colors";
+import { overviewLabels } from "./labels";
 import { OverviewSection } from "./overview-section";
+import { formatGameDate, teamScheduleHref, type TeamGamesProps } from "./team-games";
 
-const categoryLabels = { apl: "APL", acl: "ACL", interleague: "Interleague" } as const;
+const categories = { APL: "apl", ACL: "acl", INT: "interleague" } as const;
 
-function MatchupTeam({ team }: { team: OverviewGame["home"] }) {
+function MatchupTeam({ team }: { team: Team }) {
   return (
-    <div className="min-w-0 text-center">
-      <Image {...team.logos.minimal} alt="" unoptimized className="mx-auto mb-1 size-14 object-contain tablet-portrait:size-18" />
-      <p className="wrap-anywhere text-body-sm">{team.city}</p>
-      <p className="font-heading text-heading-5 leading-heading font-extrabold wrap-anywhere uppercase" style={{ color: getTeamTextColorOnWhite(team.colors.primary.hex) }}>
+    <Link
+      href={`/teams/${team.slug}`} lang="en"
+      className="min-w-0 rounded-sm text-center wrap-anywhere hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+    >
+      <Image {...team.logos.minimal} alt="" unoptimized className="mx-auto mb-1 size-14 rounded-default bg-neutral-white object-contain tablet-portrait:size-18" />
+      <span className="block text-caption text-muted-foreground sm:text-body-sm">{team.city}</span>{" "}
+      <span
+        className="block font-heading text-body-sm leading-heading font-extrabold uppercase min-[23rem]:text-heading-5"
+        style={{ color: `light-dark(${getTeamTextColorOnWhite(team.colors.primary.hex)}, var(--card-foreground))` }}
+      >
         {team.nickname}
-      </p>
-    </div>
+      </span>
+    </Link>
   );
 }
 
-export function TeamNextGame({ slug, game }: { slug: TeamId; game: OverviewGame | null }) {
+export function TeamNextGame({ slug, seasonId, game, locale }: TeamGamesProps & { game: OverviewGame | null }) {
+  const labels = overviewLabels[locale];
+  const games = gamesLabels[locale];
+  const href = teamScheduleHref(slug, seasonId, game?.tipoffAtUtc);
   return (
-    <OverviewSection id="next-game" title="Next Game" action={{ href: `/teams/${slug}/schedule`, label: "View schedule" }}>
+    <OverviewSection id="next-game" lang={locale} title={labels.nextGame} action={{ href, label: labels.viewSchedule }}>
       {game ? (
-        <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-x-2 gap-y-3 rounded-default bg-neutral-white p-3 text-neutral-charcoal">
-          <MatchupTeam team={game.away} />
-          <span className="text-body-sm text-neutral-grey">at</span>
-          <MatchupTeam team={game.home} />
-          <div className="col-span-full space-y-1 border-t border-neutral-light-grey pt-3 text-center">
-            <p className="text-body-sm font-semibold">
-              <time dateTime={game.startsAt}>
-                {new Intl.DateTimeFormat("en", {
-                  month: "short", day: "numeric", weekday: "short", hour: "numeric", minute: "2-digit",
-                  timeZone: game.timeZone, timeZoneName: "short",
-                }).format(new Date(game.startsAt))}
-              </time>
-            </p>
-            <p className="text-body-sm text-neutral-grey">{game.home.slug === slug ? "Home" : "Away"} · {game.venue}</p>
-            <span data-theme={gameCategoryThemes[game.category]} className="inline-block rounded-pill bg-primary px-2 py-0.5 text-caption font-semibold text-primary-foreground">
-              {categoryLabels[game.category]}
+        <>
+          <div className="flex flex-wrap items-center gap-2 text-caption font-semibold">
+            <span
+              data-theme={gameCategoryThemes[categories[game.category]]}
+              className={`rounded-sm bg-primary px-2 py-1 font-bold tracking-label ${game.category === "INT" ? "text-apba-gold" : "text-primary-foreground"}`}
+            >
+              {game.category === "INT" ? games.interleague : game.category}
+            </span>
+            <span className="text-muted-foreground">{games.round} {game.round.toLocaleString(locale)}</span>
+            <span className="ml-auto rounded-sm bg-surface-muted px-2 py-1 uppercase">
+              {game.homeTeamId === slug ? games.home : games.away}
             </span>
           </div>
-        </div>
-      ) : <p className="text-body-sm text-muted-foreground">No upcoming games scheduled.</p>}
+          <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-start gap-1 py-4 sm:gap-3">
+            <MatchupTeam team={game.away} />
+            <time dateTime={game.tipoffAtUtc} className="grid self-center gap-1 text-center tabular-nums">
+              <span className="text-body-sm font-bold uppercase">{formatGameDate(game.tipoffAtUtc, locale)}</span>
+              <span className="game-score text-heading-2 font-bold">{formatTipoff(game.tipoffAtUtc, locale)}</span>
+              <span className="text-caption text-muted-foreground">{games.timeZone}</span>
+            </time>
+            <MatchupTeam team={game.home} />
+          </div>
+          <p className="flex items-center justify-center gap-1.5 border-t border-border pt-3 text-center text-body-sm text-muted-foreground">
+            <MapPin aria-hidden className="size-4 shrink-0" />
+            <span><span className="sr-only">{games.venue} </span>{game.venue}</span>
+          </p>
+        </>
+      ) : <p className="text-body-sm text-muted-foreground">{labels.noUpcoming}</p>}
     </OverviewSection>
   );
 }

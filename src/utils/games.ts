@@ -37,6 +37,12 @@ export function getDateStrip(date: string, season: GamesSeason) {
   return Array.from({ length: 7 }, (_, i) => shiftDate(start, i));
 }
 
+export function createGameCalendar(timeZone: string = APBA_MOCK_CLOCK.timeZone) {
+  return new Intl.DateTimeFormat("sv-SE", {
+    timeZone, year: "numeric", month: "2-digit", day: "2-digit",
+  });
+}
+
 export function formatCalendarDate(date: string, locale: string, options: Intl.DateTimeFormatOptions) {
   return new Intl.DateTimeFormat(locale === "en" ? "en-GB" : locale, {
     ...options, timeZone: "UTC", calendar: "gregory",

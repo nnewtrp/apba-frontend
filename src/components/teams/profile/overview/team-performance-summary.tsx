@@ -1,32 +1,55 @@
+import { standingsLabels } from "@/components/standings/labels";
+import { PositionMarker } from "@/components/standings/qualification";
 import type { Conference } from "@/constants/theme";
-import type { TeamPerformance } from "@/types/team-overview";
+import type { Season, TeamStanding } from "@/types/regular-season";
+import { formatWinPercentage, getPlayoffPosition } from "@/utils/standings";
+import { overviewLabels, type OverviewLocale } from "./labels";
 import { overviewCard } from "./overview-section";
 
-export function TeamPerformanceSummary({ conference, performance }: {
+function formatRank(rank: number, locale: OverviewLocale) {
+  const number = rank.toLocaleString(locale);
+  if (locale === "th") return number;
+  const ordinal = new Intl.PluralRules(locale, { type: "ordinal" }).select(rank);
+  const suffix = { one: "st", two: "nd", few: "rd", other: "th", many: "th", zero: "th" };
+  return number + suffix[ordinal];
+}
+
+export function TeamPerformanceSummary({ conference, standing, status, locale }: {
   conference: Conference;
-  performance: TeamPerformance | null;
+  standing: TeamStanding | null;
+  status: Season["status"];
+  locale: OverviewLocale;
 }) {
-  const completed = performance ? performance.wins + performance.losses : 0;
-  const percentage = performance && completed > 0
-    ? (performance.wins / completed * 100).toFixed(1) + "%"
-    : "—";
+  const labels = overviewLabels[locale];
+  const { columns, positions } = standingsLabels[locale];
+  const position = standing && getPlayoffPosition(standing.rank);
   const stats = [
-    { label: "Wins", value: performance?.wins ?? "—" },
-    { label: "Losses", value: performance?.losses ?? "—" },
-    { label: "Percentage", value: percentage },
-    { label: `${conference.toUpperCase()} Rank`, value: performance?.conferenceRank ?? "—" },
+    { label: columns.W, value: standing?.wins.toLocaleString(locale) },
+    { label: columns.L, value: standing?.losses.toLocaleString(locale) },
+    { label: columns.PCT, value: formatWinPercentage(standing?.winPercentage ?? null) },
+    {
+      label: labels.rank.replace("{conference}", conference.toUpperCase()),
+      value: standing && formatRank(standing.rank, locale),
+      position,
+    },
   ];
 
   return (
-    <section aria-labelledby="season-performance">
-      <h2 id="season-performance" className="mb-3 font-bold uppercase">Season Performance</h2>
-      <dl className="grid grid-cols-2 gap-3 tablet-portrait:grid-cols-4 tablet-portrait:gap-5">
-        {stats.map(({ label, value }) => (
+    <section aria-labelledby="season-performance" lang={locale}>
+      <h2 id="season-performance" className="mb-3 font-bold uppercase">{labels.performance}</h2>
+      <dl className="grid grid-cols-2 gap-3 tablet-portrait:gap-5 tablet-landscape:grid-cols-4">
+        {stats.map(({ label, value, position }) => (
           <div key={label} className={`${overviewCard} relative flex flex-col overflow-hidden px-3 py-4 text-center tablet-portrait:py-5`}>
             <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 bg-team-primary" />
             <dt className="text-body-sm font-medium text-muted-foreground">{label}</dt>
-            <dd className="font-heading text-display-lg font-extrabold tabular-nums text-(--overview-primary)">
-              {value === "—" ? <><span aria-hidden="true">—</span><span className="sr-only">Unavailable</span></> : value}
+            <dd className="relative mt-auto font-heading text-display-lg font-extrabold tabular-nums text-[color:light-dark(var(--overview-primary),color-mix(in_srgb,var(--team-primary)_50%,var(--foreground)))]">
+              {value && value !== "—" ? value : <><span aria-hidden="true">—</span><span className="sr-only">{labels.unavailable}</span></>}
+              {position && (
+                <span className="absolute top-1/2 left-0 h-6 -translate-y-1/2" title={positions[status][position]}>
+                  <PositionMarker conference={conference} position={position} />
+                  <span className="sr-only"> {positions[status][position]}</span>
+                </span>
+              )}
             </dd>
           </div>
         ))}

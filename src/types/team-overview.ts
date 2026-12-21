@@ -1,37 +1,28 @@
-import type { GameCategory, GameResult, GameStatus } from "@/constants/theme";
+import type { GameResult } from "@/constants/theme";
+import type { FinalGame, ScheduledGame, Season, SeasonId, TeamStanding } from "@/types/regular-season";
 import type { RosterPlayer } from "@/types/roster";
 import type { Team, TeamId, TeamProfile } from "@/types/team";
 
-export interface TeamPerformance {
-  slug: TeamId;
-  seasonId: string;
-  wins: number;
-  losses: number;
-  conferenceRank?: number;
-}
-
-type MatchupTeam = Pick<Team, "slug" | "city" | "nickname" | "name" | "logos" | "colors">;
-
-export interface OverviewGame {
-  id: string;
-  seasonId: string;
-  status: GameStatus;
-  startsAt: string;
-  timeZone: string;
-  category: GameCategory;
-  venue: string;
-  home: MatchupTeam;
-  away: MatchupTeam;
-  finalScore?: { home: number; away: number };
+export interface OverviewGame extends ScheduledGame {
+  home: Team;
+  away: Team;
 }
 
 export interface TeamRecentResult {
-  game: OverviewGame;
-  opponent: MatchupTeam;
-  designation: "Home" | "Away";
+  game: FinalGame;
+  opponent: Team;
+  designation: "home" | "away";
   teamScore: number;
   opponentScore: number;
   result: GameResult;
+}
+
+export interface TeamOverviewPerformance {
+  seasonId: SeasonId;
+  seasonStatus: Season["status"];
+  standing: TeamStanding | null;
+  nextGame: OverviewGame | null;
+  recentResults: readonly TeamRecentResult[];
 }
 
 interface OverviewImage {
@@ -50,17 +41,12 @@ export interface OverviewNewsArticle {
 }
 
 export interface TeamOverviewSources {
-  seasonId?: string;
-  standings?: readonly TeamPerformance[];
-  games?: readonly OverviewGame[];
   publishedNews?: readonly OverviewNewsArticle[];
 }
 
 export interface TeamOverviewData {
   team: TeamProfile;
-  performance: TeamPerformance | null;
-  nextGame: OverviewGame | null;
-  recentResults: readonly TeamRecentResult[];
+  performance: TeamOverviewPerformance | null;
   rosterPreview: readonly RosterPlayer[];
   latestNews: readonly OverviewNewsArticle[];
 }

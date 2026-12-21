@@ -1,11 +1,12 @@
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { overviewLabels } from "@/components/teams/profile/overview/labels";
 import { TeamOverview } from "@/components/teams/profile/overview/team-overview";
 import { getTeamOverviewBySlug } from "@/services/team-overview-service";
 
 export default function TeamOverviewPage({ params }: PageProps<"/teams/[slug]">) {
   return (
-    <Suspense fallback={<p role="status" className="text-muted-foreground">Loading team overview…</p>}>
+    <Suspense fallback={<p role="status" className="text-muted-foreground">{overviewLabels.en.loading}</p>}>
       <TeamOverviewContent params={params} />
     </Suspense>
   );

@@ -92,6 +92,28 @@
     "error": "Unable to load standings.",
     "retry": "Try again"
   },
+  "teamOverview": {
+    "loading": "Loading team overview…",
+    "error": "Unable to load season performance and games.",
+    "performance": "Season Performance",
+    "rank": "{conference} Rank",
+    "unavailable": "Unavailable",
+    "nextGame": "Next Game",
+    "viewSchedule": "View schedule",
+    "noUpcoming": "No upcoming games scheduled.",
+    "recentResults": "Recent Results",
+    "fullSchedule": "Full schedule",
+    "noResults": "No completed games yet.",
+    "date": "Date",
+    "opponent": "Opponent",
+    "homeAway": "H/A",
+    "home": "H",
+    "away": "A",
+    "result": "Result",
+    "score": "Score",
+    "win": "W",
+    "loss": "L"
+  },
   "teamColorPalette": {
     "core": "Core Palette",
     "extended": "Extended Palette",

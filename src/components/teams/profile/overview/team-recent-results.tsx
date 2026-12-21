@@ -1,33 +1,70 @@
 import Image from "next/image";
-import type { TeamId } from "@/types/team";
+import Link from "next/link";
+import { gamesLabels } from "@/components/games/labels";
+import { gameResultIndicators, statusIndicatorClasses } from "@/constants/theme";
 import type { TeamRecentResult } from "@/types/team-overview";
+import { overviewLabels } from "./labels";
 import { OverviewSection } from "./overview-section";
+import { formatGameDate, teamScheduleHref, type TeamGamesProps } from "./team-games";
 
-export function TeamRecentResults({ slug, results }: { slug: TeamId; results: readonly TeamRecentResult[] }) {
+export function TeamRecentResults({ slug, seasonId, results, locale }: TeamGamesProps & { results: readonly TeamRecentResult[] }) {
+  const labels = overviewLabels[locale];
+  const games = gamesLabels[locale];
+  const href = teamScheduleHref(slug, seasonId, results[0]?.game.tipoffAtUtc);
   return (
-    <OverviewSection id="recent-results" title="Recent Results" action={{ href: `/teams/${slug}/schedule`, label: "Full schedule" }}>
+    <OverviewSection id="recent-results" lang={locale} title={labels.recentResults} action={{ href, label: labels.fullSchedule }}>
       {results.length > 0 ? (
-        <ul className="divide-y divide-border">
-          {results.map(({ game, opponent, designation, teamScore, opponentScore, result }) => (
-            <li key={game.id} className="flex items-center gap-2.5 py-2.5">
-              <Image {...opponent.logos.minimal} alt="" unoptimized className="size-10 shrink-0 object-contain" />
-              <div className="min-w-0 flex-1">
-                <p className="text-body-sm font-semibold wrap-anywhere">{opponent.name}</p>
-                <p className="text-caption text-muted-foreground">
-                  {designation} · <time dateTime={game.startsAt}>
-                    {new Intl.DateTimeFormat("en", { month: "short", day: "numeric", timeZone: game.timeZone }).format(new Date(game.startsAt))}
-                  </time>
-                </p>
-              </div>
-              <span className="font-heading font-bold tabular-nums">{teamScore}–{opponentScore}</span>
-              <span className={`rounded-sm px-1.5 py-0.5 text-caption font-bold text-neutral-white ${result === "win" ? "bg-green-800" : "bg-status-error"}`}>
-                <span aria-hidden="true">{result === "win" ? "W" : "L"}</span>
-                <span className="sr-only">{result === "win" ? "Win" : "Loss"}</span>
-              </span>
-            </li>
-          ))}
-        </ul>
-      ) : <p className="text-body-sm text-muted-foreground">No completed games yet.</p>}
+        <table aria-labelledby="recent-results" className="w-full text-left text-body-sm tabular-nums">
+          <thead className="text-caption text-muted-foreground">
+            <tr className="[&>th]:pb-2 [&>th]:font-medium">
+              <th scope="col" className="max-sm:hidden">{labels.date}</th>
+              <th scope="col">{labels.opponent}</th>
+              <th scope="col" className="text-center max-sm:hidden">{labels.homeAway}</th>
+              <th scope="col" className="px-2 text-center">{labels.result}</th>
+              <th scope="col" className="text-right">{labels.score}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {results.map(({ game, opponent, designation, teamScore, opponentScore, result }) => {
+              const date = <time dateTime={game.tipoffAtUtc}>{formatGameDate(game.tipoffAtUtc, locale)}</time>;
+              const overtime = game.overtimePeriods;
+              const badge = statusIndicatorClasses[gameResultIndicators[result]];
+              const foreground = result === "win" ? "text-neutral-midnight-navy" : "text-neutral-white";
+              return (
+                <tr key={game.gameId} className="border-t border-border [&>td]:py-2">
+                  <td className="pr-2 whitespace-nowrap max-sm:hidden">{date}</td>
+                  <td>
+                    <Link
+                      href={`/teams/${opponent.slug}`} lang="en"
+                      className="flex min-h-9 items-center gap-2 rounded-sm font-semibold leading-ui wrap-anywhere hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+                    >
+                      <Image {...opponent.logos.minimal} alt="" unoptimized className="size-7 shrink-0 rounded-sm bg-neutral-white object-contain sm:size-9" />
+                      {opponent.name}
+                    </Link>
+                    <div className="pl-9 text-caption text-muted-foreground sm:hidden">{date} · {games[designation]}</div>
+                  </td>
+                  <td className="text-center max-sm:hidden">
+                    <abbr title={games[designation]} className="no-underline">{labels[designation]}</abbr>
+                  </td>
+                  <td className="px-2 text-center">
+                    <span className={`inline-block min-w-6 rounded-sm px-1 py-0.5 text-caption font-bold ${badge} ${foreground}`}>
+                      {labels[result]}
+                    </span>
+                  </td>
+                  <td className="text-right font-heading text-heading-5 font-bold whitespace-nowrap">
+                    {teamScore.toLocaleString(locale)}–{opponentScore.toLocaleString(locale)}
+                    {overtime > 0 && (
+                      <span className="block font-body text-caption font-medium text-muted-foreground sm:ml-1 sm:inline">
+                        {overtime > 1 ? overtime : ""}OT
+                      </span>
+                    )}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      ) : <p className="text-body-sm text-muted-foreground">{labels.noResults}</p>}
     </OverviewSection>
   );
 }
