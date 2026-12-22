@@ -47,6 +47,7 @@
   "standings": {
     "title": "Standings",
     "phase": "Regular Season",
+    "playoffs": "Playoff Bracket",
     "season": "Season",
     "status": {
       "in-progress": "In progress",

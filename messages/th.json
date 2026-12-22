@@ -47,6 +47,7 @@
   "standings": {
     "title": "ตารางคะแนน",
     "phase": "ฤดูกาลปกติ",
+    "playoffs": "สายการแข่งขันเพลย์ออฟ",
     "season": "ฤดูกาล",
     "status": {
       "in-progress": "กำลังแข่งขัน",

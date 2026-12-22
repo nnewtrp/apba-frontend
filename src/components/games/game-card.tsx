@@ -5,7 +5,7 @@ import { BrandLogo } from "@/components/foundations/brand-logo";
 import { gameCategoryThemes, gameStatusIndicators, statusIndicatorClasses } from "@/constants/theme";
 import type { Game } from "@/types/regular-season";
 import type { Team, TeamId } from "@/types/team";
-import { formatTipoff, formatVenueZone } from "@/utils/games";
+import { formatPlayoffStage, formatTipoff, formatVenueZone } from "@/utils/games";
 import { gamesLabels, type GamesLocale } from "./labels";
 
 type CardProps = { game: Game; teams: ReadonlyMap<TeamId, Team>; locale: GamesLocale };
@@ -51,7 +51,7 @@ export function GameCard({ game, teams, locale }: CardProps) {
         <span data-theme={theme}
           className={`rounded-sm bg-primary px-2 py-1 font-bold tracking-label ${theme === "apba" ? "text-apba-gold" : "text-primary-foreground"}`}
         >
-          {game.phase === "playoffs" ? game.playoffStageLabel : game.phase === "all-star" ? labels.phases["all-star"]
+          {game.phase === "playoffs" ? formatPlayoffStage(game.playoffStageLabel) : game.phase === "all-star" ? labels.phases["all-star"]
             : game.category === "INT" ? <abbr title={labels.interleague} className="no-underline">INT</abbr> : game.category}
         </span>
         {game.phase === "regular-season" && <span className="text-muted-foreground">{labels.round} {game.round}</span>}

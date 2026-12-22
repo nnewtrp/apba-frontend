@@ -46,7 +46,7 @@ it("opens the 2026 alias on the actual deciding game and returns to the mock dat
   expect(screen.getByRole("combobox", { name: "Season" })).toHaveValue("2026");
   expect(screen.getByRole("heading")).toHaveTextContent("15 November 2026");
   const card = screen.getByRole("article");
-  expect(card).toHaveTextContent("APBA ASEAN Final");
+  expect(card).toHaveTextContent("APBA ASEAN Finals");
   expect(card).toHaveTextContent("Game 3");
   expect(card.querySelector("[data-theme]")).toHaveAttribute("data-theme", "apba");
   expect([...card.querySelectorAll(".game-score")].map((el) => el.textContent)).toEqual(["83", "89"]);
@@ -55,7 +55,7 @@ it("opens the 2026 alias on the actual deciding game and returns to the mock dat
   expect(mockPush).toHaveBeenLastCalledWith("/games?season=2027&date=2027-05-25&competition=ALL", { scroll: false });
 });
 
-it.each([["2026-10-02", "Wildcards"], ["2026-10-09", "Semi-finals"], ["2026-10-22", "Final"]])(
+it.each([["2026-10-02", "Wildcards"], ["2026-10-09", "Semi-finals"], ["2026-10-22", "Finals"]])(
   "renders the supplied conference stage labels for %s", async (date, stage) => {
     await show({ season: "2026", phase: "playoffs", date });
     for (const code of ["APL", "ACL"]) {

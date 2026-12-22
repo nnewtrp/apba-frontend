@@ -56,3 +56,7 @@ export function formatVenueZone(instant: string, locale: string, timeZone: strin
   return new Intl.DateTimeFormat(locale, { timeZone, timeZoneName: "shortOffset" })
     .formatToParts(new Date(instant)).find((part) => part.type === "timeZoneName")?.value;
 }
+
+export function formatPlayoffStage(label: string) {
+  return label.replace(/ Final$/, " Finals");
+}

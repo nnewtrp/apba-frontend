@@ -31,6 +31,15 @@ export async function getPlayoffSeries(seasonId?: SeasonId) {
   return publishedSeries.filter((series) => series.seasonId === season.seasonId);
 }
 
+// Planning records describe bracket slots only. Keep them out of published series and game lookups.
+export async function getBracketSeries(seasonId: SeasonId) {
+  const season = resolveSeason(seasonId);
+  if (season.playoffStatus !== "planning") return getPlayoffSeries(season.seasonId);
+  return playoffs.series.filter((series) =>
+    series.seasonId === season.seasonId && series.planningOnly && series.status === "planning",
+  );
+}
+
 export async function getGameById(gameId: string) {
   const game = gamesById.get(aliases.get(gameId) ?? gameId);
   if (!game) throw new SeasonQueryError("Unknown gameId", 404);

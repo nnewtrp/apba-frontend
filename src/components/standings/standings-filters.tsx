@@ -1,20 +1,44 @@
 "use client";
 
 import { ChevronDown } from "lucide-react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useOptimistic, useTransition, type KeyboardEvent } from "react";
 import { Button } from "@/components/foundations/button";
 import type { StandingsView } from "@/types/regular-season";
 import { views, type StandingsLabels } from "./labels";
 
-type Selection = { season: string; view: StandingsView };
+type Selection = { season: string; view?: StandingsView };
 
 type FiltersProps = {
   selected: Selection;
   options: readonly { value: string; label: string }[];
   status: string;
-  labels: Pick<StandingsLabels, "season" | "views" | "view" | "loading">;
+  labels: Pick<StandingsLabels, "season" | "views" | "view" | "loading" | "phase" | "playoffs" | "title">;
 };
+
+function StandingsViewNavigation({ selection, labels }: { selection: Selection; labels: FiltersProps["labels"] }) {
+  const links = [
+    { path: "/standings", title: labels.phase, active: !!selection.view },
+    { path: "/standings/playoffs", title: labels.playoffs, active: !selection.view },
+  ];
+  return (
+    <nav aria-label={labels.title} className="grid grid-cols-2 gap-1 rounded-card border border-border bg-surface p-1">
+      {links.map(({ path, title, active }) => (
+        <Link
+          key={path}
+          href={`${path}?season=${selection.season}${active && selection.view ? `&view=${selection.view}` : ""}`}
+          aria-current={active ? "page" : undefined}
+          data-size="sm"
+          data-variant={active ? "primary" : "ghost"}
+          className="button text-center max-tablet-portrait:px-1"
+        >
+          {title}
+        </Link>
+      ))}
+    </nav>
+  );
+}
 
 export function StandingsFilters({ selected, options, status, labels }: FiltersProps) {
   const router = useRouter();
@@ -24,10 +48,11 @@ export function StandingsFilters({ selected, options, status, labels }: FiltersP
   function change(next: Selection) {
     const params = new URLSearchParams(window.location.search);
     params.set("season", next.season);
-    params.set("view", next.view);
+    if (next.view) params.set("view", next.view);
+    else params.delete("view");
     startTransition(() => {
       setSelection(next);
-      router.push(`/standings?${params}`, { scroll: false });
+      router.push(`/standings${next.view ? "" : "/playoffs"}?${params}`, { scroll: false });
     });
   }
 
@@ -44,8 +69,8 @@ export function StandingsFilters({ selected, options, status, labels }: FiltersP
   }
 
   return (
-    <div className="flex flex-col gap-3 tablet-portrait:flex-row tablet-portrait:items-center tablet-portrait:justify-between">
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+    <div className="flex flex-col gap-3 tablet-portrait:flex-row tablet-portrait:flex-wrap tablet-portrait:items-center">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 tablet-portrait:mr-auto">
         <label className="flex items-center gap-2 text-body-sm font-semibold">
           {labels.season}
           <span className="relative">
@@ -63,26 +88,29 @@ export function StandingsFilters({ selected, options, status, labels }: FiltersP
           {pending ? labels.loading : status}
         </span>
       </div>
-      <div role="tablist" aria-label={labels.view} className="grid grid-cols-4 gap-1 rounded-card border border-border bg-surface p-1">
-        {views.map((view, index) => (
-          <Button
-            key={view}
-            id={`tab-${view}`}
-            role="tab"
-            aria-selected={selection.view === view}
-            aria-controls="standings-panel"
-            tabIndex={selection.view === view ? 0 : -1}
-            size="sm"
-            variant={selection.view === view ? "primary" : "ghost"}
-            data-theme={view === "APL" ? "apl" : view === "ACL" ? "acl" : "apba"}
-            className="min-w-0 aria-selected:inset-ring-1 aria-selected:inset-ring-primary-foreground/45 tablet-portrait:min-w-19"
-            onClick={() => { if (view !== selection.view) change({ ...selection, view }); }}
-            onKeyDown={(event) => moveTab(event, index)}
-          >
-            {labels.views[view]}
-          </Button>
-        ))}
-      </div>
+      {selection.view && (
+        <div role="tablist" aria-label={labels.view} className="grid grid-cols-4 tablet-portrait:max-tablet-landscape:w-full gap-1 rounded-card border border-border bg-surface p-1">
+          {views.map((view, index) => (
+            <Button
+              key={view}
+              id={`tab-${view}`}
+              role="tab"
+              aria-selected={selection.view === view}
+              aria-controls="standings-panel"
+              tabIndex={selection.view === view ? 0 : -1}
+              size="sm"
+              variant={selection.view === view ? "primary" : "ghost"}
+              data-theme={view === "APL" ? "apl" : view === "ACL" ? "acl" : "apba"}
+              className="min-w-0 aria-selected:inset-ring-1 aria-selected:inset-ring-primary-foreground/45 tablet-portrait:min-w-19"
+              onClick={() => { if (view !== selection.view) change({ ...selection, view }); }}
+              onKeyDown={(event) => moveTab(event, index)}
+            >
+              {labels.views[view]}
+            </Button>
+          ))}
+        </div>
+      )}
+      <StandingsViewNavigation selection={selection} labels={labels} />
     </div>
   );
 }

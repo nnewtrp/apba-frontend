@@ -36,7 +36,7 @@ export async function StandingsContent({ searchParams, locale = "en" }: ContentP
         selected={{ view, season: season.seasonId }}
         options={options}
         status={labels.status[season.regularSeasonStatus]}
-        labels={{ season: labels.season, views: labels.views, view: labels.view, loading: labels.loading }}
+        labels={labels}
       />
       <div id="standings-panel" role="tabpanel" aria-labelledby={`tab-${view}`} className="space-y-6">
         {tables.every(({ rows }) => rows.length === 0) ? (
