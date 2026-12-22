@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "bandung-volcanoes",
+    "name": "Bandung Volcanoes",
+    "city": "Bandung",
+    "nickname": "Volcanoes",
+    "conference": "acl"
+  },
+  {
+    "slug": "bangkok-emeralds",
+    "name": "Bangkok Emeralds",
+    "city": "Bangkok",
+    "nickname": "Emeralds",
+    "conference": "acl"
+  },
+  {
+    "slug": "bangkok-guardians",
+    "name": "Bangkok Guardians",
+    "city": "Bangkok",
+    "nickname": "Guardians",
+    "conference": "apl"
+  },
+  {
+    "slug": "cebu-voyagers",
+    "name": "Cebu Voyagers",
+    "city": "Cebu",
+    "nickname": "Voyagers",
+    "conference": "apl"
+  },
+  {
+    "slug": "chiang-mai-highlanders",
+    "name": "Chiang Mai Highlanders",
+    "city": "Chiang Mai",
+    "nickname": "Highlanders",
+    "conference": "acl"
+  },
+  {
+    "slug": "da-nang-waves",
+    "name": "Da Nang Waves",
+    "city": "Da Nang",
+    "nickname": "Waves",
+    "conference": "acl"
+  },
+  {
+    "slug": "davao-phoenix",
+    "name": "Davao Phoenix",
+    "city": "Davao",
+    "nickname": "Phoenix",
+    "conference": "acl"
+  },
+  {
+    "slug": "hanoi-dragons",
+    "name": "Hanoi Dragons",
+    "city": "Hanoi",
+    "nickname": "Dragons",
+    "conference": "apl"
+  },
+  {
+    "slug": "jakarta-capitals",
+    "name": "Jakarta Capitals",
+    "city": "Jakarta",
+    "nickname": "Capitals",
+    "conference": "acl"
+  },
+  {
+    "slug": "jakarta-garuda",
+    "name": "Jakarta Garuda",
+    "city": "Jakarta",
+    "nickname": "Garuda",
+    "conference": "apl"
+  },
+  {
+    "slug": "johor-mariners",
+    "name": "Johor Mariners",
+    "city": "Johor",
+    "nickname": "Mariners",
+    "conference": "apl"
+  },
+  {
+    "slug": "kuala-lumpur-skyliners",
+    "name": "Kuala Lumpur Skyliners",
+    "city": "Kuala Lumpur",
+    "nickname": "Skyliners",
+    "conference": "acl"
+  },
+  {
+    "slug": "manila-bayhawks",
+    "name": "Manila Bayhawks",
+    "city": "Manila",
+    "nickname": "Bayhawks",
+    "conference": "acl"
+  },
+  {
+    "slug": "manila-lakans",
+    "name": "Manila Lakans",
+    "city": "Manila",
+    "nickname": "Lakans",
+    "conference": "apl"
+  },
+  {
+    "slug": "penang-straitsmen",
+    "name": "Penang Straitsmen",
+    "city": "Penang",
+    "nickname": "Straitsmen",
+    "conference": "apl"
+  },
+  {
+    "slug": "phnom-penh-naga",
+    "name": "Phnom Penh Naga",
+    "city": "Phnom Penh",
+    "nickname": "Naga",
+    "conference": "acl"
+  },
+  {
+    "slug": "saigon-navigators",
+    "name": "Saigon Navigators",
+    "city": "Saigon",
+    "nickname": "Navigators",
+    "conference": "apl"
+  },
+  {
+    "slug": "singapore-lions",
+    "name": "Singapore Lions",
+    "city": "Singapore",
+    "nickname": "Lions",
+    "conference": "acl"
+  },
+  {
+    "slug": "surabaya-sharks",
+    "name": "Surabaya Sharks",
+    "city": "Surabaya",
+    "nickname": "Sharks",
+    "conference": "apl"
+  },
+  {
+    "slug": "yangon-golden-eagles",
+    "name": "Yangon Golden Eagles",
+    "city": "Yangon",
+    "nickname": "Golden Eagles",
+    "conference": "apl"
+  }
+]

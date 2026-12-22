@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# APBA Frontend
 
-## Getting Started
+Run `npm ci` to install dependencies and register the Husky hooks, then run
+`npm run dev` to start the development server at `http://localhost:3000`.
 
-First, run the development server:
+## Project structure
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+| Path | Purpose |
+| --- | --- |
+| `.husky/` | Git hooks |
+| `messages/` | English and Thai translation catalogs |
+| `mocks/` | Mock API handlers and test data |
+| `public/` | Static assets served from the site root |
+| `src/app/` | Next.js App Router pages and layouts |
+| `src/components/` | Reusable UI components |
+| `src/constants/` | Shared routes, API paths, and constants |
+| `src/context/` | React Context providers |
+| `src/hooks/` | Reusable React hooks |
+| `src/libs/` | Library and client configuration |
+| `src/schemas/` | Validation schemas |
+| `src/services/` | API service modules |
+| `src/stores/` | Global state stores |
+| `src/styles/` | Global CSS and Tailwind theme overrides |
+| `src/types/` | Shared TypeScript types |
+| `src/utils/` | Shared utility functions |
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Use `@/` for imports from `src/`. The home page currently uses the English
+catalog.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Mock data
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The v3.3 snapshot uses the clock and default season in `mocks/data/mock-config.json`
+(25 May 2027 at 12:00 ICT). Season IDs are calendar years. Services resolve
+legacy season IDs from the config and game IDs from `legacy-game-id-map.json`.
+Use the server-only services directly in Server Components. Client Components
+can receive filtered props or request the corresponding GET routes.
 
-## Learn More
+| Service in `src/services/` | GET routes | Response fields alongside snapshot metadata |
+| --- | --- | --- |
+| `season-service.ts` | `/api/seasons`, `/api/seasons/current`, `/api/seasons/:seasonId` | `currentSeasonId` and either `seasons` or `season` |
+| `standings-service.ts` | `/api/standings` | `standings` grouped by `APL` and `ACL`, an array for one conference, or `standing` for one team |
+| `game-service.ts` | `/api/games`, `/api/games/:gameId` | `games` or `game` |
 
-To learn more about Next.js, take a look at the following resources:
+Use `getSeasonOptions()` for a newest-first selector. For Standings, call
+`getStandings(seasonId)` or `getTopTeams("APL", 5, seasonId)`. Preserve the
+supplied ranks and join `teamId` to the team master by slug. The standings
+query accepts `seasonId`, `conference` and `teamId`. Format display values
+with `src/utils/standings.ts`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+For Games, `getGames(filters)` and the collection route accept `seasonId`,
+`teamId` (home or away), `category` (`APL`, `ACL`, `INT`, `ASG`, `APBA`),
+`phase` (`regular-season`, `all-star`, `playoffs`), `status` (`final`, `scheduled`),
+`round`, and either `date` or inclusive `from` and `to` bounds. The schedule at
+`/games` groups fixtures by venue-local `localDate` and orders them by
+`tipoffAtUtc`. It displays tip-offs in each venue's time zone.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Standings and team form use regular-season results only. The published
+postseasons cover 2024–2026. Each last played date is `playoffCompletedDate`, while
+`playoffEndDate` includes reserved dates. Only public records from `games.json`
+can appear on the schedule. The planned and unused slots in `playoffs.json`
+are excluded from game lists and lookups.
 
-## Deploy on Vercel
+Invalid filters return HTTP 400. Unknown resources return HTTP 404.
+Both use a JSON `error` string. The services load local JSON like the existing
+team service. `mocks/teams.json` and `mocks/team-details.json` supply team
+identities and home arena details, including time zones.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Checks
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Husky runs `npm run lint` and `npm run typecheck` before each commit.
+Run `npm test` for Jest, including the snapshot and API contract checks.
+Run `npm run build` to verify the production build.
+
+See [the theme guide](THEME.md) for the color tokens, conference scopes, and
+development preview.

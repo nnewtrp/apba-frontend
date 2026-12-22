@@ -1,0 +1,7609 @@
+{
+  "schemaVersion": "3.3",
+  "dataVersion": "3.3",
+  "isMockData": true,
+  "generatedAsOf": "2027-05-25T12:00:00+07:00",
+  "rankingPolicy": "provisional-mock-v2-win-pct-point-differential-points-for-team-id",
+  "standings": [
+    {
+      "teamId": "jakarta-garuda",
+      "seasonId": "2024",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 32,
+      "losses": 6,
+      "winPercentage": 0.8421052631578947,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 17,
+        "losses": 2
+      },
+      "awayRecord": {
+        "wins": 15,
+        "losses": 4
+      },
+      "conferenceRecord": {
+        "wins": 17,
+        "losses": 1
+      },
+      "interconferenceRecord": {
+        "wins": 15,
+        "losses": 5
+      },
+      "lastTen": {
+        "wins": 7,
+        "losses": 3
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 3717,
+      "pointsAgainst": 3282,
+      "pointsPerGame": 97.816,
+      "opponentPointsPerGame": 86.368,
+      "pointDifferential": 435,
+      "pointDifferentialPerGame": 11.447,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R30-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R31-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R32-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R33-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R34-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R35-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R36-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R37-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R38-G04",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G04",
+      "nextGameId": null,
+      "leagueRank": 1,
+      "leagueGamesBehind": 0.0,
+      "rank": 1,
+      "conferenceRank": 1,
+      "gamesBehind": 0.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "manila-lakans",
+      "seasonId": "2024",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 25,
+      "losses": 13,
+      "winPercentage": 0.6578947368421053,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 16,
+        "losses": 3
+      },
+      "awayRecord": {
+        "wins": 9,
+        "losses": 10
+      },
+      "conferenceRecord": {
+        "wins": 12,
+        "losses": 6
+      },
+      "interconferenceRecord": {
+        "wins": 13,
+        "losses": 7
+      },
+      "lastTen": {
+        "wins": 7,
+        "losses": 3
+      },
+      "streak": {
+        "type": "win",
+        "count": 4
+      },
+      "pointsFor": 3549,
+      "pointsAgainst": 3441,
+      "pointsPerGame": 93.395,
+      "opponentPointsPerGame": 90.553,
+      "pointDifferential": 108,
+      "pointDifferentialPerGame": 2.842,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R30-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R31-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R32-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R33-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R34-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R35-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R36-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R37-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R38-G05",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G05",
+      "nextGameId": null,
+      "leagueRank": 6,
+      "leagueGamesBehind": 7.0,
+      "rank": 2,
+      "conferenceRank": 2,
+      "gamesBehind": 7.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "saigon-navigators",
+      "seasonId": "2024",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 21,
+      "losses": 17,
+      "winPercentage": 0.5526315789473685,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "awayRecord": {
+        "wins": 10,
+        "losses": 9
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 13,
+        "losses": 7
+      },
+      "lastTen": {
+        "wins": 7,
+        "losses": 3
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 3562,
+      "pointsAgainst": 3473,
+      "pointsPerGame": 93.737,
+      "opponentPointsPerGame": 91.395,
+      "pointDifferential": 89,
+      "pointDifferentialPerGame": 2.342,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R30-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R31-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R32-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R33-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R34-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R35-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R36-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R37-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R38-G01",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G01",
+      "nextGameId": null,
+      "leagueRank": 7,
+      "leagueGamesBehind": 11.0,
+      "rank": 3,
+      "conferenceRank": 3,
+      "gamesBehind": 11.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "cebu-voyagers",
+      "seasonId": "2024",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 19,
+      "losses": 19,
+      "winPercentage": 0.5,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "awayRecord": {
+        "wins": 8,
+        "losses": 11
+      },
+      "conferenceRecord": {
+        "wins": 6,
+        "losses": 12
+      },
+      "interconferenceRecord": {
+        "wins": 13,
+        "losses": 7
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 3467,
+      "pointsAgainst": 3471,
+      "pointsPerGame": 91.237,
+      "opponentPointsPerGame": 91.342,
+      "pointDifferential": -4,
+      "pointDifferentialPerGame": -0.105,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R30-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R31-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R32-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R33-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R34-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R35-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R36-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R37-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R38-G07",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G07",
+      "nextGameId": null,
+      "leagueRank": 8,
+      "leagueGamesBehind": 13.0,
+      "rank": 4,
+      "conferenceRank": 4,
+      "gamesBehind": 13.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "hanoi-dragons",
+      "seasonId": "2024",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 19,
+      "losses": 19,
+      "winPercentage": 0.5,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "awayRecord": {
+        "wins": 8,
+        "losses": 11
+      },
+      "conferenceRecord": {
+        "wins": 10,
+        "losses": 8
+      },
+      "interconferenceRecord": {
+        "wins": 9,
+        "losses": 11
+      },
+      "lastTen": {
+        "wins": 2,
+        "losses": 8
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 3421,
+      "pointsAgainst": 3509,
+      "pointsPerGame": 90.026,
+      "opponentPointsPerGame": 92.342,
+      "pointDifferential": -88,
+      "pointDifferentialPerGame": -2.316,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R30-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R31-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R32-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R33-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R34-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R35-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R36-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R37-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R38-G03",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G03",
+      "nextGameId": null,
+      "leagueRank": 10,
+      "leagueGamesBehind": 13.0,
+      "rank": 5,
+      "conferenceRank": 5,
+      "gamesBehind": 13.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "yangon-golden-eagles",
+      "seasonId": "2024",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 17,
+      "losses": 21,
+      "winPercentage": 0.4473684210526316,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 10,
+        "losses": 9
+      },
+      "awayRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 9,
+        "losses": 11
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "win",
+        "count": 4
+      },
+      "pointsFor": 3421,
+      "pointsAgainst": 3522,
+      "pointsPerGame": 90.026,
+      "opponentPointsPerGame": 92.684,
+      "pointDifferential": -101,
+      "pointDifferentialPerGame": -2.658,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R30-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R31-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R32-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R33-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R34-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R35-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R36-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R37-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R38-G10",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G10",
+      "nextGameId": null,
+      "leagueRank": 11,
+      "leagueGamesBehind": 15.0,
+      "rank": 6,
+      "conferenceRank": 6,
+      "gamesBehind": 15.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "bangkok-guardians",
+      "seasonId": "2024",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 15,
+      "losses": 23,
+      "winPercentage": 0.39473684210526316,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 10,
+        "losses": 9
+      },
+      "awayRecord": {
+        "wins": 5,
+        "losses": 14
+      },
+      "conferenceRecord": {
+        "wins": 9,
+        "losses": 9
+      },
+      "interconferenceRecord": {
+        "wins": 6,
+        "losses": 14
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 3488,
+      "pointsAgainst": 3699,
+      "pointsPerGame": 91.789,
+      "opponentPointsPerGame": 97.342,
+      "pointDifferential": -211,
+      "pointDifferentialPerGame": -5.553,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R30-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R31-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R32-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R33-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R34-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R35-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R36-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R37-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R38-G09",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G09",
+      "nextGameId": null,
+      "leagueRank": 13,
+      "leagueGamesBehind": 17.0,
+      "rank": 7,
+      "conferenceRank": 7,
+      "gamesBehind": 17.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "surabaya-sharks",
+      "seasonId": "2024",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 14,
+      "losses": 24,
+      "winPercentage": 0.3684210526315789,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "awayRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 6,
+        "losses": 14
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 3380,
+      "pointsAgainst": 3482,
+      "pointsPerGame": 88.947,
+      "opponentPointsPerGame": 91.632,
+      "pointDifferential": -102,
+      "pointDifferentialPerGame": -2.684,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R30-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R31-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R32-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R33-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R34-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R35-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R36-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R37-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R38-G02",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G02",
+      "nextGameId": null,
+      "leagueRank": 14,
+      "leagueGamesBehind": 18.0,
+      "rank": 8,
+      "conferenceRank": 8,
+      "gamesBehind": 18.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "johor-mariners",
+      "seasonId": "2024",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 13,
+      "losses": 25,
+      "winPercentage": 0.34210526315789475,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "awayRecord": {
+        "wins": 6,
+        "losses": 13
+      },
+      "conferenceRecord": {
+        "wins": 5,
+        "losses": 13
+      },
+      "interconferenceRecord": {
+        "wins": 8,
+        "losses": 12
+      },
+      "lastTen": {
+        "wins": 3,
+        "losses": 7
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 3529,
+      "pointsAgainst": 3578,
+      "pointsPerGame": 92.868,
+      "opponentPointsPerGame": 94.158,
+      "pointDifferential": -49,
+      "pointDifferentialPerGame": -1.289,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R30-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R31-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R32-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R33-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R34-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R35-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R36-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R37-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R38-G06",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G06",
+      "nextGameId": null,
+      "leagueRank": 17,
+      "leagueGamesBehind": 19.0,
+      "rank": 9,
+      "conferenceRank": 9,
+      "gamesBehind": 19.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "penang-straitsmen",
+      "seasonId": "2024",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 13,
+      "losses": 25,
+      "winPercentage": 0.34210526315789475,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 8,
+        "losses": 11
+      },
+      "awayRecord": {
+        "wins": 5,
+        "losses": 14
+      },
+      "conferenceRecord": {
+        "wins": 7,
+        "losses": 11
+      },
+      "interconferenceRecord": {
+        "wins": 6,
+        "losses": 14
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 3503,
+      "pointsAgainst": 3608,
+      "pointsPerGame": 92.184,
+      "opponentPointsPerGame": 94.947,
+      "pointDifferential": -105,
+      "pointDifferentialPerGame": -2.763,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R30-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R31-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R32-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R33-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R34-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R35-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R36-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R37-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R38-G03",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G03",
+      "nextGameId": null,
+      "leagueRank": 18,
+      "leagueGamesBehind": 19.0,
+      "rank": 10,
+      "conferenceRank": 10,
+      "gamesBehind": 19.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "bangkok-emeralds",
+      "seasonId": "2024",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 29,
+      "losses": 9,
+      "winPercentage": 0.7631578947368421,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 15,
+        "losses": 4
+      },
+      "awayRecord": {
+        "wins": 14,
+        "losses": 5
+      },
+      "conferenceRecord": {
+        "wins": 14,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 15,
+        "losses": 5
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "loss",
+        "count": 3
+      },
+      "pointsFor": 3700,
+      "pointsAgainst": 3377,
+      "pointsPerGame": 97.368,
+      "opponentPointsPerGame": 88.868,
+      "pointDifferential": 323,
+      "pointDifferentialPerGame": 8.5,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R30-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R31-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R32-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R33-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R34-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R35-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R36-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R37-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R38-G04",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G04",
+      "nextGameId": null,
+      "leagueRank": 2,
+      "leagueGamesBehind": 3.0,
+      "rank": 1,
+      "conferenceRank": 1,
+      "gamesBehind": 0.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "jakarta-capitals",
+      "seasonId": "2024",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 27,
+      "losses": 11,
+      "winPercentage": 0.7105263157894737,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 16,
+        "losses": 3
+      },
+      "awayRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "conferenceRecord": {
+        "wins": 14,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 13,
+        "losses": 7
+      },
+      "lastTen": {
+        "wins": 7,
+        "losses": 3
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 3639,
+      "pointsAgainst": 3399,
+      "pointsPerGame": 95.763,
+      "opponentPointsPerGame": 89.447,
+      "pointDifferential": 240,
+      "pointDifferentialPerGame": 6.316,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R30-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R31-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R32-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R33-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R34-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R35-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R36-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R37-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R38-G09",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G09",
+      "nextGameId": null,
+      "leagueRank": 3,
+      "leagueGamesBehind": 5.0,
+      "rank": 2,
+      "conferenceRank": 2,
+      "gamesBehind": 2.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "manila-bayhawks",
+      "seasonId": "2024",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 26,
+      "losses": 12,
+      "winPercentage": 0.6842105263157895,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 14,
+        "losses": 5
+      },
+      "awayRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "conferenceRecord": {
+        "wins": 12,
+        "losses": 6
+      },
+      "interconferenceRecord": {
+        "wins": 14,
+        "losses": 6
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 3509,
+      "pointsAgainst": 3266,
+      "pointsPerGame": 92.342,
+      "opponentPointsPerGame": 85.947,
+      "pointDifferential": 243,
+      "pointDifferentialPerGame": 6.395,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R30-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R31-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R32-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R33-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R34-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R35-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R36-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R37-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R38-G01",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G01",
+      "nextGameId": null,
+      "leagueRank": 4,
+      "leagueGamesBehind": 6.0,
+      "rank": 3,
+      "conferenceRank": 3,
+      "gamesBehind": 3.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "kuala-lumpur-skyliners",
+      "seasonId": "2024",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 26,
+      "losses": 12,
+      "winPercentage": 0.6842105263157895,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 15,
+        "losses": 4
+      },
+      "awayRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "conferenceRecord": {
+        "wins": 13,
+        "losses": 5
+      },
+      "interconferenceRecord": {
+        "wins": 13,
+        "losses": 7
+      },
+      "lastTen": {
+        "wins": 7,
+        "losses": 3
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 3606,
+      "pointsAgainst": 3468,
+      "pointsPerGame": 94.895,
+      "opponentPointsPerGame": 91.263,
+      "pointDifferential": 138,
+      "pointDifferentialPerGame": 3.632,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R30-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R31-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R32-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R33-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R34-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R35-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R36-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R37-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R38-G08",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G08",
+      "nextGameId": null,
+      "leagueRank": 5,
+      "leagueGamesBehind": 6.0,
+      "rank": 4,
+      "conferenceRank": 4,
+      "gamesBehind": 3.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "singapore-lions",
+      "seasonId": "2024",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 19,
+      "losses": 19,
+      "winPercentage": 0.5,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "awayRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 11,
+        "losses": 9
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 3524,
+      "pointsAgainst": 3534,
+      "pointsPerGame": 92.737,
+      "opponentPointsPerGame": 93.0,
+      "pointDifferential": -10,
+      "pointDifferentialPerGame": -0.263,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R30-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R31-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R32-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R33-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R34-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R35-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R36-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R37-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R38-G02",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G02",
+      "nextGameId": null,
+      "leagueRank": 9,
+      "leagueGamesBehind": 13.0,
+      "rank": 5,
+      "conferenceRank": 5,
+      "gamesBehind": 10.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "bandung-volcanoes",
+      "seasonId": "2024",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 15,
+      "losses": 23,
+      "winPercentage": 0.39473684210526316,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "awayRecord": {
+        "wins": 3,
+        "losses": 16
+      },
+      "conferenceRecord": {
+        "wins": 7,
+        "losses": 11
+      },
+      "interconferenceRecord": {
+        "wins": 8,
+        "losses": 12
+      },
+      "lastTen": {
+        "wins": 3,
+        "losses": 7
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 3468,
+      "pointsAgainst": 3496,
+      "pointsPerGame": 91.263,
+      "opponentPointsPerGame": 92.0,
+      "pointDifferential": -28,
+      "pointDifferentialPerGame": -0.737,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R30-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R31-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R32-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R33-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R34-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R35-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R36-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R37-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R38-G06",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G06",
+      "nextGameId": null,
+      "leagueRank": 12,
+      "leagueGamesBehind": 17.0,
+      "rank": 6,
+      "conferenceRank": 6,
+      "gamesBehind": 14.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "phnom-penh-naga",
+      "seasonId": "2024",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 14,
+      "losses": 24,
+      "winPercentage": 0.3684210526315789,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 9,
+        "losses": 10
+      },
+      "awayRecord": {
+        "wins": 5,
+        "losses": 14
+      },
+      "conferenceRecord": {
+        "wins": 7,
+        "losses": 11
+      },
+      "interconferenceRecord": {
+        "wins": 7,
+        "losses": 13
+      },
+      "lastTen": {
+        "wins": 3,
+        "losses": 7
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 3446,
+      "pointsAgainst": 3639,
+      "pointsPerGame": 90.684,
+      "opponentPointsPerGame": 95.763,
+      "pointDifferential": -193,
+      "pointDifferentialPerGame": -5.079,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R30-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R31-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R32-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R33-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R34-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R35-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R36-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R37-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R38-G05",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G05",
+      "nextGameId": null,
+      "leagueRank": 15,
+      "leagueGamesBehind": 18.0,
+      "rank": 7,
+      "conferenceRank": 7,
+      "gamesBehind": 15.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "davao-phoenix",
+      "seasonId": "2024",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 14,
+      "losses": 24,
+      "winPercentage": 0.3684210526315789,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 9,
+        "losses": 10
+      },
+      "awayRecord": {
+        "wins": 5,
+        "losses": 14
+      },
+      "conferenceRecord": {
+        "wins": 7,
+        "losses": 11
+      },
+      "interconferenceRecord": {
+        "wins": 7,
+        "losses": 13
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 3334,
+      "pointsAgainst": 3572,
+      "pointsPerGame": 87.737,
+      "opponentPointsPerGame": 94.0,
+      "pointDifferential": -238,
+      "pointDifferentialPerGame": -6.263,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R30-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R31-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R32-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R33-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R34-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R35-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R36-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R37-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R38-G10",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G10",
+      "nextGameId": null,
+      "leagueRank": 16,
+      "leagueGamesBehind": 18.0,
+      "rank": 8,
+      "conferenceRank": 8,
+      "gamesBehind": 15.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "chiang-mai-highlanders",
+      "seasonId": "2024",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 13,
+      "losses": 25,
+      "winPercentage": 0.34210526315789475,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 8,
+        "losses": 11
+      },
+      "awayRecord": {
+        "wins": 5,
+        "losses": 14
+      },
+      "conferenceRecord": {
+        "wins": 3,
+        "losses": 15
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 7,
+        "losses": 3
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 3432,
+      "pointsAgainst": 3565,
+      "pointsPerGame": 90.316,
+      "opponentPointsPerGame": 93.816,
+      "pointDifferential": -133,
+      "pointDifferentialPerGame": -3.5,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R30-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R31-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R32-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R33-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R34-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R35-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R36-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R37-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R38-G07",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G07",
+      "nextGameId": null,
+      "leagueRank": 19,
+      "leagueGamesBehind": 19.0,
+      "rank": 9,
+      "conferenceRank": 9,
+      "gamesBehind": 16.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "da-nang-waves",
+      "seasonId": "2024",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 9,
+      "losses": 29,
+      "winPercentage": 0.23684210526315788,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "awayRecord": {
+        "wins": 2,
+        "losses": 17
+      },
+      "conferenceRecord": {
+        "wins": 5,
+        "losses": 13
+      },
+      "interconferenceRecord": {
+        "wins": 4,
+        "losses": 16
+      },
+      "lastTen": {
+        "wins": 2,
+        "losses": 8
+      },
+      "streak": {
+        "type": "loss",
+        "count": 3
+      },
+      "pointsFor": 3371,
+      "pointsAgainst": 3685,
+      "pointsPerGame": 88.711,
+      "opponentPointsPerGame": 96.974,
+      "pointDifferential": -314,
+      "pointDifferentialPerGame": -8.263,
+      "recentResults": [
+        {
+          "gameId": "APBA-2024-R29-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R30-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R31-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R32-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R33-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R34-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R35-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2024-R36-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R37-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2024-R38-G08",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2024-R38-G08",
+      "nextGameId": null,
+      "leagueRank": 20,
+      "leagueGamesBehind": 23.0,
+      "rank": 10,
+      "conferenceRank": 10,
+      "gamesBehind": 20.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "manila-lakans",
+      "seasonId": "2025",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 26,
+      "losses": 12,
+      "winPercentage": 0.6842105263157895,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 16,
+        "losses": 3
+      },
+      "awayRecord": {
+        "wins": 10,
+        "losses": 9
+      },
+      "conferenceRecord": {
+        "wins": 9,
+        "losses": 9
+      },
+      "interconferenceRecord": {
+        "wins": 17,
+        "losses": 3
+      },
+      "lastTen": {
+        "wins": 7,
+        "losses": 3
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 3596,
+      "pointsAgainst": 3417,
+      "pointsPerGame": 94.632,
+      "opponentPointsPerGame": 89.921,
+      "pointDifferential": 179,
+      "pointDifferentialPerGame": 4.711,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R30-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R31-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R32-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R33-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R34-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R35-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R36-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R37-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R38-G01",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G01",
+      "nextGameId": null,
+      "leagueRank": 2,
+      "leagueGamesBehind": 1.0,
+      "rank": 1,
+      "conferenceRank": 1,
+      "gamesBehind": 0.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "jakarta-garuda",
+      "seasonId": "2025",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 24,
+      "losses": 14,
+      "winPercentage": 0.631578947368421,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 16,
+        "losses": 3
+      },
+      "awayRecord": {
+        "wins": 8,
+        "losses": 11
+      },
+      "conferenceRecord": {
+        "wins": 14,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 3638,
+      "pointsAgainst": 3481,
+      "pointsPerGame": 95.737,
+      "opponentPointsPerGame": 91.605,
+      "pointDifferential": 157,
+      "pointDifferentialPerGame": 4.132,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R30-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R31-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R32-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R33-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R34-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R35-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R36-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R37-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R38-G05",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G05",
+      "nextGameId": null,
+      "leagueRank": 3,
+      "leagueGamesBehind": 3.0,
+      "rank": 2,
+      "conferenceRank": 2,
+      "gamesBehind": 2.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "saigon-navigators",
+      "seasonId": "2025",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 22,
+      "losses": 16,
+      "winPercentage": 0.5789473684210527,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 14,
+        "losses": 5
+      },
+      "awayRecord": {
+        "wins": 8,
+        "losses": 11
+      },
+      "conferenceRecord": {
+        "wins": 11,
+        "losses": 7
+      },
+      "interconferenceRecord": {
+        "wins": 11,
+        "losses": 9
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 3787,
+      "pointsAgainst": 3588,
+      "pointsPerGame": 99.658,
+      "opponentPointsPerGame": 94.421,
+      "pointDifferential": 199,
+      "pointDifferentialPerGame": 5.237,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R30-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R31-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R32-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R33-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R34-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R35-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R36-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R37-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R38-G09",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G09",
+      "nextGameId": null,
+      "leagueRank": 5,
+      "leagueGamesBehind": 5.0,
+      "rank": 3,
+      "conferenceRank": 3,
+      "gamesBehind": 4.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "bangkok-guardians",
+      "seasonId": "2025",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 21,
+      "losses": 17,
+      "winPercentage": 0.5526315789473685,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 15,
+        "losses": 4
+      },
+      "awayRecord": {
+        "wins": 6,
+        "losses": 13
+      },
+      "conferenceRecord": {
+        "wins": 11,
+        "losses": 7
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 3563,
+      "pointsAgainst": 3487,
+      "pointsPerGame": 93.763,
+      "opponentPointsPerGame": 91.763,
+      "pointDifferential": 76,
+      "pointDifferentialPerGame": 2.0,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R30-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R31-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R32-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R33-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R34-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R35-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R36-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R37-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R38-G10",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G10",
+      "nextGameId": null,
+      "leagueRank": 6,
+      "leagueGamesBehind": 6.0,
+      "rank": 4,
+      "conferenceRank": 4,
+      "gamesBehind": 5.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "surabaya-sharks",
+      "seasonId": "2025",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 20,
+      "losses": 18,
+      "winPercentage": 0.5263157894736842,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 14,
+        "losses": 5
+      },
+      "awayRecord": {
+        "wins": 6,
+        "losses": 13
+      },
+      "conferenceRecord": {
+        "wins": 10,
+        "losses": 8
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 3551,
+      "pointsAgainst": 3536,
+      "pointsPerGame": 93.447,
+      "opponentPointsPerGame": 93.053,
+      "pointDifferential": 15,
+      "pointDifferentialPerGame": 0.395,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R30-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R31-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R32-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R33-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R34-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R35-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R36-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R37-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R38-G03",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G03",
+      "nextGameId": null,
+      "leagueRank": 8,
+      "leagueGamesBehind": 7.0,
+      "rank": 5,
+      "conferenceRank": 5,
+      "gamesBehind": 6.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "johor-mariners",
+      "seasonId": "2025",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 19,
+      "losses": 19,
+      "winPercentage": 0.5,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "awayRecord": {
+        "wins": 8,
+        "losses": 11
+      },
+      "conferenceRecord": {
+        "wins": 9,
+        "losses": 9
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 3573,
+      "pointsAgainst": 3479,
+      "pointsPerGame": 94.026,
+      "opponentPointsPerGame": 91.553,
+      "pointDifferential": 94,
+      "pointDifferentialPerGame": 2.474,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R30-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R31-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R32-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R33-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R34-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R35-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R36-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R37-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R38-G07",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G07",
+      "nextGameId": null,
+      "leagueRank": 9,
+      "leagueGamesBehind": 8.0,
+      "rank": 6,
+      "conferenceRank": 6,
+      "gamesBehind": 7.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "yangon-golden-eagles",
+      "seasonId": "2025",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 17,
+      "losses": 21,
+      "winPercentage": 0.4473684210526316,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "awayRecord": {
+        "wins": 6,
+        "losses": 13
+      },
+      "conferenceRecord": {
+        "wins": 7,
+        "losses": 11
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 2,
+        "losses": 8
+      },
+      "streak": {
+        "type": "loss",
+        "count": 6
+      },
+      "pointsFor": 3498,
+      "pointsAgainst": 3594,
+      "pointsPerGame": 92.053,
+      "opponentPointsPerGame": 94.579,
+      "pointDifferential": -96,
+      "pointDifferentialPerGame": -2.526,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R30-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R31-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R32-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R33-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R34-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R35-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R36-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R37-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R38-G08",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G08",
+      "nextGameId": null,
+      "leagueRank": 14,
+      "leagueGamesBehind": 10.0,
+      "rank": 7,
+      "conferenceRank": 7,
+      "gamesBehind": 9.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "hanoi-dragons",
+      "seasonId": "2025",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 15,
+      "losses": 23,
+      "winPercentage": 0.39473684210526316,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 13,
+        "losses": 6
+      },
+      "awayRecord": {
+        "wins": 2,
+        "losses": 17
+      },
+      "conferenceRecord": {
+        "wins": 6,
+        "losses": 12
+      },
+      "interconferenceRecord": {
+        "wins": 9,
+        "losses": 11
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 3551,
+      "pointsAgainst": 3734,
+      "pointsPerGame": 93.447,
+      "opponentPointsPerGame": 98.263,
+      "pointDifferential": -183,
+      "pointDifferentialPerGame": -4.816,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R30-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R31-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R32-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R33-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R34-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R35-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R36-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R37-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R38-G02",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G02",
+      "nextGameId": null,
+      "leagueRank": 16,
+      "leagueGamesBehind": 12.0,
+      "rank": 8,
+      "conferenceRank": 8,
+      "gamesBehind": 11.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "cebu-voyagers",
+      "seasonId": "2025",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 14,
+      "losses": 24,
+      "winPercentage": 0.3684210526315789,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "awayRecord": {
+        "wins": 3,
+        "losses": 16
+      },
+      "conferenceRecord": {
+        "wins": 5,
+        "losses": 13
+      },
+      "interconferenceRecord": {
+        "wins": 9,
+        "losses": 11
+      },
+      "lastTen": {
+        "wins": 3,
+        "losses": 7
+      },
+      "streak": {
+        "type": "loss",
+        "count": 3
+      },
+      "pointsFor": 3472,
+      "pointsAgainst": 3636,
+      "pointsPerGame": 91.368,
+      "opponentPointsPerGame": 95.684,
+      "pointDifferential": -164,
+      "pointDifferentialPerGame": -4.316,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R30-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R31-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R32-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R33-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R34-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R35-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R36-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R37-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R38-G04",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G04",
+      "nextGameId": null,
+      "leagueRank": 18,
+      "leagueGamesBehind": 13.0,
+      "rank": 9,
+      "conferenceRank": 9,
+      "gamesBehind": 12.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "penang-straitsmen",
+      "seasonId": "2025",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 14,
+      "losses": 24,
+      "winPercentage": 0.3684210526315789,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 10,
+        "losses": 9
+      },
+      "awayRecord": {
+        "wins": 4,
+        "losses": 15
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 6,
+        "losses": 14
+      },
+      "lastTen": {
+        "wins": 3,
+        "losses": 7
+      },
+      "streak": {
+        "type": "loss",
+        "count": 3
+      },
+      "pointsFor": 3430,
+      "pointsAgainst": 3640,
+      "pointsPerGame": 90.263,
+      "opponentPointsPerGame": 95.789,
+      "pointDifferential": -210,
+      "pointDifferentialPerGame": -5.526,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R30-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R31-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R32-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R33-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R34-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R35-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R36-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R37-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R38-G03",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G03",
+      "nextGameId": null,
+      "leagueRank": 20,
+      "leagueGamesBehind": 13.0,
+      "rank": 10,
+      "conferenceRank": 10,
+      "gamesBehind": 12.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "manila-bayhawks",
+      "seasonId": "2025",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 27,
+      "losses": 11,
+      "winPercentage": 0.7105263157894737,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 16,
+        "losses": 3
+      },
+      "awayRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "conferenceRecord": {
+        "wins": 13,
+        "losses": 5
+      },
+      "interconferenceRecord": {
+        "wins": 14,
+        "losses": 6
+      },
+      "lastTen": {
+        "wins": 7,
+        "losses": 3
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 3627,
+      "pointsAgainst": 3434,
+      "pointsPerGame": 95.447,
+      "opponentPointsPerGame": 90.368,
+      "pointDifferential": 193,
+      "pointDifferentialPerGame": 5.079,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R30-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R31-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R32-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R33-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R34-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R35-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R36-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R37-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R38-G08",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G08",
+      "nextGameId": null,
+      "leagueRank": 1,
+      "leagueGamesBehind": 0.0,
+      "rank": 1,
+      "conferenceRank": 1,
+      "gamesBehind": 0.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "kuala-lumpur-skyliners",
+      "seasonId": "2025",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 22,
+      "losses": 16,
+      "winPercentage": 0.5789473684210527,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 15,
+        "losses": 4
+      },
+      "awayRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "conferenceRecord": {
+        "wins": 10,
+        "losses": 8
+      },
+      "interconferenceRecord": {
+        "wins": 12,
+        "losses": 8
+      },
+      "lastTen": {
+        "wins": 7,
+        "losses": 3
+      },
+      "streak": {
+        "type": "win",
+        "count": 3
+      },
+      "pointsFor": 3669,
+      "pointsAgainst": 3444,
+      "pointsPerGame": 96.553,
+      "opponentPointsPerGame": 90.632,
+      "pointDifferential": 225,
+      "pointDifferentialPerGame": 5.921,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R30-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R31-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R32-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R33-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R34-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R35-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R36-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R37-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R38-G06",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G06",
+      "nextGameId": null,
+      "leagueRank": 4,
+      "leagueGamesBehind": 5.0,
+      "rank": 2,
+      "conferenceRank": 2,
+      "gamesBehind": 5.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "davao-phoenix",
+      "seasonId": "2025",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 20,
+      "losses": 18,
+      "winPercentage": 0.5263157894736842,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 13,
+        "losses": 6
+      },
+      "awayRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "conferenceRecord": {
+        "wins": 10,
+        "losses": 8
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 3554,
+      "pointsAgainst": 3528,
+      "pointsPerGame": 93.526,
+      "opponentPointsPerGame": 92.842,
+      "pointDifferential": 26,
+      "pointDifferentialPerGame": 0.684,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R30-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R31-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R32-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R33-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R34-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R35-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R36-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R37-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R38-G07",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G07",
+      "nextGameId": null,
+      "leagueRank": 7,
+      "leagueGamesBehind": 7.0,
+      "rank": 3,
+      "conferenceRank": 3,
+      "gamesBehind": 7.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "chiang-mai-highlanders",
+      "seasonId": "2025",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 19,
+      "losses": 19,
+      "winPercentage": 0.5,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "awayRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "conferenceRecord": {
+        "wins": 7,
+        "losses": 11
+      },
+      "interconferenceRecord": {
+        "wins": 12,
+        "losses": 8
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 3465,
+      "pointsAgainst": 3449,
+      "pointsPerGame": 91.184,
+      "opponentPointsPerGame": 90.763,
+      "pointDifferential": 16,
+      "pointDifferentialPerGame": 0.421,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R30-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R31-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R32-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R33-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R34-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R35-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R36-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R37-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R38-G01",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G01",
+      "nextGameId": null,
+      "leagueRank": 10,
+      "leagueGamesBehind": 8.0,
+      "rank": 4,
+      "conferenceRank": 4,
+      "gamesBehind": 8.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "da-nang-waves",
+      "seasonId": "2025",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 19,
+      "losses": 19,
+      "winPercentage": 0.5,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 8,
+        "losses": 11
+      },
+      "awayRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "conferenceRecord": {
+        "wins": 9,
+        "losses": 9
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 3489,
+      "pointsAgainst": 3502,
+      "pointsPerGame": 91.816,
+      "opponentPointsPerGame": 92.158,
+      "pointDifferential": -13,
+      "pointDifferentialPerGame": -0.342,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R30-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R31-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R32-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R33-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R34-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R35-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R36-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R37-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R38-G10",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G10",
+      "nextGameId": null,
+      "leagueRank": 11,
+      "leagueGamesBehind": 8.0,
+      "rank": 5,
+      "conferenceRank": 5,
+      "gamesBehind": 8.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "phnom-penh-naga",
+      "seasonId": "2025",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 18,
+      "losses": 20,
+      "winPercentage": 0.47368421052631576,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "awayRecord": {
+        "wins": 6,
+        "losses": 13
+      },
+      "conferenceRecord": {
+        "wins": 7,
+        "losses": 11
+      },
+      "interconferenceRecord": {
+        "wins": 11,
+        "losses": 9
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 3619,
+      "pointsAgainst": 3556,
+      "pointsPerGame": 95.237,
+      "opponentPointsPerGame": 93.579,
+      "pointDifferential": 63,
+      "pointDifferentialPerGame": 1.658,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R30-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R31-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R32-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R33-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R34-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R35-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R36-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R37-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R38-G05",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G05",
+      "nextGameId": null,
+      "leagueRank": 12,
+      "leagueGamesBehind": 9.0,
+      "rank": 6,
+      "conferenceRank": 6,
+      "gamesBehind": 9.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "jakarta-capitals",
+      "seasonId": "2025",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 18,
+      "losses": 20,
+      "winPercentage": 0.47368421052631576,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 13,
+        "losses": 6
+      },
+      "awayRecord": {
+        "wins": 5,
+        "losses": 14
+      },
+      "conferenceRecord": {
+        "wins": 9,
+        "losses": 9
+      },
+      "interconferenceRecord": {
+        "wins": 9,
+        "losses": 11
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 5
+      },
+      "pointsFor": 3471,
+      "pointsAgainst": 3556,
+      "pointsPerGame": 91.342,
+      "opponentPointsPerGame": 93.579,
+      "pointDifferential": -85,
+      "pointDifferentialPerGame": -2.237,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R30-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R31-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R32-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R33-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R34-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R35-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R36-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R37-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R38-G09",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G09",
+      "nextGameId": null,
+      "leagueRank": 13,
+      "leagueGamesBehind": 9.0,
+      "rank": 7,
+      "conferenceRank": 7,
+      "gamesBehind": 9.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "singapore-lions",
+      "seasonId": "2025",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 16,
+      "losses": 22,
+      "winPercentage": 0.42105263157894735,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 9,
+        "losses": 10
+      },
+      "awayRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 8,
+        "losses": 12
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "win",
+        "count": 5
+      },
+      "pointsFor": 3492,
+      "pointsAgainst": 3617,
+      "pointsPerGame": 91.895,
+      "opponentPointsPerGame": 95.184,
+      "pointDifferential": -125,
+      "pointDifferentialPerGame": -3.289,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R30-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R31-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R32-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R33-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R34-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R35-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R36-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R37-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R38-G04",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G04",
+      "nextGameId": null,
+      "leagueRank": 15,
+      "leagueGamesBehind": 11.0,
+      "rank": 8,
+      "conferenceRank": 8,
+      "gamesBehind": 11.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "bangkok-emeralds",
+      "seasonId": "2025",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 15,
+      "losses": 23,
+      "winPercentage": 0.39473684210526316,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "awayRecord": {
+        "wins": 4,
+        "losses": 15
+      },
+      "conferenceRecord": {
+        "wins": 9,
+        "losses": 9
+      },
+      "interconferenceRecord": {
+        "wins": 6,
+        "losses": 14
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 3449,
+      "pointsAgainst": 3643,
+      "pointsPerGame": 90.763,
+      "opponentPointsPerGame": 95.868,
+      "pointDifferential": -194,
+      "pointDifferentialPerGame": -5.105,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R30-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R31-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R32-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R33-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R34-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R35-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R36-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R37-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R38-G02",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G02",
+      "nextGameId": null,
+      "leagueRank": 17,
+      "leagueGamesBehind": 12.0,
+      "rank": 9,
+      "conferenceRank": 9,
+      "gamesBehind": 12.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "bandung-volcanoes",
+      "seasonId": "2025",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 14,
+      "losses": 24,
+      "winPercentage": 0.3684210526315789,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 10,
+        "losses": 9
+      },
+      "awayRecord": {
+        "wins": 4,
+        "losses": 15
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 6,
+        "losses": 14
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 3397,
+      "pointsAgainst": 3570,
+      "pointsPerGame": 89.395,
+      "opponentPointsPerGame": 93.947,
+      "pointDifferential": -173,
+      "pointDifferentialPerGame": -4.553,
+      "recentResults": [
+        {
+          "gameId": "APBA-2025-R29-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R30-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R31-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R32-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R33-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R34-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R35-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R36-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2025-R37-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2025-R38-G06",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2025-R38-G06",
+      "nextGameId": null,
+      "leagueRank": 19,
+      "leagueGamesBehind": 13.0,
+      "rank": 10,
+      "conferenceRank": 10,
+      "gamesBehind": 13.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "manila-lakans",
+      "seasonId": "2026",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 27,
+      "losses": 11,
+      "winPercentage": 0.7105263157894737,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 14,
+        "losses": 5
+      },
+      "awayRecord": {
+        "wins": 13,
+        "losses": 6
+      },
+      "conferenceRecord": {
+        "wins": 12,
+        "losses": 6
+      },
+      "interconferenceRecord": {
+        "wins": 15,
+        "losses": 5
+      },
+      "lastTen": {
+        "wins": 8,
+        "losses": 2
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 3769,
+      "pointsAgainst": 3495,
+      "pointsPerGame": 99.184,
+      "opponentPointsPerGame": 91.974,
+      "pointDifferential": 274,
+      "pointDifferentialPerGame": 7.211,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R30-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R31-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R32-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R33-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R34-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R35-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R36-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R37-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R38-G04",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G04",
+      "nextGameId": null,
+      "leagueRank": 1,
+      "leagueGamesBehind": 0.0,
+      "rank": 1,
+      "conferenceRank": 1,
+      "gamesBehind": 0.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "jakarta-garuda",
+      "seasonId": "2026",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 25,
+      "losses": 13,
+      "winPercentage": 0.6578947368421053,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 15,
+        "losses": 4
+      },
+      "awayRecord": {
+        "wins": 10,
+        "losses": 9
+      },
+      "conferenceRecord": {
+        "wins": 13,
+        "losses": 5
+      },
+      "interconferenceRecord": {
+        "wins": 12,
+        "losses": 8
+      },
+      "lastTen": {
+        "wins": 9,
+        "losses": 1
+      },
+      "streak": {
+        "type": "win",
+        "count": 9
+      },
+      "pointsFor": 3628,
+      "pointsAgainst": 3514,
+      "pointsPerGame": 95.474,
+      "opponentPointsPerGame": 92.474,
+      "pointDifferential": 114,
+      "pointDifferentialPerGame": 3.0,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R30-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R31-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R32-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R33-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R34-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R35-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R36-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R37-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R38-G08",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G08",
+      "nextGameId": null,
+      "leagueRank": 3,
+      "leagueGamesBehind": 2.0,
+      "rank": 2,
+      "conferenceRank": 2,
+      "gamesBehind": 2.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "saigon-navigators",
+      "seasonId": "2026",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 20,
+      "losses": 18,
+      "winPercentage": 0.5263157894736842,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 10,
+        "losses": 9
+      },
+      "awayRecord": {
+        "wins": 10,
+        "losses": 9
+      },
+      "conferenceRecord": {
+        "wins": 12,
+        "losses": 6
+      },
+      "interconferenceRecord": {
+        "wins": 8,
+        "losses": 12
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 3
+      },
+      "pointsFor": 3575,
+      "pointsAgainst": 3571,
+      "pointsPerGame": 94.079,
+      "opponentPointsPerGame": 93.974,
+      "pointDifferential": 4,
+      "pointDifferentialPerGame": 0.105,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R30-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R31-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R32-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R33-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R34-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R35-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R36-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R37-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R38-G03",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G03",
+      "nextGameId": null,
+      "leagueRank": 6,
+      "leagueGamesBehind": 7.0,
+      "rank": 3,
+      "conferenceRank": 3,
+      "gamesBehind": 7.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "yangon-golden-eagles",
+      "seasonId": "2026",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 20,
+      "losses": 18,
+      "winPercentage": 0.5263157894736842,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 13,
+        "losses": 6
+      },
+      "awayRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "conferenceRecord": {
+        "wins": 10,
+        "losses": 8
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 3495,
+      "pointsAgainst": 3514,
+      "pointsPerGame": 91.974,
+      "opponentPointsPerGame": 92.474,
+      "pointDifferential": -19,
+      "pointDifferentialPerGame": -0.5,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R30-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R31-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R32-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R33-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R34-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R35-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R36-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R37-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R38-G09",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G09",
+      "nextGameId": null,
+      "leagueRank": 7,
+      "leagueGamesBehind": 7.0,
+      "rank": 4,
+      "conferenceRank": 4,
+      "gamesBehind": 7.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "bangkok-guardians",
+      "seasonId": "2026",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 19,
+      "losses": 19,
+      "winPercentage": 0.5,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "awayRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 11,
+        "losses": 9
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 3
+      },
+      "pointsFor": 3661,
+      "pointsAgainst": 3561,
+      "pointsPerGame": 96.342,
+      "opponentPointsPerGame": 93.711,
+      "pointDifferential": 100,
+      "pointDifferentialPerGame": 2.632,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R30-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R31-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R32-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R33-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R34-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R35-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R36-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R37-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R38-G07",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G07",
+      "nextGameId": null,
+      "leagueRank": 8,
+      "leagueGamesBehind": 8.0,
+      "rank": 5,
+      "conferenceRank": 5,
+      "gamesBehind": 8.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "johor-mariners",
+      "seasonId": "2026",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 16,
+      "losses": 22,
+      "winPercentage": 0.42105263157894735,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "awayRecord": {
+        "wins": 4,
+        "losses": 15
+      },
+      "conferenceRecord": {
+        "wins": 10,
+        "losses": 8
+      },
+      "interconferenceRecord": {
+        "wins": 6,
+        "losses": 14
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 3555,
+      "pointsAgainst": 3563,
+      "pointsPerGame": 93.553,
+      "opponentPointsPerGame": 93.763,
+      "pointDifferential": -8,
+      "pointDifferentialPerGame": -0.211,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R30-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R31-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R32-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R33-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R34-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R35-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R36-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R37-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R38-G02",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G02",
+      "nextGameId": null,
+      "leagueRank": 13,
+      "leagueGamesBehind": 11.0,
+      "rank": 6,
+      "conferenceRank": 6,
+      "gamesBehind": 11.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "hanoi-dragons",
+      "seasonId": "2026",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 16,
+      "losses": 22,
+      "winPercentage": 0.42105263157894735,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 10,
+        "losses": 9
+      },
+      "awayRecord": {
+        "wins": 6,
+        "losses": 13
+      },
+      "conferenceRecord": {
+        "wins": 9,
+        "losses": 9
+      },
+      "interconferenceRecord": {
+        "wins": 7,
+        "losses": 13
+      },
+      "lastTen": {
+        "wins": 2,
+        "losses": 8
+      },
+      "streak": {
+        "type": "loss",
+        "count": 3
+      },
+      "pointsFor": 3462,
+      "pointsAgainst": 3550,
+      "pointsPerGame": 91.105,
+      "opponentPointsPerGame": 93.421,
+      "pointDifferential": -88,
+      "pointDifferentialPerGame": -2.316,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R30-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R31-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R32-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R33-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R34-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R35-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R36-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R37-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R38-G10",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G10",
+      "nextGameId": null,
+      "leagueRank": 16,
+      "leagueGamesBehind": 11.0,
+      "rank": 7,
+      "conferenceRank": 7,
+      "gamesBehind": 11.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "cebu-voyagers",
+      "seasonId": "2026",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 16,
+      "losses": 22,
+      "winPercentage": 0.42105263157894735,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 9,
+        "losses": 10
+      },
+      "awayRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "conferenceRecord": {
+        "wins": 7,
+        "losses": 11
+      },
+      "interconferenceRecord": {
+        "wins": 9,
+        "losses": 11
+      },
+      "lastTen": {
+        "wins": 2,
+        "losses": 8
+      },
+      "streak": {
+        "type": "loss",
+        "count": 3
+      },
+      "pointsFor": 3452,
+      "pointsAgainst": 3614,
+      "pointsPerGame": 90.842,
+      "opponentPointsPerGame": 95.105,
+      "pointDifferential": -162,
+      "pointDifferentialPerGame": -4.263,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R30-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R31-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R32-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R33-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R34-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R35-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R36-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R37-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R38-G01",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G01",
+      "nextGameId": null,
+      "leagueRank": 17,
+      "leagueGamesBehind": 11.0,
+      "rank": 8,
+      "conferenceRank": 8,
+      "gamesBehind": 11.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "penang-straitsmen",
+      "seasonId": "2026",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 15,
+      "losses": 23,
+      "winPercentage": 0.39473684210526316,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "awayRecord": {
+        "wins": 4,
+        "losses": 15
+      },
+      "conferenceRecord": {
+        "wins": 4,
+        "losses": 14
+      },
+      "interconferenceRecord": {
+        "wins": 11,
+        "losses": 9
+      },
+      "lastTen": {
+        "wins": 3,
+        "losses": 7
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 3438,
+      "pointsAgainst": 3559,
+      "pointsPerGame": 90.474,
+      "opponentPointsPerGame": 93.658,
+      "pointDifferential": -121,
+      "pointDifferentialPerGame": -3.184,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R30-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R31-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R32-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R33-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R34-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R35-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R36-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R37-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R38-G02",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G02",
+      "nextGameId": null,
+      "leagueRank": 19,
+      "leagueGamesBehind": 12.0,
+      "rank": 9,
+      "conferenceRank": 9,
+      "gamesBehind": 12.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "surabaya-sharks",
+      "seasonId": "2026",
+      "conference": "APL",
+      "gamesPlayed": 38,
+      "wins": 15,
+      "losses": 23,
+      "winPercentage": 0.39473684210526316,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 10,
+        "losses": 9
+      },
+      "awayRecord": {
+        "wins": 5,
+        "losses": 14
+      },
+      "conferenceRecord": {
+        "wins": 5,
+        "losses": 13
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 3,
+        "losses": 7
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 3398,
+      "pointsAgainst": 3540,
+      "pointsPerGame": 89.421,
+      "opponentPointsPerGame": 93.158,
+      "pointDifferential": -142,
+      "pointDifferentialPerGame": -3.737,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R30-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R31-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R32-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R33-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R34-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R35-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R36-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R37-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R38-G06",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G06",
+      "nextGameId": null,
+      "leagueRank": 20,
+      "leagueGamesBehind": 12.0,
+      "rank": 10,
+      "conferenceRank": 10,
+      "gamesBehind": 12.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "manila-bayhawks",
+      "seasonId": "2026",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 27,
+      "losses": 11,
+      "winPercentage": 0.7105263157894737,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 15,
+        "losses": 4
+      },
+      "awayRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "conferenceRecord": {
+        "wins": 14,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 13,
+        "losses": 7
+      },
+      "lastTen": {
+        "wins": 10,
+        "losses": 0
+      },
+      "streak": {
+        "type": "win",
+        "count": 11
+      },
+      "pointsFor": 3621,
+      "pointsAgainst": 3484,
+      "pointsPerGame": 95.289,
+      "opponentPointsPerGame": 91.684,
+      "pointDifferential": 137,
+      "pointDifferentialPerGame": 3.605,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R30-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R31-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R32-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R33-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R34-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R35-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R36-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R37-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R38-G10",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G10",
+      "nextGameId": null,
+      "leagueRank": 2,
+      "leagueGamesBehind": 0.0,
+      "rank": 1,
+      "conferenceRank": 1,
+      "gamesBehind": 0.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "kuala-lumpur-skyliners",
+      "seasonId": "2026",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 23,
+      "losses": 15,
+      "winPercentage": 0.6052631578947368,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 14,
+        "losses": 5
+      },
+      "awayRecord": {
+        "wins": 9,
+        "losses": 10
+      },
+      "conferenceRecord": {
+        "wins": 13,
+        "losses": 5
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 3559,
+      "pointsAgainst": 3483,
+      "pointsPerGame": 93.658,
+      "opponentPointsPerGame": 91.658,
+      "pointDifferential": 76,
+      "pointDifferentialPerGame": 2.0,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R30-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R31-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R32-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R33-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R34-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R35-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R36-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R37-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R38-G05",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G05",
+      "nextGameId": null,
+      "leagueRank": 4,
+      "leagueGamesBehind": 4.0,
+      "rank": 2,
+      "conferenceRank": 2,
+      "gamesBehind": 4.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "jakarta-capitals",
+      "seasonId": "2026",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 21,
+      "losses": 17,
+      "winPercentage": 0.5526315789473685,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 15,
+        "losses": 4
+      },
+      "awayRecord": {
+        "wins": 6,
+        "losses": 13
+      },
+      "conferenceRecord": {
+        "wins": 9,
+        "losses": 9
+      },
+      "interconferenceRecord": {
+        "wins": 12,
+        "losses": 8
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 3569,
+      "pointsAgainst": 3479,
+      "pointsPerGame": 93.921,
+      "opponentPointsPerGame": 91.553,
+      "pointDifferential": 90,
+      "pointDifferentialPerGame": 2.368,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R30-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R31-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R32-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R33-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R34-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R35-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R36-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R37-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R38-G06",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G06",
+      "nextGameId": null,
+      "leagueRank": 5,
+      "leagueGamesBehind": 6.0,
+      "rank": 3,
+      "conferenceRank": 3,
+      "gamesBehind": 6.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "phnom-penh-naga",
+      "seasonId": "2026",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 19,
+      "losses": 19,
+      "winPercentage": 0.5,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 13,
+        "losses": 6
+      },
+      "awayRecord": {
+        "wins": 6,
+        "losses": 13
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 11,
+        "losses": 9
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 3545,
+      "pointsAgainst": 3507,
+      "pointsPerGame": 93.289,
+      "opponentPointsPerGame": 92.289,
+      "pointDifferential": 38,
+      "pointDifferentialPerGame": 1.0,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R30-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R31-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R32-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R33-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R34-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R35-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R36-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R37-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R38-G01",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G01",
+      "nextGameId": null,
+      "leagueRank": 9,
+      "leagueGamesBehind": 8.0,
+      "rank": 4,
+      "conferenceRank": 4,
+      "gamesBehind": 8.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "chiang-mai-highlanders",
+      "seasonId": "2026",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 19,
+      "losses": 19,
+      "winPercentage": 0.5,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "awayRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "conferenceRecord": {
+        "wins": 10,
+        "losses": 8
+      },
+      "interconferenceRecord": {
+        "wins": 9,
+        "losses": 11
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 3505,
+      "pointsAgainst": 3531,
+      "pointsPerGame": 92.237,
+      "opponentPointsPerGame": 92.921,
+      "pointDifferential": -26,
+      "pointDifferentialPerGame": -0.684,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R30-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R31-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R32-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R33-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R34-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R35-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R36-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R37-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R38-G07",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G07",
+      "nextGameId": null,
+      "leagueRank": 10,
+      "leagueGamesBehind": 8.0,
+      "rank": 5,
+      "conferenceRank": 5,
+      "gamesBehind": 8.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "bandung-volcanoes",
+      "seasonId": "2026",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 18,
+      "losses": 20,
+      "winPercentage": 0.47368421052631576,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "awayRecord": {
+        "wins": 6,
+        "losses": 13
+      },
+      "conferenceRecord": {
+        "wins": 6,
+        "losses": 12
+      },
+      "interconferenceRecord": {
+        "wins": 12,
+        "losses": 8
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 3525,
+      "pointsAgainst": 3570,
+      "pointsPerGame": 92.763,
+      "opponentPointsPerGame": 93.947,
+      "pointDifferential": -45,
+      "pointDifferentialPerGame": -1.184,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R30-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R31-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R32-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R33-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R34-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R35-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R36-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R37-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R38-G08",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G08",
+      "nextGameId": null,
+      "leagueRank": 11,
+      "leagueGamesBehind": 9.0,
+      "rank": 6,
+      "conferenceRank": 6,
+      "gamesBehind": 9.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "qualified"
+      }
+    },
+    {
+      "teamId": "da-nang-waves",
+      "seasonId": "2026",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 17,
+      "losses": 21,
+      "winPercentage": 0.4473684210526316,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 11,
+        "losses": 8
+      },
+      "awayRecord": {
+        "wins": 6,
+        "losses": 13
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 9,
+        "losses": 11
+      },
+      "lastTen": {
+        "wins": 3,
+        "losses": 7
+      },
+      "streak": {
+        "type": "loss",
+        "count": 4
+      },
+      "pointsFor": 3455,
+      "pointsAgainst": 3497,
+      "pointsPerGame": 90.921,
+      "opponentPointsPerGame": 92.026,
+      "pointDifferential": -42,
+      "pointDifferentialPerGame": -1.105,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R30-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R31-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R32-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R33-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R34-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R35-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R36-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R37-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R38-G04",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G04",
+      "nextGameId": null,
+      "leagueRank": 12,
+      "leagueGamesBehind": 10.0,
+      "rank": 7,
+      "conferenceRank": 7,
+      "gamesBehind": 10.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "singapore-lions",
+      "seasonId": "2026",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 16,
+      "losses": 22,
+      "winPercentage": 0.42105263157894735,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "awayRecord": {
+        "wins": 4,
+        "losses": 15
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 8,
+        "losses": 12
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 3580,
+      "pointsAgainst": 3599,
+      "pointsPerGame": 94.211,
+      "opponentPointsPerGame": 94.711,
+      "pointDifferential": -19,
+      "pointDifferentialPerGame": -0.5,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R30-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R31-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R32-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R33-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R34-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R35-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R36-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R37-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R38-G05",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G05",
+      "nextGameId": null,
+      "leagueRank": 14,
+      "leagueGamesBehind": 11.0,
+      "rank": 8,
+      "conferenceRank": 8,
+      "gamesBehind": 11.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "bangkok-emeralds",
+      "seasonId": "2026",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 16,
+      "losses": 22,
+      "winPercentage": 0.42105263157894735,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 12,
+        "losses": 7
+      },
+      "awayRecord": {
+        "wins": 4,
+        "losses": 15
+      },
+      "conferenceRecord": {
+        "wins": 6,
+        "losses": 12
+      },
+      "interconferenceRecord": {
+        "wins": 10,
+        "losses": 10
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 3475,
+      "pointsAgainst": 3523,
+      "pointsPerGame": 91.447,
+      "opponentPointsPerGame": 92.711,
+      "pointDifferential": -48,
+      "pointDifferentialPerGame": -1.263,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R30-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R31-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R32-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R33-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R34-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R35-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R36-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R37-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R38-G09",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G09",
+      "nextGameId": null,
+      "leagueRank": 15,
+      "leagueGamesBehind": 11.0,
+      "rank": 9,
+      "conferenceRank": 9,
+      "gamesBehind": 11.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "davao-phoenix",
+      "seasonId": "2026",
+      "conference": "ACL",
+      "gamesPlayed": 38,
+      "wins": 15,
+      "losses": 23,
+      "winPercentage": 0.39473684210526316,
+      "gamesRemaining": 0,
+      "homeRecord": {
+        "wins": 7,
+        "losses": 12
+      },
+      "awayRecord": {
+        "wins": 8,
+        "losses": 11
+      },
+      "conferenceRecord": {
+        "wins": 8,
+        "losses": 10
+      },
+      "interconferenceRecord": {
+        "wins": 7,
+        "losses": 13
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 3390,
+      "pointsAgainst": 3503,
+      "pointsPerGame": 89.211,
+      "opponentPointsPerGame": 92.184,
+      "pointDifferential": -113,
+      "pointDifferentialPerGame": -2.974,
+      "recentResults": [
+        {
+          "gameId": "APBA-2026-R29-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R30-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R31-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R32-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R33-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R34-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2026-R35-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R36-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R37-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2026-R38-G03",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2026-R38-G03",
+      "nextGameId": null,
+      "leagueRank": 18,
+      "leagueGamesBehind": 12.0,
+      "rank": 10,
+      "conferenceRank": 10,
+      "gamesBehind": 12.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": true,
+        "regularSeasonRankFinal": true,
+        "status": "not-qualified"
+      }
+    },
+    {
+      "teamId": "manila-lakans",
+      "seasonId": "2027",
+      "conference": "APL",
+      "gamesPlayed": 14,
+      "wins": 9,
+      "losses": 5,
+      "winPercentage": 0.6428571428571429,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 5,
+        "losses": 2
+      },
+      "awayRecord": {
+        "wins": 4,
+        "losses": 3
+      },
+      "conferenceRecord": {
+        "wins": 4,
+        "losses": 2
+      },
+      "interconferenceRecord": {
+        "wins": 5,
+        "losses": 3
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 1315,
+      "pointsAgainst": 1293,
+      "pointsPerGame": 93.929,
+      "opponentPointsPerGame": 92.357,
+      "pointDifferential": 22,
+      "pointDifferentialPerGame": 1.571,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R06-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R07-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R08-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R09-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R10-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R11-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R12-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R13-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R14-G02",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G02",
+      "nextGameId": "APBA-2027-R15-G03",
+      "leagueRank": 1,
+      "leagueGamesBehind": 0.0,
+      "rank": 1,
+      "conferenceRank": 1,
+      "gamesBehind": 0.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "bangkok-guardians",
+      "seasonId": "2027",
+      "conference": "APL",
+      "gamesPlayed": 14,
+      "wins": 8,
+      "losses": 6,
+      "winPercentage": 0.5714285714285714,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 7,
+        "losses": 3
+      },
+      "awayRecord": {
+        "wins": 1,
+        "losses": 3
+      },
+      "conferenceRecord": {
+        "wins": 5,
+        "losses": 2
+      },
+      "interconferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "lastTen": {
+        "wins": 7,
+        "losses": 3
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 1354,
+      "pointsAgainst": 1266,
+      "pointsPerGame": 96.714,
+      "opponentPointsPerGame": 90.429,
+      "pointDifferential": 88,
+      "pointDifferentialPerGame": 6.286,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R06-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R07-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R08-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R09-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R10-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R11-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R12-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R13-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R14-G05",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G05",
+      "nextGameId": "APBA-2027-R15-G09",
+      "leagueRank": 2,
+      "leagueGamesBehind": 1.0,
+      "rank": 2,
+      "conferenceRank": 2,
+      "gamesBehind": 1.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "jakarta-garuda",
+      "seasonId": "2027",
+      "conference": "APL",
+      "gamesPlayed": 14,
+      "wins": 8,
+      "losses": 6,
+      "winPercentage": 0.5714285714285714,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 5,
+        "losses": 1
+      },
+      "awayRecord": {
+        "wins": 3,
+        "losses": 5
+      },
+      "conferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 5,
+        "losses": 2
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 1326,
+      "pointsAgainst": 1288,
+      "pointsPerGame": 94.714,
+      "opponentPointsPerGame": 92.0,
+      "pointDifferential": 38,
+      "pointDifferentialPerGame": 2.714,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R06-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R07-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R08-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R09-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R10-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R11-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R12-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R13-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R14-G08",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G08",
+      "nextGameId": "APBA-2027-R15-G04",
+      "leagueRank": 5,
+      "leagueGamesBehind": 1.0,
+      "rank": 3,
+      "conferenceRank": 3,
+      "gamesBehind": 1.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "hanoi-dragons",
+      "seasonId": "2027",
+      "conference": "APL",
+      "gamesPlayed": 14,
+      "wins": 8,
+      "losses": 6,
+      "winPercentage": 0.5714285714285714,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 8,
+        "losses": 1
+      },
+      "awayRecord": {
+        "wins": 0,
+        "losses": 5
+      },
+      "conferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 5,
+        "losses": 2
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 1285,
+      "pointsAgainst": 1325,
+      "pointsPerGame": 91.786,
+      "opponentPointsPerGame": 94.643,
+      "pointDifferential": -40,
+      "pointDifferentialPerGame": -2.857,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R06-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R07-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R08-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R09-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R10-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R11-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R12-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R13-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R14-G03",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G03",
+      "nextGameId": "APBA-2027-R15-G06",
+      "leagueRank": 7,
+      "leagueGamesBehind": 1.0,
+      "rank": 4,
+      "conferenceRank": 4,
+      "gamesBehind": 1.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "cebu-voyagers",
+      "seasonId": "2027",
+      "conference": "APL",
+      "gamesPlayed": 14,
+      "wins": 7,
+      "losses": 7,
+      "winPercentage": 0.5,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 6,
+        "losses": 3
+      },
+      "awayRecord": {
+        "wins": 1,
+        "losses": 4
+      },
+      "conferenceRecord": {
+        "wins": 2,
+        "losses": 5
+      },
+      "interconferenceRecord": {
+        "wins": 5,
+        "losses": 2
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 3
+      },
+      "pointsFor": 1311,
+      "pointsAgainst": 1286,
+      "pointsPerGame": 93.643,
+      "opponentPointsPerGame": 91.857,
+      "pointDifferential": 25,
+      "pointDifferentialPerGame": 1.786,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R06-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R07-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R08-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R09-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R10-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R11-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R12-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R13-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R14-G08",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G08",
+      "nextGameId": "APBA-2027-R15-G08",
+      "leagueRank": 9,
+      "leagueGamesBehind": 2.0,
+      "rank": 5,
+      "conferenceRank": 5,
+      "gamesBehind": 2.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "penang-straitsmen",
+      "seasonId": "2027",
+      "conference": "APL",
+      "gamesPlayed": 14,
+      "wins": 7,
+      "losses": 7,
+      "winPercentage": 0.5,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 4,
+        "losses": 3
+      },
+      "awayRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "conferenceRecord": {
+        "wins": 4,
+        "losses": 2
+      },
+      "interconferenceRecord": {
+        "wins": 3,
+        "losses": 5
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 1309,
+      "pointsAgainst": 1301,
+      "pointsPerGame": 93.5,
+      "opponentPointsPerGame": 92.929,
+      "pointDifferential": 8,
+      "pointDifferentialPerGame": 0.571,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R06-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R07-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R08-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R09-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R10-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R11-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R12-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R13-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R14-G04",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G04",
+      "nextGameId": "APBA-2027-R15-G03",
+      "leagueRank": 11,
+      "leagueGamesBehind": 2.0,
+      "rank": 6,
+      "conferenceRank": 6,
+      "gamesBehind": 2.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "saigon-navigators",
+      "seasonId": "2027",
+      "conference": "APL",
+      "gamesPlayed": 14,
+      "wins": 7,
+      "losses": 7,
+      "winPercentage": 0.5,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 3,
+        "losses": 2
+      },
+      "awayRecord": {
+        "wins": 4,
+        "losses": 5
+      },
+      "conferenceRecord": {
+        "wins": 4,
+        "losses": 3
+      },
+      "interconferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 1309,
+      "pointsAgainst": 1311,
+      "pointsPerGame": 93.5,
+      "opponentPointsPerGame": 93.643,
+      "pointDifferential": -2,
+      "pointDifferentialPerGame": -0.143,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R06-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R07-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R08-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R09-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R10-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R11-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R12-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R13-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R14-G10",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G10",
+      "nextGameId": "APBA-2027-R15-G05",
+      "leagueRank": 12,
+      "leagueGamesBehind": 2.0,
+      "rank": 7,
+      "conferenceRank": 7,
+      "gamesBehind": 2.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "surabaya-sharks",
+      "seasonId": "2027",
+      "conference": "APL",
+      "gamesPlayed": 14,
+      "wins": 6,
+      "losses": 8,
+      "winPercentage": 0.42857142857142855,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 3,
+        "losses": 3
+      },
+      "awayRecord": {
+        "wins": 3,
+        "losses": 5
+      },
+      "conferenceRecord": {
+        "wins": 4,
+        "losses": 3
+      },
+      "interconferenceRecord": {
+        "wins": 2,
+        "losses": 5
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 1264,
+      "pointsAgainst": 1315,
+      "pointsPerGame": 90.286,
+      "opponentPointsPerGame": 93.929,
+      "pointDifferential": -51,
+      "pointDifferentialPerGame": -3.643,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R06-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R07-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R08-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R09-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R10-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R11-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R12-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R13-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R14-G03",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G03",
+      "nextGameId": "APBA-2027-R15-G07",
+      "leagueRank": 17,
+      "leagueGamesBehind": 3.0,
+      "rank": 8,
+      "conferenceRank": 8,
+      "gamesBehind": 3.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "johor-mariners",
+      "seasonId": "2027",
+      "conference": "APL",
+      "gamesPlayed": 14,
+      "wins": 6,
+      "losses": 8,
+      "winPercentage": 0.42857142857142855,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 2,
+        "losses": 5
+      },
+      "awayRecord": {
+        "wins": 4,
+        "losses": 3
+      },
+      "conferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "lastTen": {
+        "wins": 3,
+        "losses": 7
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 1301,
+      "pointsAgainst": 1380,
+      "pointsPerGame": 92.929,
+      "opponentPointsPerGame": 98.571,
+      "pointDifferential": -79,
+      "pointDifferentialPerGame": -5.643,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R06-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R07-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R08-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R09-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R10-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R11-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R12-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R13-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R14-G05",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G05",
+      "nextGameId": "APBA-2027-R15-G01",
+      "leagueRank": 18,
+      "leagueGamesBehind": 3.0,
+      "rank": 9,
+      "conferenceRank": 9,
+      "gamesBehind": 3.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "yangon-golden-eagles",
+      "seasonId": "2027",
+      "conference": "APL",
+      "gamesPlayed": 14,
+      "wins": 5,
+      "losses": 9,
+      "winPercentage": 0.35714285714285715,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 4,
+        "losses": 4
+      },
+      "awayRecord": {
+        "wins": 1,
+        "losses": 5
+      },
+      "conferenceRecord": {
+        "wins": 2,
+        "losses": 5
+      },
+      "interconferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "loss",
+        "count": 3
+      },
+      "pointsFor": 1281,
+      "pointsAgainst": 1308,
+      "pointsPerGame": 91.5,
+      "opponentPointsPerGame": 93.429,
+      "pointDifferential": -27,
+      "pointDifferentialPerGame": -1.929,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R06-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R07-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R08-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R09-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R10-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R11-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R12-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R13-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R14-G10",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G10",
+      "nextGameId": "APBA-2027-R15-G02",
+      "leagueRank": 20,
+      "leagueGamesBehind": 4.0,
+      "rank": 10,
+      "conferenceRank": 10,
+      "gamesBehind": 4.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "manila-bayhawks",
+      "seasonId": "2027",
+      "conference": "ACL",
+      "gamesPlayed": 14,
+      "wins": 8,
+      "losses": 6,
+      "winPercentage": 0.5714285714285714,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 5,
+        "losses": 1
+      },
+      "awayRecord": {
+        "wins": 3,
+        "losses": 5
+      },
+      "conferenceRecord": {
+        "wins": 4,
+        "losses": 2
+      },
+      "interconferenceRecord": {
+        "wins": 4,
+        "losses": 4
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 1311,
+      "pointsAgainst": 1233,
+      "pointsPerGame": 93.643,
+      "opponentPointsPerGame": 88.071,
+      "pointDifferential": 78,
+      "pointDifferentialPerGame": 5.571,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R06-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R07-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R08-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R09-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R10-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R11-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R12-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R13-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R14-G04",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G04",
+      "nextGameId": "APBA-2027-R15-G10",
+      "leagueRank": 3,
+      "leagueGamesBehind": 1.0,
+      "rank": 1,
+      "conferenceRank": 1,
+      "gamesBehind": 0.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "jakarta-capitals",
+      "seasonId": "2027",
+      "conference": "ACL",
+      "gamesPlayed": 14,
+      "wins": 8,
+      "losses": 6,
+      "winPercentage": 0.5714285714285714,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 3,
+        "losses": 2
+      },
+      "awayRecord": {
+        "wins": 5,
+        "losses": 4
+      },
+      "conferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 5,
+        "losses": 2
+      },
+      "lastTen": {
+        "wins": 7,
+        "losses": 3
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 1347,
+      "pointsAgainst": 1303,
+      "pointsPerGame": 96.214,
+      "opponentPointsPerGame": 93.071,
+      "pointDifferential": 44,
+      "pointDifferentialPerGame": 3.143,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R06-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R07-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R08-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R09-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R10-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R11-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R12-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R13-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R14-G01",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G01",
+      "nextGameId": "APBA-2027-R15-G08",
+      "leagueRank": 4,
+      "leagueGamesBehind": 1.0,
+      "rank": 2,
+      "conferenceRank": 2,
+      "gamesBehind": 0.0,
+      "qualification": {
+        "zone": "semifinal",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "bangkok-emeralds",
+      "seasonId": "2027",
+      "conference": "ACL",
+      "gamesPlayed": 14,
+      "wins": 8,
+      "losses": 6,
+      "winPercentage": 0.5714285714285714,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 6,
+        "losses": 3
+      },
+      "awayRecord": {
+        "wins": 2,
+        "losses": 3
+      },
+      "conferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 5,
+        "losses": 2
+      },
+      "lastTen": {
+        "wins": 6,
+        "losses": 4
+      },
+      "streak": {
+        "type": "win",
+        "count": 3
+      },
+      "pointsFor": 1310,
+      "pointsAgainst": 1304,
+      "pointsPerGame": 93.571,
+      "opponentPointsPerGame": 93.143,
+      "pointDifferential": 6,
+      "pointDifferentialPerGame": 0.429,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R06-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R07-G09",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R08-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R09-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R10-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R11-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R12-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R13-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R14-G06",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G06",
+      "nextGameId": "APBA-2027-R15-G01",
+      "leagueRank": 6,
+      "leagueGamesBehind": 1.0,
+      "rank": 3,
+      "conferenceRank": 3,
+      "gamesBehind": 0.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "phnom-penh-naga",
+      "seasonId": "2027",
+      "conference": "ACL",
+      "gamesPlayed": 14,
+      "wins": 7,
+      "losses": 7,
+      "winPercentage": 0.5,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 3,
+        "losses": 1
+      },
+      "awayRecord": {
+        "wins": 4,
+        "losses": 6
+      },
+      "conferenceRecord": {
+        "wins": 5,
+        "losses": 2
+      },
+      "interconferenceRecord": {
+        "wins": 2,
+        "losses": 5
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 2
+      },
+      "pointsFor": 1315,
+      "pointsAgainst": 1284,
+      "pointsPerGame": 93.929,
+      "opponentPointsPerGame": 91.714,
+      "pointDifferential": 31,
+      "pointDifferentialPerGame": 2.214,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R06-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R07-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R08-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R09-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R10-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R11-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R12-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R13-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R14-G07",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G07",
+      "nextGameId": "APBA-2027-R15-G02",
+      "leagueRank": 8,
+      "leagueGamesBehind": 2.0,
+      "rank": 4,
+      "conferenceRank": 4,
+      "gamesBehind": 1.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "da-nang-waves",
+      "seasonId": "2027",
+      "conference": "ACL",
+      "gamesPlayed": 14,
+      "wins": 7,
+      "losses": 7,
+      "winPercentage": 0.5,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 5,
+        "losses": 3
+      },
+      "awayRecord": {
+        "wins": 2,
+        "losses": 4
+      },
+      "conferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 4,
+        "losses": 3
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "loss",
+        "count": 2
+      },
+      "pointsFor": 1315,
+      "pointsAgainst": 1307,
+      "pointsPerGame": 93.929,
+      "opponentPointsPerGame": 93.357,
+      "pointDifferential": 8,
+      "pointDifferentialPerGame": 0.571,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R06-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R07-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R08-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R09-G01",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R10-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R11-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R12-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R13-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R14-G09",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G09",
+      "nextGameId": "APBA-2027-R15-G07",
+      "leagueRank": 10,
+      "leagueGamesBehind": 2.0,
+      "rank": 5,
+      "conferenceRank": 5,
+      "gamesBehind": 1.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "bandung-volcanoes",
+      "seasonId": "2027",
+      "conference": "ACL",
+      "gamesPlayed": 14,
+      "wins": 7,
+      "losses": 7,
+      "winPercentage": 0.5,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 5,
+        "losses": 0
+      },
+      "awayRecord": {
+        "wins": 2,
+        "losses": 7
+      },
+      "conferenceRecord": {
+        "wins": 4,
+        "losses": 3
+      },
+      "interconferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 1263,
+      "pointsAgainst": 1283,
+      "pointsPerGame": 90.214,
+      "opponentPointsPerGame": 91.643,
+      "pointDifferential": -20,
+      "pointDifferentialPerGame": -1.429,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R06-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R07-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R08-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R09-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R10-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R11-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R12-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R13-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R14-G09",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G09",
+      "nextGameId": "APBA-2027-R15-G06",
+      "leagueRank": 13,
+      "leagueGamesBehind": 2.0,
+      "rank": 6,
+      "conferenceRank": 6,
+      "gamesBehind": 1.0,
+      "qualification": {
+        "zone": "wildcard",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "kuala-lumpur-skyliners",
+      "seasonId": "2027",
+      "conference": "ACL",
+      "gamesPlayed": 14,
+      "wins": 6,
+      "losses": 8,
+      "winPercentage": 0.42857142857142855,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 4,
+        "losses": 4
+      },
+      "awayRecord": {
+        "wins": 2,
+        "losses": 4
+      },
+      "conferenceRecord": {
+        "wins": 2,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 4,
+        "losses": 4
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "loss",
+        "count": 3
+      },
+      "pointsFor": 1296,
+      "pointsAgainst": 1281,
+      "pointsPerGame": 92.571,
+      "opponentPointsPerGame": 91.5,
+      "pointDifferential": 15,
+      "pointDifferentialPerGame": 1.071,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R06-G10",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R07-G03",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R08-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R09-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R10-G01",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R11-G03",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R12-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R13-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R14-G02",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G02",
+      "nextGameId": "APBA-2027-R15-G10",
+      "leagueRank": 14,
+      "leagueGamesBehind": 3.0,
+      "rank": 7,
+      "conferenceRank": 7,
+      "gamesBehind": 2.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "davao-phoenix",
+      "seasonId": "2027",
+      "conference": "ACL",
+      "gamesPlayed": 14,
+      "wins": 6,
+      "losses": 8,
+      "winPercentage": 0.42857142857142855,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 4,
+        "losses": 4
+      },
+      "awayRecord": {
+        "wins": 2,
+        "losses": 4
+      },
+      "conferenceRecord": {
+        "wins": 4,
+        "losses": 3
+      },
+      "interconferenceRecord": {
+        "wins": 2,
+        "losses": 5
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "win",
+        "count": 1
+      },
+      "pointsFor": 1269,
+      "pointsAgainst": 1283,
+      "pointsPerGame": 90.643,
+      "opponentPointsPerGame": 91.643,
+      "pointDifferential": -14,
+      "pointDifferentialPerGame": -1.0,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R06-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R07-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R08-G04",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R09-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R10-G02",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R11-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R12-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R13-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R14-G01",
+          "result": "W"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G01",
+      "nextGameId": "APBA-2027-R15-G04",
+      "leagueRank": 15,
+      "leagueGamesBehind": 3.0,
+      "rank": 8,
+      "conferenceRank": 8,
+      "gamesBehind": 2.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "chiang-mai-highlanders",
+      "seasonId": "2027",
+      "conference": "ACL",
+      "gamesPlayed": 14,
+      "wins": 6,
+      "losses": 8,
+      "winPercentage": 0.42857142857142855,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "awayRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "conferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "lastTen": {
+        "wins": 4,
+        "losses": 6
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 1285,
+      "pointsAgainst": 1319,
+      "pointsPerGame": 91.786,
+      "opponentPointsPerGame": 94.214,
+      "pointDifferential": -34,
+      "pointDifferentialPerGame": -2.429,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R06-G07",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R07-G02",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R08-G07",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R09-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R10-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R11-G08",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R12-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R13-G05",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R14-G07",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G07",
+      "nextGameId": "APBA-2027-R15-G05",
+      "leagueRank": 16,
+      "leagueGamesBehind": 3.0,
+      "rank": 9,
+      "conferenceRank": 9,
+      "gamesBehind": 2.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    },
+    {
+      "teamId": "singapore-lions",
+      "seasonId": "2027",
+      "conference": "ACL",
+      "gamesPlayed": 14,
+      "wins": 6,
+      "losses": 8,
+      "winPercentage": 0.42857142857142855,
+      "gamesRemaining": 24,
+      "homeRecord": {
+        "wins": 5,
+        "losses": 1
+      },
+      "awayRecord": {
+        "wins": 1,
+        "losses": 7
+      },
+      "conferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "interconferenceRecord": {
+        "wins": 3,
+        "losses": 4
+      },
+      "lastTen": {
+        "wins": 5,
+        "losses": 5
+      },
+      "streak": {
+        "type": "loss",
+        "count": 1
+      },
+      "pointsFor": 1268,
+      "pointsAgainst": 1364,
+      "pointsPerGame": 90.571,
+      "opponentPointsPerGame": 97.429,
+      "pointDifferential": -96,
+      "pointDifferentialPerGame": -6.857,
+      "recentResults": [
+        {
+          "gameId": "APBA-2027-R05-G04",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R06-G08",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R07-G10",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R08-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R09-G06",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R10-G05",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R11-G09",
+          "result": "L"
+        },
+        {
+          "gameId": "APBA-2027-R12-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R13-G06",
+          "result": "W"
+        },
+        {
+          "gameId": "APBA-2027-R14-G06",
+          "result": "L"
+        }
+      ],
+      "lastGameId": "APBA-2027-R14-G06",
+      "nextGameId": "APBA-2027-R15-G09",
+      "leagueRank": 19,
+      "leagueGamesBehind": 3.0,
+      "rank": 10,
+      "conferenceRank": 10,
+      "gamesBehind": 2.0,
+      "qualification": {
+        "zone": "outside",
+        "isFinal": false,
+        "regularSeasonRankFinal": false,
+        "status": "proposed-zone-only"
+      }
+    }
+  ]
+}

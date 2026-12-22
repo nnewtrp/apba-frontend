@@ -1,0 +1,882 @@
+[
+  {
+    "teamSlug": "manila-lakans",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#173B70",
+      "secondary2": "#F2C14E",
+      "lettering": "#173B70"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "manila-lakans",
+    "edition": "icon",
+    "colors": {
+      "primary": "#173B70",
+      "secondary1": "#F2C14E",
+      "secondary2": "#FFFFFF",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "manila-lakans",
+    "edition": "statement",
+    "colors": {
+      "primary": "#F2C14E",
+      "secondary1": "#173B70",
+      "secondary2": "#CE1126",
+      "lettering": "#173B70"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "manila-lakans",
+    "edition": "city",
+    "colors": {
+      "primary": "#CE1126",
+      "secondary1": "#F2C14E",
+      "secondary2": "#FFFFFF",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "jakarta-garuda",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#C62828",
+      "secondary2": "#171717",
+      "lettering": "#171717"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "jakarta-garuda",
+    "edition": "icon",
+    "colors": {
+      "primary": "#C62828",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#C9A227",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "jakarta-garuda",
+    "edition": "statement",
+    "colors": {
+      "primary": "#171717",
+      "secondary1": "#C62828",
+      "secondary2": "#C9A227",
+      "lettering": "#C9A227"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "jakarta-garuda",
+    "edition": "city",
+    "colors": {
+      "primary": "#795039",
+      "secondary1": "#C9A227",
+      "secondary2": "#FFFFFF",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bangkok-guardians",
+    "edition": "association",
+    "colors": {
+      "primary": "#F3E9D2",
+      "secondary1": "#702B3A",
+      "secondary2": "#D4AF37",
+      "lettering": "#702B3A"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bangkok-guardians",
+    "edition": "icon",
+    "colors": {
+      "primary": "#702B3A",
+      "secondary1": "#D4AF37",
+      "secondary2": "#F3E9D2",
+      "lettering": "#F3E9D2"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bangkok-guardians",
+    "edition": "statement",
+    "colors": {
+      "primary": "#182B49",
+      "secondary1": "#D4AF37",
+      "secondary2": "#702B3A",
+      "lettering": "#D4AF37"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bangkok-guardians",
+    "edition": "city",
+    "colors": {
+      "primary": "#146B50",
+      "secondary1": "#D4AF37",
+      "secondary2": "#F3E9D2",
+      "lettering": "#F3E9D2"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "cebu-voyagers",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#142D4E",
+      "secondary2": "#0077B6",
+      "lettering": "#142D4E"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "cebu-voyagers",
+    "edition": "icon",
+    "colors": {
+      "primary": "#0077B6",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#F08080",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "cebu-voyagers",
+    "edition": "statement",
+    "colors": {
+      "primary": "#142D4E",
+      "secondary1": "#F08080",
+      "secondary2": "#F4C542",
+      "lettering": "#F4C542"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "cebu-voyagers",
+    "edition": "city",
+    "colors": {
+      "primary": "#F08080",
+      "secondary1": "#142D4E",
+      "secondary2": "#FFFFFF",
+      "lettering": "#142D4E"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "saigon-navigators",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#087E8B",
+      "secondary2": "#123047",
+      "lettering": "#123047"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "saigon-navigators",
+    "edition": "icon",
+    "colors": {
+      "primary": "#087E8B",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#B87333",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "saigon-navigators",
+    "edition": "statement",
+    "colors": {
+      "primary": "#123047",
+      "secondary1": "#E4B844",
+      "secondary2": "#087E8B",
+      "lettering": "#E4B844"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "saigon-navigators",
+    "edition": "city",
+    "colors": {
+      "primary": "#B87333",
+      "secondary1": "#123047",
+      "secondary2": "#FFFFFF",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "hanoi-dragons",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#B71C1C",
+      "secondary2": "#D4AF37",
+      "lettering": "#B71C1C"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "hanoi-dragons",
+    "edition": "icon",
+    "colors": {
+      "primary": "#B71C1C",
+      "secondary1": "#D4AF37",
+      "secondary2": "#FFFFFF",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "hanoi-dragons",
+    "edition": "statement",
+    "colors": {
+      "primary": "#D4AF37",
+      "secondary1": "#171717",
+      "secondary2": "#B71C1C",
+      "lettering": "#171717"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "hanoi-dragons",
+    "edition": "city",
+    "colors": {
+      "primary": "#277A60",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#D4AF37",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "yangon-golden-eagles",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#4B3621",
+      "secondary2": "#D4A017",
+      "lettering": "#4B3621"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "yangon-golden-eagles",
+    "edition": "icon",
+    "colors": {
+      "primary": "#D4A017",
+      "secondary1": "#4B3621",
+      "secondary2": "#842D40",
+      "lettering": "#4B3621"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "yangon-golden-eagles",
+    "edition": "statement",
+    "colors": {
+      "primary": "#4B3621",
+      "secondary1": "#D4A017",
+      "secondary2": "#FFFFFF",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "yangon-golden-eagles",
+    "edition": "city",
+    "colors": {
+      "primary": "#842D40",
+      "secondary1": "#D4A017",
+      "secondary2": "#FFFFFF",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "surabaya-sharks",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#172554",
+      "secondary2": "#006994",
+      "lettering": "#172554"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "surabaya-sharks",
+    "edition": "icon",
+    "colors": {
+      "primary": "#006994",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#B0BEC5",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "surabaya-sharks",
+    "edition": "statement",
+    "colors": {
+      "primary": "#172554",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#B0BEC5",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "surabaya-sharks",
+    "edition": "city",
+    "colors": {
+      "primary": "#26734D",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#172554",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "johor-mariners",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#006B45",
+      "secondary2": "#173B70",
+      "lettering": "#173B70"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "johor-mariners",
+    "edition": "icon",
+    "colors": {
+      "primary": "#006B45",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#DCE6E1",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "johor-mariners",
+    "edition": "statement",
+    "colors": {
+      "primary": "#173B70",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#006B45",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "johor-mariners",
+    "edition": "city",
+    "colors": {
+      "primary": "#C8102E",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#173B70",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "penang-straitsmen",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#795548",
+      "secondary2": "#172554",
+      "lettering": "#172554"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "penang-straitsmen",
+    "edition": "icon",
+    "colors": {
+      "primary": "#795548",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#008C8C",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "penang-straitsmen",
+    "edition": "statement",
+    "colors": {
+      "primary": "#172554",
+      "secondary1": "#D6A84B",
+      "secondary2": "#FFFFFF",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "penang-straitsmen",
+    "edition": "city",
+    "colors": {
+      "primary": "#008C8C",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#D6A84B",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "manila-bayhawks",
+    "edition": "association",
+    "colors": {
+      "primary": "#F3E9D2",
+      "secondary1": "#176B55",
+      "secondary2": "#B87333",
+      "lettering": "#176B55"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "manila-bayhawks",
+    "edition": "icon",
+    "colors": {
+      "primary": "#176B55",
+      "secondary1": "#F3E9D2",
+      "secondary2": "#B87333",
+      "lettering": "#F3E9D2"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "manila-bayhawks",
+    "edition": "statement",
+    "colors": {
+      "primary": "#15384D",
+      "secondary1": "#E5B54B",
+      "secondary2": "#176B55",
+      "lettering": "#E5B54B"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "manila-bayhawks",
+    "edition": "city",
+    "colors": {
+      "primary": "#B87333",
+      "secondary1": "#15384D",
+      "secondary2": "#F3E9D2",
+      "lettering": "#15384D"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "jakarta-capitals",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#2878D0",
+      "secondary2": "#292929",
+      "lettering": "#292929"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "jakarta-capitals",
+    "edition": "icon",
+    "colors": {
+      "primary": "#2878D0",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#D4AF37",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "jakarta-capitals",
+    "edition": "statement",
+    "colors": {
+      "primary": "#292929",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#2878D0",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "jakarta-capitals",
+    "edition": "city",
+    "colors": {
+      "primary": "#D4AF37",
+      "secondary1": "#292929",
+      "secondary2": "#20834D",
+      "lettering": "#292929"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bangkok-emeralds",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#00866A",
+      "secondary2": "#202020",
+      "lettering": "#202020"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bangkok-emeralds",
+    "edition": "icon",
+    "colors": {
+      "primary": "#00866A",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#D4AF37",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bangkok-emeralds",
+    "edition": "statement",
+    "colors": {
+      "primary": "#202020",
+      "secondary1": "#00866A",
+      "secondary2": "#C0C0C0",
+      "lettering": "#C0C0C0"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bangkok-emeralds",
+    "edition": "city",
+    "colors": {
+      "primary": "#D4AF37",
+      "secondary1": "#202020",
+      "secondary2": "#00866A",
+      "lettering": "#202020"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "kuala-lumpur-skyliners",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#5B2C83",
+      "secondary2": "#171717",
+      "lettering": "#171717"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "kuala-lumpur-skyliners",
+    "edition": "icon",
+    "colors": {
+      "primary": "#5B2C83",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#C0C0C0",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "kuala-lumpur-skyliners",
+    "edition": "statement",
+    "colors": {
+      "primary": "#171717",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#5B2C83",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "kuala-lumpur-skyliners",
+    "edition": "city",
+    "colors": {
+      "primary": "#C8102E",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#5B2C83",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "singapore-lions",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#A6192E",
+      "secondary2": "#171717",
+      "lettering": "#171717"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "singapore-lions",
+    "edition": "icon",
+    "colors": {
+      "primary": "#A6192E",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#D9C49A",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "singapore-lions",
+    "edition": "statement",
+    "colors": {
+      "primary": "#D9C49A",
+      "secondary1": "#171717",
+      "secondary2": "#A6192E",
+      "lettering": "#171717"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "singapore-lions",
+    "edition": "city",
+    "colors": {
+      "primary": "#007A53",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#D9C49A",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "davao-phoenix",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#C2185B",
+      "secondary2": "#763F98",
+      "lettering": "#763F98"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "davao-phoenix",
+    "edition": "icon",
+    "colors": {
+      "primary": "#C2185B",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#FFB300",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "davao-phoenix",
+    "edition": "statement",
+    "colors": {
+      "primary": "#FFB300",
+      "secondary1": "#171717",
+      "secondary2": "#C2185B",
+      "lettering": "#171717"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "davao-phoenix",
+    "edition": "city",
+    "colors": {
+      "primary": "#763F98",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#FFB300",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bandung-volcanoes",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#292929",
+      "secondary2": "#E65100",
+      "lettering": "#292929"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bandung-volcanoes",
+    "edition": "icon",
+    "colors": {
+      "primary": "#E65100",
+      "secondary1": "#292929",
+      "secondary2": "#FFFFFF",
+      "lettering": "#292929"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bandung-volcanoes",
+    "edition": "statement",
+    "colors": {
+      "primary": "#292929",
+      "secondary1": "#E65100",
+      "secondary2": "#FFFFFF",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "bandung-volcanoes",
+    "edition": "city",
+    "colors": {
+      "primary": "#C62828",
+      "secondary1": "#292929",
+      "secondary2": "#FFFFFF",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "phnom-penh-naga",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#6A1B9A",
+      "secondary2": "#D4AF37",
+      "lettering": "#6A1B9A"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "phnom-penh-naga",
+    "edition": "icon",
+    "colors": {
+      "primary": "#6A1B9A",
+      "secondary1": "#FFFFFF",
+      "secondary2": "#BFC3C7",
+      "lettering": "#FFFFFF"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "phnom-penh-naga",
+    "edition": "statement",
+    "colors": {
+      "primary": "#171717",
+      "secondary1": "#D4AF37",
+      "secondary2": "#6A1B9A",
+      "lettering": "#D4AF37"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "phnom-penh-naga",
+    "edition": "city",
+    "colors": {
+      "primary": "#D4AF37",
+      "secondary1": "#6A1B9A",
+      "secondary2": "#171717",
+      "lettering": "#171717"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "chiang-mai-highlanders",
+    "edition": "association",
+    "colors": {
+      "primary": "#F3E9D2",
+      "secondary1": "#512DA8",
+      "secondary2": "#2E7D32",
+      "lettering": "#512DA8"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "chiang-mai-highlanders",
+    "edition": "icon",
+    "colors": {
+      "primary": "#512DA8",
+      "secondary1": "#F3E9D2",
+      "secondary2": "#D4AF37",
+      "lettering": "#F3E9D2"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "chiang-mai-highlanders",
+    "edition": "statement",
+    "colors": {
+      "primary": "#2E7D32",
+      "secondary1": "#F3E9D2",
+      "secondary2": "#D4AF37",
+      "lettering": "#F3E9D2"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "chiang-mai-highlanders",
+    "edition": "city",
+    "colors": {
+      "primary": "#B65A3C",
+      "secondary1": "#F3E9D2",
+      "secondary2": "#2E7D32",
+      "lettering": "#F3E9D2"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "da-nang-waves",
+    "edition": "association",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary1": "#172554",
+      "secondary2": "#64B5F6",
+      "lettering": "#172554"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "da-nang-waves",
+    "edition": "icon",
+    "colors": {
+      "primary": "#64B5F6",
+      "secondary1": "#172554",
+      "secondary2": "#F28C28",
+      "lettering": "#172554"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "da-nang-waves",
+    "edition": "statement",
+    "colors": {
+      "primary": "#172554",
+      "secondary1": "#64B5F6",
+      "secondary2": "#F28C28",
+      "lettering": "#64B5F6"
+    },
+    "image": null
+  },
+  {
+    "teamSlug": "da-nang-waves",
+    "edition": "city",
+    "colors": {
+      "primary": "#F28C28",
+      "secondary1": "#172554",
+      "secondary2": "#FFFFFF",
+      "lettering": "#172554"
+    },
+    "image": null
+  }
+]

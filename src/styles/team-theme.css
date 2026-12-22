@@ -1,0 +1,16 @@
+@theme inline {
+  --color-team-primary: var(--team-primary, var(--primary));
+  --color-team-on-primary: var(--team-on-primary, var(--primary-foreground));
+  --color-team-secondary: var(--team-secondary, var(--secondary));
+  --color-team-on-secondary: var(--team-on-secondary, var(--secondary-foreground));
+  --color-team-accent: var(--team-accent, var(--accent));
+  --color-team-on-accent: var(--team-on-accent, var(--accent-foreground));
+  --color-team-alternate: var(--team-alternate, var(--surface-muted));
+  --color-team-on-alternate: var(--team-on-alternate, var(--foreground));
+  --color-team-supplemental: var(--team-supplemental, var(--surface));
+  --color-team-on-supplemental: var(--team-on-supplemental, var(--foreground));
+
+  /* Preserve existing foreground utilities for consumers of the original tokens. */
+  --color-team-primary-foreground: var(--team-on-primary, var(--team-primary-foreground, var(--primary-foreground)));
+  --color-team-accent-foreground: var(--team-on-accent, var(--team-accent-foreground, var(--accent-foreground)));
+}
