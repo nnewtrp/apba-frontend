@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Suspense } from "react";
 import { Navigation } from "@/components/navigation/navigation";
+import { APBA_MOCK_CLOCK } from "@/constants/mock-clock";
+import { formatCalendarDate } from "@/utils/games";
 import en from "../../messages/en.json";
 import "@/styles/globals.css";
 
@@ -63,9 +65,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </Suspense>
         {children}
         <footer className="mt-auto bg-footer py-4 text-footer-foreground">
-          <div className="content-container flex flex-wrap justify-between gap-x-4 gap-y-1 text-caption">
-            <p>ASEAN Professional Basketball Association</p>
-            <p className="ms-auto text-right">All content on this site is AI-generated.</p>
+          <div className="content-container flex flex-wrap justify-between gap-x-4 gap-y-1 text-caption max-tablet-portrait:flex-col">
+            <p>All content on this site is AI-generated.</p>
+            <p>
+              Mock date · <time dateTime={APBA_MOCK_CLOCK.currentDate}>
+                {formatCalendarDate(APBA_MOCK_CLOCK.currentDate, "en", { dateStyle: "long" })}
+              </time>
+            </p>
           </div>
         </footer>
       </body>
