@@ -69,8 +69,8 @@ export function StandingsFilters({ selected, options, status, labels }: FiltersP
   }
 
   return (
-    <div className="flex flex-col gap-3 tablet-portrait:flex-row tablet-portrait:flex-wrap tablet-portrait:items-center">
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 tablet-portrait:mr-auto">
+    <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+      <div className={`flex flex-wrap items-center gap-x-3 gap-y-1 sm:mr-auto ${selection.view ? "sm:max-tablet-landscape:w-full" : ""}`}>
         <label className="flex items-center gap-2 text-body-sm font-semibold">
           {labels.season}
           <span className="relative">
@@ -89,7 +89,7 @@ export function StandingsFilters({ selected, options, status, labels }: FiltersP
         </span>
       </div>
       {selection.view && (
-        <div role="tablist" aria-label={labels.view} className="grid grid-cols-4 tablet-portrait:max-tablet-landscape:w-full gap-1 rounded-card border border-border bg-surface p-1">
+        <div role="tablist" aria-label={labels.view} className="grid grid-cols-4 gap-1 rounded-card border border-border bg-surface p-1 max-tablet-portrait:order-last sm:max-tablet-landscape:flex-1">
           {views.map((view, index) => (
             <Button
               key={view}
