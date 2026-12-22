@@ -14,7 +14,7 @@ async function show(query: Record<string, string>, locale: keyof typeof standing
   render(await StandingsContent({ searchParams: Promise.resolve(query), locale }));
 }
 
-describe.each(["2026-27", "2025-26", "2024-25"])("%s standings", (season) => {
+describe.each(["2027", "2026", "2025", "2024"])("%s standings", (season) => {
   it.each(views)("renders the %s view with conference-specific positions and links", async (view) => {
     await show({ season, view });
     const metadata = await getSeasonById(season);
@@ -27,7 +27,7 @@ describe.each(["2026-27", "2025-26", "2024-25"])("%s standings", (season) => {
     expect(screen.getByRole("tab", { selected: true })).toHaveTextContent(view);
     expect(screen.getByRole("status")).toHaveTextContent(labels.status[metadata.status]);
     expect(document.querySelector("time")).toHaveAttribute("datetime", metadata.standingsUpdatedAt);
-    const positions = labels.positions[metadata.status];
+    const positions = labels.positions[metadata.playoffStatus === "completed" ? "completed" : "in-progress"];
     const legend = within(screen.getByRole("region", { name: labels.qualification }));
     expect(legend.getByText(positions.semifinal)).toBeVisible();
     expect(legend.getByText(positions.wildcard)).toBeVisible();
@@ -74,8 +74,8 @@ describe.each(["2026-27", "2025-26", "2024-25"])("%s standings", (season) => {
 
 it("defaults to the current season and lists all four tabs and newest-first seasons", async () => {
   await show({});
-  expect(screen.getByRole("combobox")).toHaveValue("2026-27");
-  expect(screen.getAllByRole("option").map((option) => option.textContent)).toEqual(["2026–27", "2025–26", "2024–25"]);
+  expect(screen.getByRole("combobox")).toHaveValue("2027");
+  expect(screen.getAllByRole("option").map((option) => option.textContent)).toEqual(["2027", "2026", "2025", "2024"]);
   expect(screen.getAllByRole("tab").map((tab) => tab.textContent)).toEqual(["ALL", "APL", "ACL", "APBA"]);
   expect(screen.getByRole("tab", { selected: true })).toHaveTextContent("ALL");
   expect(screen.getAllByRole("table")).toHaveLength(2);

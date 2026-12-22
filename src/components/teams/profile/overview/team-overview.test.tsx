@@ -35,7 +35,7 @@ async function scheduleGame(link: HTMLAnchorElement, teamId: TeamId, seasonId: s
 
 it("matches conference standings, scheduled matchups and the five latest team scores for all 20 teams", async () => {
   const { seasonId } = await getCurrentSeason();
-  const games = await getGames({ seasonId });
+  const games = await getGames({ seasonId, phase: "regular-season" });
   const teams = await getTeams();
   const now = Date.parse(clock.currentDateTime);
   expect(teams).toHaveLength(20);
@@ -68,7 +68,7 @@ it("matches conference standings, scheduled matchups and the five latest team sc
     expect(data.performance?.nextGame?.gameId).toBe(next.gameId);
     expect(matchup).toHaveTextContent(next.venue);
     expect(matchup).toHaveTextContent(next.homeTeamId === team.slug ? "Home" : "Away");
-    expect(matchup).toHaveTextContent(formatTipoff(next.tipoffAtUtc, "en"));
+    expect(matchup).toHaveTextContent(formatTipoff(next.tipoffAtUtc, "en", next.venueTimeZone));
     expect(matchup.querySelector("[data-theme]")).toHaveAttribute("data-theme", next.category === "INT" ? "apba" : next.category.toLowerCase());
     const [schedule, away, home] = matchup.querySelectorAll("a");
     expect(await scheduleGame(schedule, team.slug, seasonId)).toContainEqual(next);
@@ -110,15 +110,15 @@ it("localizes the Bangkok reference record and matchup while retaining official 
   const data = (await getTeamOverviewBySlug(slug))!;
   render(<TeamOverview {...data} locale="th" />);
   const stats = within(screen.getByRole("region", { name: "ผลงานประจำฤดูกาล" }));
-  for (const text of ["ชนะ", "10", "แพ้", "14", ".417", "อันดับในสาย ACL", "7"]) {
+  for (const text of ["ชนะ", "8", "แพ้", "6", ".571", "อันดับในสาย ACL", "3"]) {
     expect(stats.getByText(text)).toBeVisible();
   }
   const next = screen.getByRole("region", { name: "เกมถัดไป" });
   expect(next).toHaveTextContent("ทีมเหย้า");
-  expect(next).toHaveTextContent("20 ธ.ค.");
-  expect(next).toHaveTextContent("เวลาไทย");
-  expect(next).toHaveTextContent("Davao Phoenix");
-  expect(screen.getByRole("table", { name: "ผลการแข่งขันล่าสุด" })).toHaveTextContent("94–77");
+  expect(next).toHaveTextContent("30 พ.ค.");
+  expect(next).toHaveTextContent("GMT+7");
+  expect(next).toHaveTextContent("Johor Mariners");
+  expect(screen.getByRole("table", { name: "ผลการแข่งขันล่าสุด" })).toHaveTextContent("115–91");
 });
 
 it("includes exact tip-off and completion instants and excludes games on the wrong side of the clock", async () => {

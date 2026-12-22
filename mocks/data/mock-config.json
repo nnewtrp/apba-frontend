@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "3.3",
+  "dataVersion": "3.3",
+  "isMockData": true,
+  "generatedAsOf": "2027-05-25T12:00:00+07:00",
+  "currentSeasonId": "2027",
+  "mockNow": "2027-05-25T12:00:00+07:00",
+  "mockNowUtc": "2027-05-25T05:00:00Z",
+  "leagueTimeZone": "Asia/Bangkok",
+  "seasonNaming": "calendar-year",
+  "seasonIdAliases": {
+    "2024-25": "2024",
+    "2025-26": "2025",
+    "2026-27": "2026"
+  },
+  "schedulePolicy": {
+    "primaryDays": [
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "secondaryDays": [
+      "Thursday",
+      "Monday"
+    ],
+    "noGameDays": [
+      "Tuesday",
+      "Wednesday"
+    ],
+    "weekdayEarliestLocal": "20:00",
+    "sundayLatestLocal": "20:00",
+    "metroRestHours": 46,
+    "otherRestHours": 48,
+    "internationalPreferredHours": 72,
+    "regularSeasonGamesPerTeam": 38,
+    "allStarGamesPerSeason": 1
+  },
+  "rankingPolicy": "provisional-mock-v2-win-pct-point-differential-points-for-team-id",
+  "playoffsPlanningOnly": false,
+  "publishPlayoffs": true,
+  "seasonStatusScope": "per-season",
+  "publishedPlayoffSeasonIds": [
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "planningOnlyPlayoffSeasonIds": [
+    "2027"
+  ]
+}

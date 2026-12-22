@@ -4,7 +4,8 @@ import type { FinalGame, TeamStanding } from "@/types/regular-season";
 import fixtures from "./data/games.json";
 import config from "./data/seasons.json";
 import rankings from "./data/standings.json";
-import reference from "./data/team-reference.json";
+import clock from "./data/mock-config.json";
+import playoffs from "./data/playoffs.json";
 import details from "./team-details.json";
 import teams from "./teams.json";
 
@@ -12,49 +13,54 @@ const seasons = readRows("seasons", config.seasons, isSeason);
 const games = readRows("games", fixtures.games, isGame);
 const standings = readRows("standings", rankings.standings, isTeamStanding);
 const master = new Map(teams.map((team) => [team.slug, team]));
-const venues = new Map(reference.teams.map((team) => [team.teamId, team]));
+const venues = new Map(details.map((team) => [team.slug, team.arena]));
 const conferences = ["APL", "ACL"] as const;
 
-it("uses one v1.1 snapshot with the approved seasons, games and standings", () => {
-  for (const source of [fixtures, config, rankings]) {
+it("uses one v3.3 snapshot with the approved seasons, games and standings", () => {
+  for (const source of [fixtures, config, rankings, clock, playoffs]) {
     expect(readMetadata(source)).toEqual({
-      schemaVersion: "1.0", dataVersion: "1.1", isMockData: true, generatedAsOf: "2026-12-19T03:00:00+07:00",
+      schemaVersion: "3.3", dataVersion: "3.3", isMockData: true, generatedAsOf: "2027-05-25T12:00:00+07:00",
     });
   }
-  expect(config.currentSeasonId).toBe("2026-27");
-  expect(seasons.map((season) => season.seasonId).sort()).toEqual(["2024-25", "2025-26", "2026-27"]);
-  expect(games).toHaveLength(1140);
-  expect(new Set(games.map((game) => game.gameId)).size).toBe(1140);
-  expect(standings).toHaveLength(60);
+  expect(config.currentSeasonId).toBe("2027");
+  expect(clock.currentSeasonId).toBe(config.currentSeasonId);
+  expect(clock.mockNowUtc).toBe("2027-05-25T05:00:00Z");
+  expect(Date.parse(clock.mockNowUtc)).toBe(Date.parse(clock.mockNow));
+  expect(seasons.map((season) => season.seasonId).sort()).toEqual(["2024", "2025", "2026", "2027"]);
+  expect(games).toHaveLength(1600);
+  expect(new Set(games.map((game) => game.gameId)).size).toBe(1600);
+  expect(standings).toHaveLength(80);
 });
 
 it("matches all team identities, conference assignments and home venues to the master", () => {
   expect(teams).toHaveLength(20);
   expect(master.size).toBe(20);
-  expect(reference.teams).toHaveLength(20);
+  expect(details).toHaveLength(20);
+  expect(venues.size).toBe(20);
   for (const code of conferences) {
     expect(teams.filter((team) => team.conference.toUpperCase() === code)).toHaveLength(10);
   }
   for (const team of teams) {
     const detail = details.find((item) => item.slug === team.slug);
-    expect(venues.get(team.slug)).toMatchObject({
-      name: team.name, conference: team.conference.toUpperCase(), country: detail?.country,
-      homeArena: detail?.arena.name, arenaLocation: detail?.arena.location,
-    });
+    expect(team.name).toBeTruthy();
+    expect(detail?.country).toBeTruthy();
+    expect(detail?.arena.name).toBeTruthy();
+    expect(detail?.arena.location).toBeTruthy();
+    expect(detail?.arena.timeZone).toBeTruthy();
   }
 });
 
 describe.each(seasons)("$seasonId regular season", (season) => {
   const current = season.seasonId === config.currentSeasonId;
-  const seasonGames = games.filter((game) => game.seasonId === season.seasonId)
+  const seasonGames = games.filter((game) => game.phase === "regular-season" && game.countsTowardStandings).filter((game) => game.seasonId === season.seasonId)
     .sort((a, b) => Date.parse(a.tipoffAtUtc) - Date.parse(b.tipoffAtUtc));
   const rows = standings.filter((row) => row.seasonId === season.seasonId);
 
   it("matches the snapshot cutoff, season totals, rounds and venue assignments", () => {
     expect(season).toMatchObject({
       isCurrent: current, status: current ? "in-progress" : "completed", teamCount: 20, conferenceCount: 2,
-      roundsScheduled: 38, roundsCompleted: current ? 24 : 38, gamesPerTeam: 38,
-      gamesScheduled: 380, gamesCompleted: current ? 240 : 380, gamesRemaining: current ? 140 : 0,
+      roundsScheduled: 38, roundsCompleted: current ? 14 : 38, gamesPerTeam: 38,
+      gamesScheduled: 380, gamesCompleted: current ? 140 : 380, gamesRemaining: current ? 240 : 0,
     });
     expect(seasonGames).toHaveLength(380);
     expect(seasonGames.filter((game) => game.status === "final")).toHaveLength(season.gamesCompleted);
@@ -65,7 +71,7 @@ describe.each(seasons)("$seasonId regular season", (season) => {
       const venue = venues.get(game.homeTeamId);
       expect(game).toMatchObject({
         category: home?.conference === away?.conference ? home?.conference.toUpperCase() : "INT",
-        venue: venue?.homeArena, venueTimeZone: venue?.timeZone,
+        venue: venue?.name, venueTimeZone: venue?.timeZone,
         status: game.round <= season.roundsCompleted ? "final" : "scheduled",
       });
       const cutoff = Date.parse(config.generatedAsOf);
@@ -133,12 +139,12 @@ describe.each(seasons)("$seasonId regular season", (season) => {
 });
 
 it.each([
-  ["jakarta-garuda", "2024-25", 32, 6],
-  ["da-nang-waves", "2025-26", 19, 19],
-  ["chiang-mai-highlanders", "2025-26", 19, 19],
-  ["manila-lakans", "2026-27", 18, 6],
-  ["manila-bayhawks", "2026-27", 19, 5],
-  ["penang-straitsmen", "2026-27", 12, 12],
-])("preserves the v1.1 record for %s in %s", (teamId, seasonId, wins, losses) => {
+  ["jakarta-garuda", "2024", 32, 6],
+  ["da-nang-waves", "2025", 19, 19],
+  ["chiang-mai-highlanders", "2025", 19, 19],
+  ["manila-lakans", "2026", 27, 11],
+  ["manila-bayhawks", "2026", 27, 11],
+  ["penang-straitsmen", "2026", 15, 23],
+])("preserves the historical record for %s in %s", (teamId, seasonId, wins, losses) => {
   expect(standings).toContainEqual(expect.objectContaining({ teamId, seasonId, wins, losses }));
 });

@@ -1,4 +1,4 @@
-import { isCategory, isConference, isDate } from "@/schemas/regular-season";
+import { isCategory, isConference, isDate, isGamePhase } from "@/schemas/regular-season";
 import type { GameFilters } from "@/types/regular-season";
 import { isTeamId } from "@/utils/team-colors";
 import teams from "../../mocks/teams.json";
@@ -22,7 +22,8 @@ export function parseConference(value: string) {
 }
 
 export function parseGameFilters(input: GameFilters | Partial<Record<keyof GameFilters, string>>): GameFilters {
-  const { seasonId, teamId, status, category, date, from, to } = input;
+  const { seasonId, teamId, status, category, phase, date, from, to } = input;
+  if (phase !== undefined && !isGamePhase(phase)) throw new SeasonQueryError("Invalid phase");
   if (category !== undefined && !isCategory(category)) throw new SeasonQueryError("Invalid category");
   if (status !== undefined && status !== "scheduled" && status !== "final") throw new SeasonQueryError("Invalid status");
   if ((date !== undefined && !isDate(date)) || (from !== undefined && !isDate(from)) || (to !== undefined && !isDate(to))) {
@@ -35,5 +36,5 @@ export function parseGameFilters(input: GameFilters | Partial<Record<keyof GameF
   if (round !== undefined && (!Number.isSafeInteger(round) || round < 1 || String(round) !== String(input.round))) {
     throw new SeasonQueryError("Invalid round");
   }
-  return { seasonId, teamId: teamId === undefined ? undefined : parseTeamId(teamId), status, category, round, date, from, to };
+  return { seasonId, teamId: teamId === undefined ? undefined : parseTeamId(teamId), status, category, phase, round, date, from, to };
 }

@@ -1,17 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ConferenceTheme } from "@/components/conference-theme";
-import type { LeagueStanding, Season, StandingsView, TeamStanding } from "@/types/regular-season";
+import type { StandingsView, TeamStanding } from "@/types/regular-season";
 import type { Team, TeamId } from "@/types/team";
-import { formatGamesBehind, formatRecord, formatStreak, formatWinPercentage, getPlayoffPosition } from "@/utils/standings";
+import { formatGamesBehind, formatRecord, formatStreak, formatWinPercentage } from "@/utils/standings";
 import { statistics, type StandingsLabels } from "./labels";
 import { PositionMarker } from "./qualification";
 
 type TableProps = {
   code: Exclude<StandingsView, "ALL">;
-  rows: readonly (TeamStanding | LeagueStanding)[];
+  rows: readonly TeamStanding[];
   teams: ReadonlyMap<TeamId, Team>;
-  status: Season["status"];
   labels: StandingsLabels;
 };
 
@@ -36,14 +35,13 @@ function TableHeader({ code, labels }: Pick<TableProps, "code" | "labels">) {
   );
 }
 
-type RowProps = Pick<TableProps, "labels" | "status"> & { row: TeamStanding | LeagueStanding; team: Team };
+type RowProps = Pick<TableProps, "labels"> & { overall: boolean; row: TeamStanding; team: Team };
 
-function TeamRow({ row, team, labels, status }: RowProps) {
-  const overall = "leagueRank" in row;
-  const rank = overall ? row.leagueRank : row.rank;
+function TeamRow({ row, team, labels, overall }: RowProps) {
+  const rank = overall ? row.leagueRank : row.conferenceRank;
   const behind = overall ? row.leagueGamesBehind : row.gamesBehind;
-  const position = getPlayoffPosition(row.rank);
-  const separator = !overall && (row.rank === 2 || row.rank === 6);
+  const position = row.qualification.zone;
+  const separator = !overall && (row.conferenceRank === 2 || row.conferenceRank === 6);
   const streakColor = row.streak?.type === "win"
     ? "text-[color-mix(in_srgb,var(--status-success)_68%,var(--foreground))]"
     : row.streak ? "text-[color-mix(in_srgb,var(--status-error)_60%,var(--foreground))]" : "";
@@ -57,7 +55,7 @@ function TeamRow({ row, team, labels, status }: RowProps) {
           <PositionMarker conference={team.conference} position={position} />
         </span>
         {rank}
-        <span className="sr-only"> {labels.positions[status][position]}</span>
+        <span className="sr-only"> {labels.positions[row.qualification.isFinal ? "completed" : "in-progress"][position]}</span>
       </td>
       <th scope="row" className={stickyTeam}>
         <Link
@@ -68,7 +66,7 @@ function TeamRow({ row, team, labels, status }: RowProps) {
           <span lang="en">{team.name}</span>
         </Link>
       </th>
-      {overall && <td className="font-medium">{team.conference.toUpperCase()} {row.rank}</td>}
+      {overall && <td className="font-medium">{team.conference.toUpperCase()} {row.conferenceRank}</td>}
       <td>{row.gamesPlayed}</td>
       <td className="font-semibold">{row.wins}</td>
       <td>{row.losses}</td>
@@ -84,7 +82,7 @@ function TeamRow({ row, team, labels, status }: RowProps) {
   );
 }
 
-export function StandingsTable({ code, rows, teams, status, labels }: TableProps) {
+export function StandingsTable({ code, rows, teams, labels }: TableProps) {
   const titleId = `standings-${code}`;
   return (
     <ConferenceTheme theme={themes[code]} className="overflow-hidden rounded-card border border-border bg-card text-card-foreground shadow-xs">
@@ -109,7 +107,7 @@ export function StandingsTable({ code, rows, teams, status, labels }: TableProps
             {rows.map((row) => {
               const team = teams.get(row.teamId);
               if (!team) throw new Error(`Missing team for standings: ${row.teamId}`);
-              return <TeamRow key={row.teamId} row={row} team={team} labels={labels} status={status} />;
+              return <TeamRow key={row.teamId} row={row} team={team} labels={labels} overall={code === "APBA"} />;
             })}
           </tbody>
         </table>

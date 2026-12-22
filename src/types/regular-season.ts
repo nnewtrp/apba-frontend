@@ -3,8 +3,8 @@ import type { TeamId } from "@/types/team";
 
 export type SeasonId = string;
 export type ConferenceCode = Uppercase<Conference>;
-export type GameCategory = ConferenceCode | "INT";
-type Phase = "regular-season";
+export type GameCategory = ConferenceCode | "INT" | "ASG" | "APBA";
+export type GamePhase = "regular-season" | "all-star" | "playoffs";
 
 export interface SnapshotMetadata {
   schemaVersion: string;
@@ -16,7 +16,18 @@ export interface SnapshotMetadata {
 export interface Season {
   seasonId: SeasonId;
   label: string;
-  phase: Phase;
+  phase: "regular-season" | "completed";
+  statusScope: "regular-season" | "regular-season-and-postseason";
+  regularSeasonStatus: "completed" | "in-progress";
+  playoffStatus: "planning" | "completed";
+  regularSeasonEndDate: string;
+  allStarDate: string;
+  playoffStartDate: string;
+  playoffEndDate: string;
+  playoffCompletedDate?: string;
+  seasonCompletedAt?: string;
+  championTeamId: TeamId | null;
+  conferenceChampions: Record<ConferenceCode, TeamId | null>;
   status: "completed" | "in-progress";
   isCurrent: boolean;
   startDate: string;
@@ -36,11 +47,6 @@ export interface Season {
 interface Fixture {
   gameId: string;
   seasonId: SeasonId;
-  phase: Phase;
-  round: number;
-  category: GameCategory;
-  homeTeamId: TeamId;
-  awayTeamId: TeamId;
   venue: string;
   venueTimeZone: string;
   localDate: string;
@@ -48,16 +54,27 @@ interface Fixture {
   tipoffAtUtc: string;
 }
 
-export interface FinalGame extends Fixture {
+interface ClubFixture extends Fixture {
+  homeTeamId: TeamId;
+  awayTeamId: TeamId;
+}
+
+interface RegularFixture extends ClubFixture {
+  phase: "regular-season";
+  countsTowardStandings: true;
+  round: number;
+  category: ConferenceCode | "INT";
+}
+
+interface FinalScore {
   status: "final";
   homeScore: number;
   awayScore: number;
-  winnerTeamId: TeamId;
   overtimePeriods: number;
   completedAt: string;
 }
 
-export interface ScheduledGame extends Fixture {
+interface PendingScore {
   status: "scheduled";
   homeScore: null;
   awayScore: null;
@@ -66,12 +83,48 @@ export interface ScheduledGame extends Fixture {
   completedAt: null;
 }
 
-export type Game = FinalGame | ScheduledGame;
+export interface FinalGame extends RegularFixture, FinalScore {
+  winnerTeamId: TeamId;
+}
+
+export interface ScheduledGame extends RegularFixture, PendingScore {}
+
+export interface PlayoffGame extends ClubFixture, FinalScore {
+  phase: "playoffs";
+  planningOnly: false;
+  countsTowardStandings: false;
+  round: null;
+  category: ConferenceCode | "APBA";
+  winnerTeamId: TeamId;
+  playoffStage: "wildcard" | "conference-semifinal" | "conference-final" | "apba-final";
+  playoffStageLabel: string;
+  seriesId: string;
+  bestOf: number;
+  seriesGameNumber: number;
+}
+
+type AllStarId = "apl-all-stars" | "acl-all-stars";
+export type AllStarGame = Fixture & {
+  phase: "all-star";
+  countsTowardStandings: false;
+  round: null;
+  category: "ASG";
+  homeTeamId: null;
+  awayTeamId: null;
+  winnerTeamId: null;
+  homeParticipantId: AllStarId;
+  awayParticipantId: AllStarId;
+  homeParticipantLabel: string;
+  awayParticipantLabel: string;
+} & ((FinalScore & { winnerParticipantId: AllStarId }) | (PendingScore & { winnerParticipantId: null }));
+
+export type Game = FinalGame | ScheduledGame | PlayoffGame | AllStarGame;
 
 export interface GameFilters {
   seasonId?: SeasonId;
   teamId?: TeamId;
   category?: GameCategory;
+  phase?: GamePhase;
   status?: Game["status"];
   round?: number;
   /** Inclusive calendar dates at the home venue. */
@@ -90,6 +143,15 @@ export interface TeamStanding extends GameRecord {
   seasonId: SeasonId;
   conference: ConferenceCode;
   rank: number;
+  conferenceRank: number;
+  leagueRank: number;
+  leagueGamesBehind: number;
+  qualification: {
+    zone: PlayoffPosition;
+    isFinal: boolean;
+    regularSeasonRankFinal: boolean;
+    status: "qualified" | "not-qualified" | "proposed-zone-only";
+  };
   gamesPlayed: number;
   winPercentage: number | null;
   gamesBehind: number;
@@ -115,9 +177,3 @@ export type ConferenceStandings = Record<ConferenceCode, readonly TeamStanding[]
 
 export type StandingsView = "ALL" | ConferenceCode | "APBA";
 export type PlayoffPosition = "semifinal" | "wildcard" | "outside";
-
-export interface LeagueStanding extends TeamStanding {
-  /** The original rank and gamesBehind remain conference-specific. */
-  leagueRank: number;
-  leagueGamesBehind: number;
-}

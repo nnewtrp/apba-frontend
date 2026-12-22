@@ -1,28 +1,15 @@
 import "server-only";
-import { APBA_MOCK_CLOCK } from "@/constants/mock-clock";
 import { getGames } from "@/services/game-service";
-import type { Game } from "@/types/regular-season";
-import { createGameCalendar, type GamesSelection } from "@/utils/games";
+import type { GamesSelection } from "@/utils/games";
 
-export async function getGamesForDate(
-  { seasonId, teamId, competition, date }: GamesSelection,
-  timeZone: string = APBA_MOCK_CLOCK.timeZone,
-) {
+export async function getGamesForDate({ seasonId, teamId, competition, phase, date }: GamesSelection) {
   const fixtures = await getGames({
-    seasonId, teamId, category: competition === "ALL" ? undefined : competition,
+    seasonId, teamId, phase, category: competition === "ALL" ? undefined : competition,
   });
-  // The shared games API's date filter is venue-local. Group the UTC instants in the viewer's zone here.
-  const calendar = createGameCalendar(timeZone);
-  const available = new Set<string>();
-  const games: Game[] = [];
-  for (const game of fixtures) {
-    const day = calendar.format(new Date(game.tipoffAtUtc));
-    available.add(day);
-    if (day === date) games.push(game);
-  }
-  const dates = [...available].sort();
+  // The schedule groups venue-local dates while preserving the service's UTC order within a day.
+  const dates = [...new Set(fixtures.map((game) => game.localDate))].sort();
   return {
-    games, dates,
+    games: fixtures.filter((game) => game.localDate === date), dates,
     previous: dates.findLast((day) => day < date),
     next: dates.find((day) => day > date),
   };

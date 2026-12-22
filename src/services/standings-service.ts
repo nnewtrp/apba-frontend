@@ -14,7 +14,7 @@ export async function getStandings(seasonId?: SeasonId): Promise<ConferenceStand
   const season = resolveSeason(seasonId);
   const rows = standings.filter((row) => row.seasonId === season.seasonId);
   const ranked = (conference: ConferenceCode) =>
-    rows.filter((row) => row.conference === conference).sort((a, b) => a.rank - b.rank);
+    rows.filter((row) => row.conference === conference).sort((a, b) => a.conferenceRank - b.conferenceRank);
 
   return { APL: ranked("APL"), ACL: ranked("ACL") };
 }
@@ -24,9 +24,8 @@ export async function getConferenceStandings(conference: ConferenceCode, seasonI
 }
 
 export async function getLeagueStandings(seasonId?: SeasonId) {
-  const { getCompletedGames } = await import("@/services/game-service");
-  const [tables, games] = await Promise.all([getStandings(seasonId), getCompletedGames({ seasonId })]);
-  return rankLeague([...tables.APL, ...tables.ACL], games);
+  const { APL, ACL } = await getStandings(seasonId);
+  return rankLeague([...APL, ...ACL]);
 }
 
 export async function getTeamStanding(teamId: TeamId, seasonId?: SeasonId) {

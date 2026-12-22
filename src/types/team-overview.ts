@@ -1,5 +1,5 @@
 import type { GameResult } from "@/constants/theme";
-import type { FinalGame, ScheduledGame, Season, SeasonId, TeamStanding } from "@/types/regular-season";
+import type { FinalGame, ScheduledGame, SeasonId, TeamStanding } from "@/types/regular-season";
 import type { RosterPlayer } from "@/types/roster";
 import type { Team, TeamId, TeamProfile } from "@/types/team";
 
@@ -19,7 +19,6 @@ export interface TeamRecentResult {
 
 export interface TeamOverviewPerformance {
   seasonId: SeasonId;
-  seasonStatus: Season["status"];
   standing: TeamStanding | null;
   nextGame: OverviewGame | null;
   recentResults: readonly TeamRecentResult[];

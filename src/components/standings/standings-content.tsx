@@ -1,4 +1,5 @@
-import { getCurrentSeason, getSeasonById, getSeasonOptions } from "@/services/season-service";
+import { APBA_MOCK_CLOCK } from "@/constants/mock-clock";
+import { findSeason, getCurrentSeason, getSeasonOptions } from "@/services/season-service";
 import { getLeagueStandings, getStandings } from "@/services/standings-service";
 import { getTeams } from "@/services/team-service";
 import type { StandingsView } from "@/types/regular-season";
@@ -18,15 +19,15 @@ type ContentProps = Pick<PageProps<"/standings">, "searchParams"> & { locale?: k
 
 export async function StandingsContent({ searchParams, locale = "en" }: ContentProps) {
   const [query, options, teams] = await Promise.all([searchParams, getSeasonOptions(), getTeams()]);
-  const selected = options.find(({ value }) => value === query.season);
-  const season = selected ? await getSeasonById(selected.value) : await getCurrentSeason();
+  const season = findSeason(query.season) ?? await getCurrentSeason();
   const view = views.find((value) => value === query.view) ?? "ALL";
   const tables = await getTables(view, season.seasonId);
+  const qualificationFinal = tables.every(({ rows }) => rows.every((row) => row.qualification.isFinal));
   const teamById = new Map(teams.map((team) => [team.slug, team]));
   const labels = standingsLabels[locale];
   const updated = new Intl.DateTimeFormat(locale === "en" ? "en-GB" : "th-TH", {
     day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit",
-    timeZone: "Asia/Bangkok", timeZoneName: "shortOffset",
+    timeZone: APBA_MOCK_CLOCK.timeZone, timeZoneName: "shortOffset",
   }).format(new Date(season.standingsUpdatedAt));
 
   return (
@@ -34,7 +35,7 @@ export async function StandingsContent({ searchParams, locale = "en" }: ContentP
       <StandingsFilters
         selected={{ view, season: season.seasonId }}
         options={options}
-        status={labels.status[season.status]}
+        status={labels.status[season.regularSeasonStatus]}
         labels={{ season: labels.season, views: labels.views, view: labels.view, loading: labels.loading }}
       />
       <div id="standings-panel" role="tabpanel" aria-labelledby={`tab-${view}`} className="space-y-6">
@@ -45,9 +46,9 @@ export async function StandingsContent({ searchParams, locale = "en" }: ContentP
         ) : (
           <>
             {tables.map(({ code, rows }) => (
-              <StandingsTable key={code} code={code} rows={rows} teams={teamById} status={season.status} labels={labels} />
+              <StandingsTable key={code} code={code} rows={rows} teams={teamById} labels={labels} />
             ))}
-            <QualificationLegend view={view} status={season.status} labels={labels} />
+            <QualificationLegend view={view} final={qualificationFinal} labels={labels} />
           </>
         )}
       </div>

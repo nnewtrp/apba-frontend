@@ -1,8 +1,8 @@
 import { standingsLabels } from "@/components/standings/labels";
 import { PositionMarker } from "@/components/standings/qualification";
 import type { Conference } from "@/constants/theme";
-import type { Season, TeamStanding } from "@/types/regular-season";
-import { formatWinPercentage, getPlayoffPosition } from "@/utils/standings";
+import type { TeamStanding } from "@/types/regular-season";
+import { formatWinPercentage } from "@/utils/standings";
 import { overviewLabels, type OverviewLocale } from "./labels";
 import { overviewCard } from "./overview-section";
 
@@ -14,22 +14,22 @@ function formatRank(rank: number, locale: OverviewLocale) {
   return number + suffix[ordinal];
 }
 
-export function TeamPerformanceSummary({ conference, standing, status, locale }: {
+export function TeamPerformanceSummary({ conference, standing, locale }: {
   conference: Conference;
   standing: TeamStanding | null;
-  status: Season["status"];
   locale: OverviewLocale;
 }) {
   const labels = overviewLabels[locale];
   const { columns, positions } = standingsLabels[locale];
-  const position = standing && getPlayoffPosition(standing.rank);
+  const position = standing?.qualification.zone;
+  const status = standing?.qualification.isFinal ? "completed" : "in-progress";
   const stats = [
     { label: columns.W, value: standing?.wins.toLocaleString(locale) },
     { label: columns.L, value: standing?.losses.toLocaleString(locale) },
     { label: columns.PCT, value: formatWinPercentage(standing?.winPercentage ?? null) },
     {
       label: labels.rank.replace("{conference}", conference.toUpperCase()),
-      value: standing && formatRank(standing.rank, locale),
+      value: standing && formatRank(standing.conferenceRank, locale),
       position,
     },
   ];

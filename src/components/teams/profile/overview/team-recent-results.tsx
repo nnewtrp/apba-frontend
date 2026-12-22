@@ -10,7 +10,7 @@ import { formatGameDate, teamScheduleHref, type TeamGamesProps } from "./team-ga
 export function TeamRecentResults({ slug, seasonId, results, locale }: TeamGamesProps & { results: readonly TeamRecentResult[] }) {
   const labels = overviewLabels[locale];
   const games = gamesLabels[locale];
-  const href = teamScheduleHref(slug, seasonId, results[0]?.game.tipoffAtUtc);
+  const href = teamScheduleHref(slug, seasonId, results[0]?.game.localDate);
   return (
     <OverviewSection id="recent-results" lang={locale} title={labels.recentResults} action={{ href, label: labels.fullSchedule }}>
       {results.length > 0 ? (
@@ -26,7 +26,7 @@ export function TeamRecentResults({ slug, seasonId, results, locale }: TeamGames
           </thead>
           <tbody>
             {results.map(({ game, opponent, designation, teamScore, opponentScore, result }) => {
-              const date = <time dateTime={game.tipoffAtUtc}>{formatGameDate(game.tipoffAtUtc, locale)}</time>;
+              const date = <time dateTime={game.tipoffAtUtc}>{formatGameDate(game.localDate, locale)}</time>;
               const overtime = game.overtimePeriods;
               const badge = statusIndicatorClasses[gameResultIndicators[result]];
               const foreground = result === "win" ? "text-neutral-midnight-navy" : "text-neutral-white";

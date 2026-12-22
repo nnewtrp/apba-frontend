@@ -21,7 +21,7 @@ export function TeamOverview({
     <div className="space-y-5 tablet-landscape:space-y-6" style={style}>
       {performance ? (
         <TeamPerformanceSummary
-          conference={conference} standing={performance.standing} status={performance.seasonStatus} locale={locale}
+          conference={conference} standing={performance.standing} locale={locale}
         />
       ) : (
         <p role="alert" lang={locale}>{overviewLabels[locale].error}</p>

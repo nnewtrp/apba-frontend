@@ -19,13 +19,11 @@ const request = (path: string) => new Request(`http://localhost/api/${path}`);
 
 it("uses the configured current season and newest-first options", async () => {
   const current = await getCurrentSeason();
-  expect(current.seasonId).toBe("2026-27");
+  expect(current.seasonId).toBe("2027");
   expect(await getSeasonById(current.seasonId)).toEqual(current);
-  expect(await getSeasonOptions()).toEqual([
-    { value: "2026-27", label: "2026–27" }, { value: "2025-26", label: "2025–26" }, { value: "2024-25", label: "2024–25" },
-  ]);
+  expect(await getSeasonOptions()).toEqual(["2027", "2026", "2025", "2024"].map((value) => ({ value, label: value })));
   expect(await (await seasons(request("seasons"))).json()).toMatchObject({
-    dataVersion: "1.1", currentSeasonId: current.seasonId, seasons: await getSeasons(),
+    dataVersion: "3.3", currentSeasonId: current.seasonId, seasons: await getSeasons(),
   });
   for (const seasonId of ["current", current.seasonId]) {
     const response = await season(request(`seasons/${seasonId}`), { params: Promise.resolve({ seasonId }) });
@@ -39,7 +37,7 @@ it("keeps conference ranks separate and honors the supplied order for ties", asy
   for (const conference of ["APL", "ACL"] as const) {
     const rows = tables[conference];
     expect(rows.map((row) => row.rank)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
-    expect(rows.every((row) => row.conference === conference && row.seasonId === "2025-26")).toBe(true);
+    expect(rows.every((row) => row.conference === conference && row.seasonId === "2025")).toBe(true);
     expect(await getTopTeams(conference, 5, "2025-26")).toEqual(rows.slice(0, 5));
   }
   const all = await standings(request("standings?seasonId=2025-26"));
@@ -55,26 +53,26 @@ it("links chronological home and away fixtures to last and next game IDs without
   expect(teamGames).toHaveLength(38);
   expect(teamGames.filter((g) => g.homeTeamId === teamId)).toHaveLength(19);
   expect(teamGames.filter((g) => g.awayTeamId === teamId)).toHaveLength(19);
-  expect(await getCompletedGames()).toHaveLength(240);
-  expect(await getUpcomingGames()).toHaveLength(140);
+  expect(await getCompletedGames()).toHaveLength(140);
+  expect(await getUpcomingGames({ phase: "regular-season" })).toHaveLength(240);
   const row = await getTeamStanding(teamId);
   expect((await getLatestTeamGame(teamId))?.gameId).toBe(row.lastGameId);
   expect((await getNextTeamGame(teamId))?.gameId).toBe(row.nextGameId);
   expect(await getNextTeamGame(teamId, "2024-25")).toBeNull();
   const gameId = "APBA-2024-25-R01-G01";
   const response = await game(request(`games/${gameId}`), { params: Promise.resolve({ gameId }) });
-  expect((await response.json()).game).toEqual(await getGameById(gameId));
+  expect((await response.json()).game).toEqual(await getGameById("APBA-2024-R03-G04"));
 });
 
 it("combines season, team, status, category, round and inclusive venue dates in UTC order", async () => {
   const results = await getGames({ seasonId: "2024-25" });
   const times = results.map((g) => Date.parse(g.tipoffAtUtc));
-  expect(times).toHaveLength(380);
+  expect(times).toHaveLength(409);
   expect(times).toEqual([...times].sort((a, b) => a - b));
-  const path = "games?seasonId=2024-25&teamId=penang-straitsmen&round=1&category=INT&status=final&date=2024-09-06";
+  const path = "games?seasonId=2024-25&teamId=penang-straitsmen&round=3&category=INT&status=final&date=2024-03-09";
   const response = await games(request(path));
-  expect((await response.json()).games).toEqual([await getGameById("APBA-2024-25-R01-G01")]);
-  const from = "2024-09-06", to = "2024-09-13";
+  expect((await response.json()).games).toEqual([await getGameById("APBA-2024-R03-G04")]);
+  const from = "2024-03-09", to = "2024-03-15";
   expect(await getGames({ seasonId: "2024-25", from, to })).toEqual(
     results.filter((g) => g.localDate >= from && g.localDate <= to),
   );
@@ -82,7 +80,7 @@ it("combines season, team, status, category, round and inclusive venue dates in 
 });
 
 it.each([
-  ["games?round=0", 400], ["games?round=39", 400], ["games?round=1.5", 400],
+  ["games?phase=planning", 400], ["games?round=0", 400], ["games?round=39", 400], ["games?round=1.5", 400],
   ["games?date=2026-02-29", 400], ["games?from=2026-09-10&to=2026-09-01", 400],
   ["games?date=2026-09-06&from=2026-09-01", 400], ["games?category=XYZ", 400],
   ["games?status=live", 400], ["games?status=final&status=scheduled", 400],

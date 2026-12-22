@@ -27,10 +27,11 @@ Run `npm ci` to install dependencies and register the Husky hooks, then run
 Use `@/` for imports from `src/`. The home page currently uses the English
 catalog.
 
-## Regular-season mock data
+## Mock data
 
-The v1.1 snapshot is fixed at 19 December 2026. The two completed seasons are
-fictional history. The default season comes from `mocks/data/seasons.json`.
+The v3.3 snapshot uses the clock and default season in `mocks/data/mock-config.json`
+(25 May 2027 at 12:00 ICT). Season IDs are calendar years. Services resolve
+legacy season IDs from the config and game IDs from `legacy-game-id-map.json`.
 Use the server-only services directly in Server Components. Client Components
 can receive filtered props or request the corresponding GET routes.
 
@@ -47,15 +48,22 @@ query accepts `seasonId`, `conference` and `teamId`. Format display values
 with `src/utils/standings.ts`.
 
 For Games, `getGames(filters)` and the collection route accept `seasonId`,
-`teamId` (home or away), `category` (`APL`, `ACL`, `INT`), `status` (`final`,
-`scheduled`), `round`, and either `date` or inclusive `from` and `to` bounds.
-Dates use the venue calendar in YYYY-MM-DD form. Results are chronological by
-`tipoffAtUtc`. Convert that timestamp before grouping by a viewer's calendar.
-Use the supplied status even after the snapshot date.
+`teamId` (home or away), `category` (`APL`, `ACL`, `INT`, `ASG`, `APBA`),
+`phase` (`regular-season`, `all-star`, `playoffs`), `status` (`final`, `scheduled`),
+`round`, and either `date` or inclusive `from` and `to` bounds. The schedule at
+`/games` groups fixtures by venue-local `localDate` and orders them by
+`tipoffAtUtc`. It displays tip-offs in each venue's time zone.
+
+Standings and team form use regular-season results only. The published
+postseasons cover 2024–2026. Each last played date is `playoffCompletedDate`, while
+`playoffEndDate` includes reserved dates. Only public records from `games.json`
+can appear on the schedule. The planned and unused slots in `playoffs.json`
+are excluded from game lists and lookups.
 
 Invalid filters return HTTP 400. Unknown resources return HTTP 404.
 Both use a JSON `error` string. The services load local JSON like the existing
-team service. `team-reference.json` is used only in the integrity tests.
+team service. `mocks/teams.json` and `mocks/team-details.json` supply team
+identities and home arena details, including time zones.
 
 ## Checks
 

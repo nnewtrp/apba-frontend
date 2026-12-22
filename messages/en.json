@@ -5,7 +5,15 @@
   "games": {
     "title": "Games",
     "heroTitle": "All Games",
-    "phase": "Regular Season",
+    "phaseFilter": "Phase",
+    "allPhases": "All phases",
+    "phases": {
+      "regular-season": "Regular Season",
+      "all-star": "All-Star Game",
+      "playoffs": "Playoffs"
+    },
+    "game": "Game",
+    "noPlayoffs": "No published playoff games for this season.",
     "season": "Season",
     "team": "Team",
     "allTeams": "All Teams",
@@ -31,7 +39,7 @@
     "nextMonth": "Next month",
     "hasGames": "Games available",
     "close": "Close calendar",
-    "timeZone": "ICT (UTC+7)",
+    "timeZone": "Times shown in venue local time",
     "loading": "Loading games…",
     "error": "Unable to load games.",
     "retry": "Try again"

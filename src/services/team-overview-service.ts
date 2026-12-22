@@ -10,7 +10,7 @@ import type { Team, TeamId } from "@/types/team";
 import type { TeamOverviewData, TeamOverviewPerformance, TeamOverviewSources, TeamRecentResult } from "@/types/team-overview";
 
 async function getTeamPerformance(team: Team): Promise<TeamOverviewPerformance> {
-  const { seasonId, status } = await getCurrentSeason();
+  const { seasonId } = await getCurrentSeason();
   const [standings, games, teams] = await Promise.all([
     getConferenceStandings(team.conference === "apl" ? "APL" : "ACL", seasonId),
     getTeamGames(team.slug, seasonId),
@@ -47,7 +47,6 @@ async function getTeamPerformance(team: Team): Promise<TeamOverviewPerformance> 
 
   return {
     seasonId,
-    seasonStatus: status,
     standing: standings.find((row) => row.teamId === team.slug) ?? null,
     nextGame: next ? { ...next, home: participant(next.homeTeamId), away: participant(next.awayTeamId) } : null,
     recentResults,

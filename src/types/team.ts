@@ -27,6 +27,7 @@ export type TeamId =
 export interface TeamArena {
   readonly name: string;
   readonly location: string;
+  readonly timeZone: string;
   /** Provisional figure pending venue verification. */
   readonly planningCapacity: number;
 }

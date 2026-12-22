@@ -1,12 +1,12 @@
 import type { Conference } from "@/constants/theme";
-import type { PlayoffPosition, Season, StandingsView } from "@/types/regular-season";
+import type { PlayoffPosition, StandingsView } from "@/types/regular-season";
 import type { StandingsLabels } from "./labels";
 
 export function PositionMarker({ conference, position }: { conference: Conference; position: PlayoffPosition }) {
   if (position === "outside") return null;
   const color = position === "semifinal"
     ? "bg-accent"
-    : "bg-[color-mix(in_srgb,var(--accent)_48%,var(--accent-soft))]";
+    : "bg-accent-soft ring-1 ring-accent/40";
   return (
     <span
       aria-hidden="true" data-theme={conference} data-position={position}
@@ -17,11 +17,11 @@ export function PositionMarker({ conference, position }: { conference: Conferenc
 
 type LegendProps = {
   view: StandingsView;
-  status: Season["status"];
+  final: boolean;
   labels: StandingsLabels;
 };
 
-export function QualificationLegend({ view, status, labels }: LegendProps) {
+export function QualificationLegend({ view, final, labels }: LegendProps) {
   const conferences = (["apl", "acl"] as const).filter((code) =>
     view === "ALL" || view === "APBA" || view === code.toUpperCase(),
   );
@@ -35,7 +35,7 @@ export function QualificationLegend({ view, status, labels }: LegendProps) {
               {conference.toUpperCase()}
             </span>
           ))}
-          {labels.positions[status][position]}
+          {labels.positions[final ? "completed" : "in-progress"][position]}
         </div>
       ))}
     </section>

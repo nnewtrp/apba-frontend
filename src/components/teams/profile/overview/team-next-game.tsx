@@ -5,7 +5,7 @@ import { gamesLabels } from "@/components/games/labels";
 import { gameCategoryThemes } from "@/constants/theme";
 import type { Team } from "@/types/team";
 import type { OverviewGame } from "@/types/team-overview";
-import { formatTipoff } from "@/utils/games";
+import { formatTipoff, formatVenueZone } from "@/utils/games";
 import { getTeamTextColorOnWhite } from "@/utils/team-colors";
 import { overviewLabels } from "./labels";
 import { OverviewSection } from "./overview-section";
@@ -34,7 +34,7 @@ function MatchupTeam({ team }: { team: Team }) {
 export function TeamNextGame({ slug, seasonId, game, locale }: TeamGamesProps & { game: OverviewGame | null }) {
   const labels = overviewLabels[locale];
   const games = gamesLabels[locale];
-  const href = teamScheduleHref(slug, seasonId, game?.tipoffAtUtc);
+  const href = teamScheduleHref(slug, seasonId, game?.localDate);
   return (
     <OverviewSection id="next-game" lang={locale} title={labels.nextGame} action={{ href, label: labels.viewSchedule }}>
       {game ? (
@@ -54,9 +54,9 @@ export function TeamNextGame({ slug, seasonId, game, locale }: TeamGamesProps & 
           <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-start gap-1 py-4 sm:gap-3">
             <MatchupTeam team={game.away} />
             <time dateTime={game.tipoffAtUtc} className="grid self-center gap-1 text-center tabular-nums">
-              <span className="text-body-sm font-bold uppercase">{formatGameDate(game.tipoffAtUtc, locale)}</span>
-              <span className="game-score text-heading-2 font-bold">{formatTipoff(game.tipoffAtUtc, locale)}</span>
-              <span className="text-caption text-muted-foreground">{games.timeZone}</span>
+              <span className="text-body-sm font-bold uppercase">{formatGameDate(game.localDate, locale)}</span>
+              <span className="game-score text-heading-2 font-bold">{formatTipoff(game.tipoffAtUtc, locale, game.venueTimeZone)}</span>
+              <span className="text-caption text-muted-foreground">{formatVenueZone(game.tipoffAtUtc, locale, game.venueTimeZone)}</span>
             </time>
             <MatchupTeam team={game.home} />
           </div>
