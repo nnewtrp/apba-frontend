@@ -77,7 +77,7 @@ function PlayoffChampion({ seasonId, champion }: Pick<PlayoffBracketData, "seaso
     <div className={`${styles.champion} rounded-card border px-3 py-3 text-center ${champion
       ? "border-apba-gold bg-accent-soft text-apba-navy"
       : "border-border bg-surface-muted text-muted-foreground"}`}>
-      <h3 className="font-promo text-heading-5 uppercase">{seasonId} APBA Champion</h3>
+      <h3 className="font-promo text-heading-5 uppercase">{seasonId} ASEAN Champion</h3>
       {champion ? (
         <>
           <Link href={`/teams/${champion.team.slug}`} className="block text-body-sm font-bold hover:underline focus-visible:outline-2">
