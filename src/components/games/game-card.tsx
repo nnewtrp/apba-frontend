@@ -2,10 +2,11 @@ import { MapPin } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { BrandLogo } from "@/components/foundations/brand-logo";
-import { gameCategoryThemes, gameStatusIndicators, statusIndicatorClasses } from "@/constants/theme";
+import { gameStatusIndicators, statusIndicatorClasses } from "@/constants/theme";
 import type { Game } from "@/types/regular-season";
 import type { Team, TeamId } from "@/types/team";
 import { formatPlayoffStage, formatTipoff, formatVenueZone } from "@/utils/games";
+import { GameTypeBadge } from "./game-type-badge";
 import { gamesLabels, type GamesLocale } from "./labels";
 
 type CardProps = { game: Game; teams: ReadonlyMap<TeamId, Team>; locale: GamesLocale };
@@ -35,8 +36,6 @@ function participants(game: Game, teams: CardProps["teams"]) {
 export function GameCard({ game, teams, locale }: CardProps) {
   const labels = gamesLabels[locale];
   const sides = participants(game, teams);
-  const theme = game.category === "APL" ? gameCategoryThemes.apl : game.category === "ACL" ? gameCategoryThemes.acl
-    : game.category === "INT" ? gameCategoryThemes.interleague : "apba";
   const final = game.status === "final";
   const overtime = final && game.overtimePeriods > 0
     ? ` / ${game.overtimePeriods === 1 ? "" : game.overtimePeriods}OT` : "";
@@ -48,12 +47,7 @@ export function GameCard({ game, teams, locale }: CardProps) {
       className="flex h-full min-w-0 flex-col rounded-card border border-border bg-card text-card-foreground shadow-xs"
     >
       <header className="flex flex-wrap items-center gap-2 px-4 pt-3 text-caption font-semibold tablet-portrait:px-5">
-        <span data-theme={theme}
-          className={`rounded-sm bg-primary px-2 py-1 font-bold tracking-label ${theme === "apba" ? "text-apba-gold" : "text-primary-foreground"}`}
-        >
-          {game.phase === "playoffs" ? formatPlayoffStage(game.playoffStageLabel) : game.phase === "all-star" ? labels.phases["all-star"]
-            : game.category === "INT" ? <abbr title={labels.interleague} className="no-underline">INT</abbr> : game.category}
-        </span>
+        <GameTypeBadge game={game} locale={locale} playoffLabel={game.phase === "playoffs" ? formatPlayoffStage(game.playoffStageLabel) : undefined} />
         {game.phase === "regular-season" && <span className="text-muted-foreground">{labels.round} {game.round}</span>}
         {game.phase === "playoffs" && game.bestOf > 1 && (
           <span className="text-muted-foreground">{labels.game} {game.seriesGameNumber}</span>

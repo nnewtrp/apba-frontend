@@ -3,12 +3,10 @@ import { render, screen, within } from "@testing-library/react";
 import TeamOverviewPage from "@/app/teams/[slug]/page";
 import { APBA_MOCK_CLOCK } from "@/constants/mock-clock";
 import { getGames, getTeamGames } from "@/services/game-service";
-import { getGamesForDate } from "@/services/games-calendar-service";
 import { getCurrentSeason } from "@/services/season-service";
 import { getTeamStanding } from "@/services/standings-service";
 import { getTeamOverviewBySlug } from "@/services/team-overview-service";
 import { getTeams } from "@/services/team-service";
-import type { TeamId } from "@/types/team";
 import { formatTipoff } from "@/utils/games";
 import { formatWinPercentage, getPlayoffPosition } from "@/utils/standings";
 import { TeamOverview } from "./team-overview";
@@ -22,16 +20,6 @@ const slug = "bangkok-emeralds";
 const clock: { currentDateTime: string } = APBA_MOCK_CLOCK;
 
 afterEach(() => jest.restoreAllMocks());
-
-async function scheduleGame(link: HTMLAnchorElement, teamId: TeamId, seasonId: string) {
-  const { pathname, searchParams } = new URL(link.href);
-  expect(pathname).toBe("/games");
-  expect(searchParams.get("team")).toBe(teamId);
-  expect(searchParams.get("season")).toBe(seasonId);
-  expect(searchParams.get("competition")).toBe("ALL");
-  const date = searchParams.get("date")!;
-  return (await getGamesForDate({ teamId, seasonId, date, competition: "ALL" })).games;
-}
 
 it("matches conference standings, scheduled matchups and the five latest team scores for all 20 teams", async () => {
   const { seasonId } = await getCurrentSeason();
@@ -71,7 +59,8 @@ it("matches conference standings, scheduled matchups and the five latest team sc
     expect(matchup).toHaveTextContent(formatTipoff(next.tipoffAtUtc, "en", next.venueTimeZone));
     expect(matchup.querySelector("[data-theme]")).toHaveAttribute("data-theme", next.category === "INT" ? "apba" : next.category.toLowerCase());
     const [schedule, away, home] = matchup.querySelectorAll("a");
-    expect(await scheduleGame(schedule, team.slug, seasonId)).toContainEqual(next);
+    expect(schedule).toHaveTextContent("View schedule");
+    expect(schedule).toHaveAttribute("href", `/teams/${team.slug}/schedule?season=${seasonId}&status=upcoming&venue=all`);
     for (const [index, id] of [next.awayTeamId, next.homeTeamId].entries()) {
       const participant = teams.find((entry) => entry.slug === id)!;
       const link = [away, home][index];
@@ -85,7 +74,7 @@ it("matches conference standings, scheduled matchups and the five latest team sc
       .sort((a, b) => Date.parse(b.completedAt) - Date.parse(a.completedAt)).slice(0, 5);
     const rows = container.querySelectorAll("tbody tr");
     expect(rows).toHaveLength(5);
-    expect(await scheduleGame(screen.getByText<HTMLAnchorElement>("Full schedule"), team.slug, seasonId)).toContainEqual(finals[0]);
+    expect(screen.getByText("Full schedule")).toHaveAttribute("href", `/teams/${team.slug}/schedule?season=${seasonId}&status=all&venue=all`);
     finals.forEach((game, index) => {
       const row = rows[index];
       const isHome = game.homeTeamId === team.slug;

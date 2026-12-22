@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { TeamIdentity } from "@/components/teams/profile/identity/team-identity";
 import { TeamRoster } from "@/components/teams/profile/roster/team-roster";
+import { TeamSchedule } from "@/components/teams/profile/schedule/team-schedule";
 import { teamProfileTabs } from "@/constants/team-profile-tabs";
 import { getTeamProfileBySlug } from "@/services/team-service";
 import { isTeamId } from "@/utils/team-colors";
@@ -25,17 +26,23 @@ export async function generateMetadata({ params }: PageProps<"/teams/[slug]/[tab
   return { title: label };
 }
 
-export default function TeamTabPage({ params }: PageProps<"/teams/[slug]/[tab]">) {
+export default function TeamTabPage(props: PageProps<"/teams/[slug]/[tab]">) {
   return (
     <Suspense fallback={<p role="status" className="text-muted-foreground">Loading team tab…</p>}>
-      <TeamTabContent params={params} />
+      <TeamTabContent {...props} />
     </Suspense>
   );
 }
 
-async function TeamTabContent({ params }: Pick<PageProps<"/teams/[slug]/[tab]">, "params">) {
+async function TeamTabContent({ params, searchParams }: PageProps<"/teams/[slug]/[tab]">) {
   const { slug, tab } = await params;
   const { label, segment } = getSelectedTab(tab);
+
+  if (segment === "schedule") {
+    if (!isTeamId(slug)) notFound();
+
+    return <TeamSchedule slug={slug} searchParams={searchParams} />;
+  }
 
   if (segment === "identity") {
     const team = await getTeamProfileBySlug(slug);

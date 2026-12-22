@@ -3,14 +3,15 @@ import Link from "next/link";
 import { gamesLabels } from "@/components/games/labels";
 import { gameResultIndicators, statusIndicatorClasses } from "@/constants/theme";
 import type { TeamRecentResult } from "@/types/team-overview";
+import { scheduleHref } from "../schedule/schedule-filters";
 import { overviewLabels } from "./labels";
 import { OverviewSection } from "./overview-section";
-import { formatGameDate, teamScheduleHref, type TeamGamesProps } from "./team-games";
+import { formatGameDate, type TeamGamesProps } from "./team-games";
 
 export function TeamRecentResults({ slug, seasonId, results, locale }: TeamGamesProps & { results: readonly TeamRecentResult[] }) {
   const labels = overviewLabels[locale];
   const games = gamesLabels[locale];
-  const href = teamScheduleHref(slug, seasonId, results[0]?.game.localDate);
+  const href = scheduleHref(slug, { season: seasonId, status: "all", venue: "all" });
   return (
     <OverviewSection id="recent-results" lang={locale} title={labels.recentResults} action={{ href, label: labels.fullSchedule }}>
       {results.length > 0 ? (

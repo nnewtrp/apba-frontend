@@ -7,9 +7,10 @@ import type { Team } from "@/types/team";
 import type { OverviewGame } from "@/types/team-overview";
 import { formatTipoff, formatVenueZone } from "@/utils/games";
 import { getTeamTextColorOnWhite } from "@/utils/team-colors";
+import { scheduleHref } from "../schedule/schedule-filters";
 import { overviewLabels } from "./labels";
 import { OverviewSection } from "./overview-section";
-import { formatGameDate, teamScheduleHref, type TeamGamesProps } from "./team-games";
+import { formatGameDate, type TeamGamesProps } from "./team-games";
 
 const categories = { APL: "apl", ACL: "acl", INT: "interleague" } as const;
 
@@ -34,7 +35,7 @@ function MatchupTeam({ team }: { team: Team }) {
 export function TeamNextGame({ slug, seasonId, game, locale }: TeamGamesProps & { game: OverviewGame | null }) {
   const labels = overviewLabels[locale];
   const games = gamesLabels[locale];
-  const href = teamScheduleHref(slug, seasonId, game?.localDate);
+  const href = scheduleHref(slug, { season: seasonId, status: "upcoming", venue: "all" });
   return (
     <OverviewSection id="next-game" lang={locale} title={labels.nextGame} action={{ href, label: labels.viewSchedule }}>
       {game ? (

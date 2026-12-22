@@ -29,6 +29,10 @@ export async function getTeams(): Promise<readonly Team[]> {
   return [...teamRecords].map(resolveTeam);
 }
 
+export function getArenaLocation(venue: string) {
+  return teamDetails.find(({ arena }) => arena.name === venue)?.arena.location;
+}
+
 export async function getTeamProfileBySlug(slug: string): Promise<TeamProfile | undefined> {
   const record = teamRecords.find((team) => team.slug === slug);
   if (!record) return undefined;
